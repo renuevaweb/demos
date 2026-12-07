@@ -350,9 +350,9 @@ function fbm(w,h,seed,sx_=1,sy_=1){const a=vnoise(w,h,w/5*sx_,w/5*sy_,seed),b=vn
 function thr(co,n){const o=new Float32Array(MW*MH);for(let y=0;y<MH;y++)for(let x=0;x<MW;x++){const i=y*MW+x;o[i]=co[0]*x/(MW-1)+co[1]*y/(MH-1)+co[2]*n[i]}return o}
 
 function build(){
-  const nw=Math.round(Math.min(1800,car.clientWidth*dpr));if(nw===W||!nw)return;W=nw;H=Math.round(W/AR);K=W/1995;
+  const nw=Math.round(Math.min(1500,car.clientWidth*dpr));if(nw===W||!nw)return;W=nw;H=Math.round(W/AR);K=W/1995;
   for(const c of [cv,rcv,tmp]){c.width=W;c.height=H}
-  MW=Math.round(W/3);MH=Math.round(H/3);
+  MW=Math.round(W/4);MH=Math.round(H/4);
   Tw=thr(CO.w,fbm(MW,MH,11));
   Tf=thr(CO.f,fbm(MW,MH,23));
   Tr=thr(CO.r,fbm(MW,MH,37,.35,2.4)); // ruido alargado en vertical: el agua baja en regueros
