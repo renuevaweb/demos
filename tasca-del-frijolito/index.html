@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#e4007c">
+<title>Tasca del Frijolito, cocina mexicana desde 1996 en la calle Torneo, Sevilla</title>
+<meta name="description" content="Cocina mexicana en Sevilla desde 1996, frente al puente de la Barqueta. Tacos, enchiladas a la cazuela, burritos y margaritas.">
+<link rel="preload" href="../assets/fonts/chango-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Chango;src:url(../assets/fonts/chango-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Rubik;src:url(../assets/fonts/rubik-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Rubik;src:url(../assets/fonts/rubik-600.woff2) format('woff2');font-weight:600;font-display:swap}
+:root{--rosa:#e4007c;--rosa2:#c80069;--cob:#14308f;--cob2:#0d2270;--gold:#ffb81c;--wh:#fff6fb;--dim:rgba(255,246,251,.78);--line:rgba(255,246,251,.28);--pad:clamp(20px,3.6vw,56px);--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--rosa);color:var(--wh);font:400 16.5px/1.55 Rubik,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}
+::selection{background:var(--gold);color:var(--cob)}
+.ch{font-family:Chango,sans-serif;font-weight:400;line-height:.95;letter-spacing:-.01em}
+.top{position:fixed;z-index:50;left:var(--pad);right:var(--pad);top:14px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+.top>*{pointer-events:auto}
+.logo{font:22px/1 Chango,sans-serif}
+.nav{display:flex;gap:6px}
+.nav a{padding:10px 16px;border-radius:999px;font-weight:600;font-size:14.5px;background:rgba(200,0,105,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.nav a.go{background:var(--gold);color:var(--cob)}
+@media (hover:hover) and (pointer:fine){.nav a:not(.go):hover{background:rgba(255,246,251,.18)}}
+
+.hero{position:relative;height:500svh}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse 60% 60% at 50% 56%,#f0198b,var(--rosa) 55%,var(--rosa2))}
+.sun{position:absolute;left:50%;top:56%;width:min(130vh,110vw);aspect-ratio:1;transform:translate(-50%,-50%) rotate(var(--r,0deg));background:repeating-conic-gradient(from 0deg,rgba(255,184,28,.16) 0 6deg,transparent 6deg 15deg);border-radius:50%;-webkit-mask:radial-gradient(circle,#000 35%,transparent 70%);mask:radial-gradient(circle,#000 35%,transparent 70%);pointer-events:none}
+.big{position:absolute;z-index:1;left:0;right:0;top:56%;transform:translateY(-50%);text-align:center;white-space:nowrap;color:var(--cob);pointer-events:none}
+.big b{display:inline-block;font-weight:400}
+.big span{display:inline-block;transform:scale(.4) rotate(-12deg);opacity:0;transition:transform .9s cubic-bezier(.34,1.56,.64,1),opacity .4s}
+.ready .big span{transform:none;opacity:1;transition-delay:calc(.1s + var(--i)*70ms)}
+.dish{position:absolute;z-index:2;left:50%;top:56%;transform:translate(-50%,-50%)}
+#cv{display:block;width:100%;height:100%}
+.h-txt{position:absolute;z-index:4;left:var(--pad);top:clamp(78px,12svh,120px);max-width:27ch}
+.h-txt h1{font:600 18px/1.35 Rubik,sans-serif}
+.h-txt p{margin-top:8px;color:var(--dim);font-size:15px}
+.since{position:absolute;z-index:4;right:var(--pad);top:clamp(78px,12svh,120px);text-align:right}
+.since b{display:block;font:clamp(44px,5vw,80px)/1 Chango,sans-serif;color:var(--gold)}
+.since span{font-weight:600;font-size:14px}
+.steps{position:absolute;z-index:4;left:var(--pad);bottom:clamp(26px,5svh,48px);display:flex;gap:8px;flex-wrap:wrap}
+.steps span{padding:8px 14px;border-radius:999px;font-weight:600;font-size:13.5px;background:rgba(255,246,251,.14);color:rgba(255,246,251,.55);transition:background-color .3s,color .3s,transform .4s var(--ease)}
+.steps span.on{background:var(--wh);color:var(--rosa);transform:translateY(-3px)}
+.hint{position:absolute;z-index:4;right:var(--pad);bottom:clamp(30px,5svh,52px);font-weight:600;font-size:14px;transition:opacity .4s}
+.cta{position:absolute;z-index:5;right:var(--pad);bottom:clamp(26px,5svh,48px);display:flex;gap:10px;transform:translateY(16px);opacity:0;pointer-events:none;transition:opacity .5s,transform .8s var(--ease)}
+.done .cta{opacity:1;transform:none;pointer-events:auto}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 22px;border-radius:999px;font:600 15.5px Rubik,sans-serif;white-space:nowrap;transition:transform .16s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn.g{background:var(--gold);color:var(--cob)}.btn.w{background:var(--wh);color:var(--rosa)}.btn.o{box-shadow:inset 0 0 0 1.5px var(--line)}
+
+.intro{background:var(--cob);padding:clamp(110px,13vw,200px) var(--pad);display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(30px,6vw,100px);align-items:end;position:relative;overflow:hidden}
+.intro h2{font-size:clamp(52px,7.6vw,132px)}
+.intro h2 .w{display:inline-block;transform:translateY(60%) rotate(-6deg);opacity:0;transition:transform .9s cubic-bezier(.34,1.56,.64,1),opacity .4s}
+.intro h2.in .w{transform:none;opacity:1;transition-delay:calc(var(--i)*60ms)}
+.intro .g{color:var(--gold)}
+.intro p{font-size:18px;color:rgba(255,246,251,.82)}
+.papel{display:flex;width:max-content;gap:0;will-change:transform;position:absolute;left:0;top:0}
+.carta{padding:clamp(90px,10vw,160px) 0 clamp(90px,10vw,150px)}
+.carta-h{padding:0 var(--pad);display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
+.carta-h h2{font-size:clamp(80px,12vw,210px);line-height:.85}
+.carta-h p{max-width:34ch;color:var(--dim)}
+.chips{position:sticky;top:64px;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:18px var(--pad);margin-top:30px;scrollbar-width:none;background:linear-gradient(180deg,var(--rosa) 70%,rgba(228,0,124,0))}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:0;cursor:pointer;padding:11px 18px;border-radius:999px;font:600 14.5px Rubik,sans-serif;color:var(--wh);background:rgba(255,246,251,.14);transition:background-color .2s,color .2s,transform .16s var(--ease)}
+.chip[aria-pressed=true]{background:var(--gold);color:var(--cob)}
+.chip:active{transform:scale(.96)}
+.panels{padding:10px var(--pad) 0;max-width:1100px}
+.panel h2{font-size:clamp(40px,5vw,76px);margin:22px 0 18px;color:var(--gold)}
+.panel[hidden]{display:none}
+.it{padding:16px 0;border-top:1.5px solid var(--line);opacity:0;transform:translateX(-14px);animation:in .6s var(--ease) forwards;animation-delay:calc(var(--i,0)*40ms)}
+@keyframes in{to{opacity:1;transform:none}}
+.nm{display:flex;align-items:baseline;gap:12px}
+.it h3{font:600 21px/1.2 Rubik,sans-serif}
+.nm .ln{flex:1;border-bottom:1.5px solid rgba(255,246,251,.3);transform:translateY(-5px)}
+.nm b{font:22px/1 Chango,sans-serif;white-space:nowrap}
+.it p{color:var(--dim);margin-top:4px;font-size:15px;max-width:60ch}
+.panel .note{margin-top:18px;font-weight:600;color:var(--gold)}
+.drinks{background:var(--gold);color:var(--cob);padding:clamp(80px,9vw,140px) var(--pad);display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center}
+.drinks h2{font-size:clamp(40px,8vw,150px)}
+.drinks li{display:flex;justify-content:space-between;padding:12px 0;border-top:2px solid rgba(20,48,143,.3);font-weight:600;font-size:18px}
+.visit{background:var(--cob2);padding:clamp(90px,10vw,160px) var(--pad);display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,80px)}
+.visit h2{font-size:clamp(56px,8vw,140px)}
+.visit .addr{font-size:19px;margin:22px 0 26px;max-width:30ch}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1.5px solid var(--line);font-size:16.5px}
+.hours b{color:var(--gold);text-align:right}
+.svc{margin-top:22px;color:var(--dim)}
+.map{margin-top:24px;border-radius:14px;overflow:hidden;aspect-ratio:16/10}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) sepia(.2) hue-rotate(190deg) saturate(2) brightness(.95)}
+footer{background:var(--cob2);padding:30px var(--pad) 30px;overflow:hidden}
+footer .wm{font:13.5vw/.9 Chango,sans-serif;color:var(--rosa);white-space:nowrap}
+footer .meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--dim);font-size:13px;margin-top:20px}
+.rv{opacity:0;transform:translateY(24px) rotate(-1deg);transition:opacity .7s ease,transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:860px){
+ .nav a:not(.go){display:none}
+ .h-txt{right:var(--pad);max-width:none}.h-txt p{display:none}
+ .since{top:clamp(150px,20svh,180px);right:var(--pad)}.since b{font-size:34px}
+ .drinks h2,.carta-h h2,.visit h2{font-size:12.5vw}
+ .intro h2{font-size:10.5vw}
+ .steps{right:var(--pad);gap:5px}.steps span{font-size:11.5px;padding:6px 10px}
+ .hint{right:auto;left:var(--pad);bottom:clamp(90px,14svh,120px)}
+ .cta{left:var(--pad);flex-direction:column;bottom:clamp(80px,13svh,110px)}.cta .btn{justify-content:center}
+ .done .since{opacity:0}
+ .intro,.visit,.drinks{grid-template-columns:1fr}
+ .chips{top:58px}
+}
+@media (prefers-reduced-motion:reduce){.hero{height:auto}.stage{position:relative}.rv,.big span,.intro h2 .w,.it{opacity:1!important;transform:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="#inicio">El Frijolito</a><nav class="nav"><a href="#carta">Carta</a><a href="#bebidas">Margaritas</a><a href="#torneo">Dónde</a><a class="go" href="tel:+34954379140">Reservar</a></nav></header>
+<main>
+<section class="hero" id="inicio" aria-label="Tasca del Frijolito">
+  <div class="stage" id="stage">
+    <div class="sun" id="sun"></div>
+    <div class="big ch" id="big" aria-hidden="true"></div>
+    <div class="dish" id="dish"><canvas id="cv" role="img" aria-label="Un taco que se monta sobre un plato de Talavera: tortilla, relleno, salsa y cilantro"></canvas></div>
+    <div class="h-txt"><h1>Tasca del Frijolito. Cocina mexicana recién hecha en la calle Torneo.</h1><p>Enchiladas a la cazuela, tacos al pastor, burritos a tu gusto y margaritas en la terraza.</p></div>
+    <div class="since"><b>1996</b><span>México en Sevilla</span></div>
+    <div class="steps" id="steps"><span>Plato</span><span>Tortilla</span><span>Relleno</span><span>Salsa</span><span>Cilantro</span></div>
+    <div class="hint" id="hint">Baja y te armamos un taco</div>
+    <div class="cta"><a class="btn g" href="tel:+34954379140">Reservar: 954 37 91 40</a><a class="btn w" href="#carta">Ver la carta</a></div>
+  </div>
+</section>
+
+<section class="intro">
+  <h2 class="ch" id="introH">Treinta años sirviendo México frente a la <span class="g">Barqueta</span>.</h2>
+  <p class="rv">Platos recién hechos, enchiladas a la cazuela desde 1996 y el sándwich Jefe que ya es de la casa. En la carta hay opciones vegetarianas, veganas, sin gluten y sin lactosa.</p>
+</section>
+
+<section class="carta" id="carta">
+  <div class="carta-h"><h2 class="ch rv">La carta</h2><p class="rv">Elige una sección. Todo se puede pedir para llevar o a domicilio.</p></div>
+  <div class="chips" id="chips"><button class="chip" data-c="empezar" aria-pressed="true">Para empezar</button><button class="chip" data-c="nachos" aria-pressed="false">Nachos</button><button class="chip" data-c="tacos" aria-pressed="false">Tacos</button><button class="chip" data-c="enchiladas" aria-pressed="false">Enchiladas</button><button class="chip" data-c="burritos" aria-pressed="false">Burritos</button><button class="chip" data-c="quesadillas" aria-pressed="false">Quesadillas</button><button class="chip" data-c="casa" aria-pressed="false">De la casa</button><button class="chip" data-c="ensaladas" aria-pressed="false">Ensaladas</button><button class="chip" data-c="sandwiches" aria-pressed="false">Supersándwiches</button><button class="chip" data-c="hamburguesas" aria-pressed="false">Hamburguesas</button><button class="chip" data-c="postres" aria-pressed="false">Postres</button><button class="chip" data-c="cocteles" aria-pressed="false">Cócteles</button></div>
+  <div class="panels" id="panels"><div class="panel" data-c="empezar"><h2 class="ch">Para empezar</h2><ul><li class="it"><div class="nm"><h3>Timbiriche</h3><span class="ln"></span><b>8,50 €</b></div><p>Combo de guacamole, frijoles refritos y pico de gallo. Para compartir.</p></li><li class="it"><div class="nm"><h3>Guacamole</h3><span class="ln"></span><b>6,50 €</b></div><p>100% casero, al estilo ancestral mexicano.</p></li><li class="it"><div class="nm"><h3>Ceviche</h3><span class="ln"></span><b>7,50 €</b></div><p>Pescado o marisco de temporada macerado con lima y limoncillo, con picadillo fresco. Según disponibilidad.</p></li><li class="it"><div class="nm"><h3>Frijoles refritos</h3><span class="ln"></span><b>4,90 €</b></div><p>Humus de frijol, cebolla, queso y un toque de jalapeño rojo.</p></li><li class="it"><div class="nm"><h3>Pico de gallo</h3><span class="ln"></span><b>4,90 €</b></div><p>Picadillo fresco de tomate, cebolla, jalapeño, cilantro y salsa picosa.</p></li><li class="it"><div class="nm"><h3>Frijoles</h3><span class="ln"></span><b>4,90 €</b></div><p>Los auténticos de México. Con dos tortillas.</p></li><li class="it"><div class="nm"><h3>Frijoles con chorizo</h3><span class="ln"></span><b>5,10 €</b></div><p>Con dos tortillas.</p></li><li class="it"><div class="nm"><h3>Chiles con carne</h3><span class="ln"></span><b>5,10 €</b></div><p>Frijolitos con carne de ternera y un toque picante. Con dos tortillas.</p></li></ul></div>
+<div class="panel" data-c="nachos" hidden><h2 class="ch">Nachos</h2><ul><li class="it"><div class="nm"><h3>Nachos completos</h3><span class="ln"></span><b>8,90 €</b></div><p>Con carne de taco, frijoles, guacamole y jalapeños.</p></li><li class="it"><div class="nm"><h3>Chilaquiles</h3><span class="ln"></span><b>8,90 €</b></div><p>Totopos con mezcla de quesos, pollo, salsa verde, cebolla y huevo campero.</p></li><li class="it"><div class="nm"><h3>Nachos con guacamole</h3><span class="ln"></span><b>8,20 €</b></div><p>Totopos con nuestro guacamole mexicano.</p></li><li class="it"><div class="nm"><h3>Nachos a elegir</h3><span class="ln"></span><b>6,90 €</b></div><p>Con carne de taco, frijoles o pollo.</p></li><li class="it"><div class="nm"><h3>Nachos</h3><span class="ln"></span><b>6,90 €</b></div><p>Con queso y salsa.</p></li></ul><p class="note">Todos llevan nuestra mezcla especial de quesos y salsa de jitomate. Añade jalapeños, queso, carne de taco, frijoles o pollo por 1,50 €.</p></div>
+<div class="panel" data-c="tacos" hidden><h2 class="ch">Tacos</h2><ul><li class="it"><div class="nm"><h3>Tacos al pastor</h3><span class="ln"></span><b>4,90 €</b></div><p>¡El rey de los tacos! Cerdo adobado al pastor, piña, cilantro y cebolla.</p></li><li class="it"><div class="nm"><h3>Tacos de pollo</h3><span class="ln"></span><b>4,90 €</b></div><p>Pollo, frijol, picadillo y salsa.</p></li><li class="it"><div class="nm"><h3>Taco salvaje</h3><span class="ln"></span><b>7,50 €</b></div><p>Taco gigante con pollo, pimientos y cebolla.</p></li><li class="it"><div class="nm"><h3>Gringo</h3><span class="ln"></span><b>4,90 €</b></div><p>Taco shell crujiente con carne, verduras y queso.</p></li><li class="it"><div class="nm"><h3>Texano</h3><span class="ln"></span><b>5,20 €</b></div><p>Tortilla de maíz con picadillo fresco, frijoles, lechuga y queso al horno.</p></li></ul></div>
+<div class="panel" data-c="enchiladas" hidden><h2 class="ch">Enchiladas</h2><ul><li class="it"><div class="nm"><h3>Enchilada</h3><span class="ln"></span><b>6,90 €</b></div><p>A la cazuela desde 1996. Pollo casero, salsa de tomate, tortilla de harina y queso. Picante al gusto: blanca, roja, verde, explosiva o habanera.</p></li><li class="it"><div class="nm"><h3>Enchilada con frijoles</h3><span class="ln"></span><b>7,30 €</b></div></li><li class="it"><div class="nm"><h3>Enchilada charra</h3><span class="ln"></span><b>7,50 €</b></div><p>Con chiles con carne por encima.</p></li><li class="it"><div class="nm"><h3>Enchiladas suizas</h3><span class="ln"></span><b>9,20 €</b></div><p>Cuatro tortillas de maíz enrolladas, rellenas de pollo y cubiertas de salsa verde y quesos.</p></li></ul></div>
+<div class="panel" data-c="burritos" hidden><h2 class="ch">Burritos</h2><ul><li class="it"><div class="nm"><h3>Monta tu burrito</h3><span class="ln"></span><b>7,50 €</b></div><p>Elige base, complemento, principal, queso, arroz, frijoles y salsa.</p></li><li class="it"><div class="nm"><h3>Burrito Rey</h3><span class="ln"></span><b>6,90 €</b></div><p>Frijoles refritos, picadillo fresco, carne de taco y queso.</p></li><li class="it"><div class="nm"><h3>Burrito Santo</h3><span class="ln"></span><b>6,90 €</b></div><p>Frijoles, arroz y picadillo fresco.</p></li></ul><p class="note">Acompañados de lechuga y totopos. Disponemos de queso sin lactosa y vegano.</p></div>
+<div class="panel" data-c="quesadillas" hidden><h2 class="ch">Quesadillas</h2><ul><li class="it"><div class="nm"><h3>Quesadilla de pollo</h3><span class="ln"></span><b>5,60 €</b></div><p>Queso, salsa casera de tomate y pollo entre dos tortitas. No pica; puedes pedirla chipotle.</p></li><li class="it"><div class="nm"><h3>Gringa</h3><span class="ln"></span><b>5,90 €</b></div><p>Carne al pastor, queso fundido y pico de gallo.</p></li><li class="it"><div class="nm"><h3>Choriqueso</h3><span class="ln"></span><b>5,50 €</b></div><p>Fundido a la cazuela con tortillas.</p></li><li class="it"><div class="nm"><h3>Sincronizada</h3><span class="ln"></span><b>5,50 €</b></div><p>York y queso entre dos tortitas.</p></li><li class="it"><div class="nm"><h3>Sincrovegana</h3><span class="ln"></span><b>5,50 €</b></div><p>Frijoles refritos y guacamole entre dos tortitas.</p></li><li class="it"><div class="nm"><h3>Quesito</h3><span class="ln"></span><b>4,90 €</b></div><p>A la cazuela con tortillas.</p></li></ul></div>
+<div class="panel" data-c="casa" hidden><h2 class="ch">De la casa</h2><ul><li class="it"><div class="nm"><h3>Vaquero</h3><span class="ln"></span><b>7,20 €</b></div><p>Tortilla enrollada con carne de cerdo, picadillo de verduras, queso, arroz y frijoles.</p></li><li class="it"><div class="nm"><h3>Tinga &amp; arroz</h3><span class="ln"></span><b>7,20 €</b></div><p>Carne de cerdo a baja temperatura con arroz mexicano y tortillas.</p></li><li class="it"><div class="nm"><h3>Flauta de pollo</h3><span class="ln"></span><b>6,90 €</b></div><p>Tortilla de maíz, salsa de jitomate, pollo, lechuga, salsa fina y queso al horno.</p></li><li class="it"><div class="nm"><h3>Huevo ranchero</h3><span class="ln"></span><b>6,90 €</b></div><p>Huevo campero, york, queso, salsa y frijoles.</p></li><li class="it"><div class="nm"><h3>Fajita</h3><span class="ln"></span><b>6,50 €</b></div><p>Pimiento rojo y verde, cebolla, pollo y salsa, con arroz mexicano.</p></li><li class="it"><div class="nm"><h3>Chimichanga</h3><span class="ln"></span><b>6,50 €</b></div><p>Tortilla con carne, york, queso y salsa de jitomate.</p></li><li class="it"><div class="nm"><h3>Canutos</h3><span class="ln"></span><b>6,50 €</b></div><p>Encendidos o apagados, como los quieras.</p></li></ul></div>
+<div class="panel" data-c="ensaladas" hidden><h2 class="ch">Ensaladas</h2><ul><li class="it"><div class="nm"><h3>Ensalada Frida</h3><span class="ln"></span><b>9,50 €</b></div><p>Nopalitos (cactus), maíz, pollo y queso.</p></li><li class="it"><div class="nm"><h3>Ensalada Taco</h3><span class="ln"></span><b>9,50 €</b></div><p>Totopos, carne de taco y mezcla de quesos.</p></li><li class="it"><div class="nm"><h3>Ensalada Frijolito</h3><span class="ln"></span><b>9,50 €</b></div><p>Frijoles, arroz y salsa casera.</p></li><li class="it"><div class="nm"><h3>Ensalada mixta</h3><span class="ln"></span><b>9,50 €</b></div><p>Huevo a la plancha, atún y salsa fina.</p></li></ul></div>
+<div class="panel" data-c="sandwiches" hidden><h2 class="ch">Supersándwiches</h2><ul><li class="it"><div class="nm"><h3>Jefe</h3><span class="ln"></span><b>6,90 €</b></div><p>Desde 1996, nuestro sándwich más famoso. York, queso, pollo casero, lechuga, tomate y cebolla.</p></li><li class="it"><div class="nm"><h3>Jefe con huevo</h3><span class="ln"></span><b>7,80 €</b></div></li><li class="it"><div class="nm"><h3>Güey</h3><span class="ln"></span><b>7,80 €</b></div><p>York, queso, carne de taco, tomate y cebolla.</p></li><li class="it"><div class="nm"><h3>Cuate</h3><span class="ln"></span><b>7,90 €</b></div><p>De tres plantas: 4 quesos, tortilla francesa de jalapeño, tomate y cebolla.</p></li></ul></div>
+<div class="panel" data-c="hamburguesas" hidden><h2 class="ch">Hamburguesas</h2><ul><li class="it"><div class="nm"><h3>Hamburguesa Pancho Villa</h3><span class="ln"></span><b>9,50 €</b></div><p>200 g de carne, huevo campero, guacamole y chipotle al gusto.</p></li><li class="it"><div class="nm"><h3>Hamburguesa charra</h3><span class="ln"></span><b>6,80 €</b></div><p>Cubierta de chiles con carne.</p></li><li class="it"><div class="nm"><h3>Hamburguesa simple</h3><span class="ln"></span><b>6,10 €</b></div><p>De ternera.</p></li><li class="it"><div class="nm"><h3>Chilidog</h3><span class="ln"></span><b>6,70 €</b></div><p>Perrito de pollo cubierto de chiles con carne y cheddar.</p></li></ul></div>
+<div class="panel" data-c="postres" hidden><h2 class="ch">Postres</h2><ul><li class="it"><div class="nm"><h3>Tres leches</h3><span class="ln"></span><b>5,90 €</b></div><p>¡La más famosa delicia mexicana!</p></li><li class="it"><div class="nm"><h3>Capricho azteca</h3><span class="ln"></span><b>5,90 €</b></div><p>Bizcocho relleno de dulce de leche con envoltura de almendra.</p></li><li class="it"><div class="nm"><h3>La perla del Yucatán</h3><span class="ln"></span><b>5,90 €</b></div><p>Guayaba, bizcocho y un toque de caramelo.</p></li><li class="it"><div class="nm"><h3>Burrito goloso</h3><span class="ln"></span><b>5,00 €</b></div><p>Relleno de Nutella, almendra tostada y caramelo sobre helado.</p></li><li class="it"><div class="nm"><h3>Helado</h3><span class="ln"></span><b>4,70 €</b></div><p>Mango o dulce de leche.</p></li></ul></div>
+<div class="panel" data-c="cocteles" hidden><h2 class="ch">Cócteles</h2><ul><li class="it"><div class="nm"><h3>Margarita</h3><span class="ln"></span><b>7,00 €</b></div><p>¡La reina de la casa! Tequila, triple seco y jugo de limón.</p></li><li class="it"><div class="nm"><h3>Margarita de fresa o mango</h3><span class="ln"></span><b>7,50 €</b></div></li><li class="it"><div class="nm"><h3>Jalapeño margarita</h3><span class="ln"></span><b>7,50 €</b></div></li><li class="it"><div class="nm"><h3>Paloma</h3><span class="ln"></span><b>7,50 €</b></div><p>Tequila, lima y zumo de pomelo.</p></li><li class="it"><div class="nm"><h3>Mezcalito</h3><span class="ln"></span><b>7,50 €</b></div><p>Mango, mezcal y jugo de lima.</p></li><li class="it"><div class="nm"><h3>Michelada</h3><span class="ln"></span><b>6,00 €</b></div><p>Corona, hielo, jugo de limón y salsas.</p></li></ul></div></div>
+</section>
+
+<section class="drinks" id="bebidas">
+  <h2 class="ch rv">Chelas y margaritas</h2>
+  <ul>
+    <li class="rv"><span>Margarita, la reina de la casa</span><span>7,00 €</span></li>
+    <li class="rv"><span>Margarita de fresa o mango</span><span>7,50 €</span></li>
+    <li class="rv"><span>Paloma</span><span>7,50 €</span></li>
+    <li class="rv"><span>Michelada</span><span>6,00 €</span></li>
+    <li class="rv"><span>Corona</span><span>3,00 €</span></li>
+    <li class="rv"><span>Jarritos de mango, guayaba o toronja</span><span>3,50 €</span></li>
+    <li class="rv" style="font-weight:400"><span>Carta de tequilas: pregunta al mesero</span><span></span></li>
+  </ul>
+</section>
+
+<section class="visit" id="torneo">
+  <div><h2 class="ch rv">Torneo, 20</h2><p class="addr rv">Enfrente del puente de la Barqueta. 41002 Sevilla.</p>
+    <div class="row rv"><a class="btn g" href="tel:+34954379140">954 37 91 40</a><a class="btn o" href="mailto:latascadelfrijolito@gmail.com">Escríbenos</a><a class="btn o" href="https://www.instagram.com/elfrijolitomex/">Instagram</a></div>
+    <div class="map rv"><iframe loading="lazy" title="Mapa de la Tasca del Frijolito" src="https://www.google.com/maps?q=Tasca%20del%20Frijolito%2C%20Calle%20Torneo%2020%2C%20Sevilla&output=embed"></iframe></div>
+  </div>
+  <div><ul class="hours rv"><li><span>Lunes</span><b>Cerrado</b></li><li><span>Martes a jueves</span><b>13:30 – 16:00 · 20:30 – 23:30</b></li><li><span>Viernes y sábado</span><b>13:30 – 16:00 · 20:30 – 00:00</b></li><li><span>Domingo</span><b>13:30 – 16:00</b></li></ul><p class="svc rv">Terraza con barra, entrega a domicilio, para llevar, catering y eventos privados.</p></div>
+</section>
+</main>
+<footer><div class="wm">Frijolito</div><div class="meta"><span>Tasca del Frijolito, calle Torneo 20, Sevilla</span><span>Propuesta de rediseño de RenuevaWeb, no es la web oficial</span></div></footer>
+
+<script>
+(()=>{
+const D=document,B=D.body,R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ss=(a,b,v)=>{const t=clamp((v-a)/(b-a));return t*t*(3-2*t)},eo=t=>1-Math.pow(1-t,3),eb=t=>{const c=1.7;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)};
+const M={"size": 756, "lemon": {"x": 0.09523809523809523, "y": 0.6732804232804233, "w": 0.07671957671957672, "h": 0.08068783068783068}};
+const big=D.getElementById('big');big.innerHTML='<b>'+[...'TACOS'].map((c,i)=>`<span style="--i:${i}">${c}</span>`).join('')+'</b>';
+const ih=D.getElementById('introH');ih.innerHTML='Treinta años sirviendo México frente a la Barqueta.'.split(' ').map((w,i,arr)=>`<span class="w${i===arr.length-1?' g':''}" style="--i:${i}">${w}</span>`).join(' ');
+const stage=D.getElementById('stage'),dish=D.getElementById('dish'),cv=D.getElementById('cv'),cx=cv.getContext('2d'),sun=D.getElementById('sun');
+const dpr=Math.min(2,devicePixelRatio||1);const L={};let last=-1;
+const load=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(i);i.src=s});
+// plato de Talavera dibujado una vez
+const plate=D.createElement('canvas');
+function makePlate(S){plate.width=plate.height=S;const g=plate.getContext('2d');const c=S/2;
+  const rg=g.createRadialGradient(c,c*.9,S*.05,c,c,c);rg.addColorStop(0,'#fffdf8');rg.addColorStop(.8,'#f4efe6');rg.addColorStop(1,'#dcd4c8');g.fillStyle=rg;g.beginPath();g.arc(c,c,c*.99,0,7);g.fill();
+  g.strokeStyle='#1d3a9e';g.lineWidth=S*.012;g.beginPath();g.arc(c,c,c*.93,0,7);g.stroke();g.lineWidth=S*.005;g.beginPath();g.arc(c,c,c*.77,0,7);g.stroke();
+  for(let i=0;i<24;i++){const a=i/24*Math.PI*2;g.save();g.translate(c+Math.cos(a)*c*.85,c+Math.sin(a)*c*.85);g.rotate(a);g.fillStyle=i%2?'#1d3a9e':'#f2a20c';g.beginPath();g.ellipse(0,0,S*.03,S*.012,0,0,7);g.fill();g.fillStyle='#1d3a9e';g.beginPath();g.arc(S*.045,0,S*.006,0,7);g.fill();g.restore()}
+  g.globalCompositeOperation='source-atop';const sh=g.createRadialGradient(c,c,c*.6,c,c,c);sh.addColorStop(0,'rgba(0,0,0,0)');sh.addColorStop(1,'rgba(60,20,40,.18)');g.fillStyle=sh;g.fillRect(0,0,S,S)}
+function layout(){const W=stage.clientWidth,H=stage.clientHeight,mob=W<860;big.style.fontSize='100px';big.style.fontSize=Math.min(H*.6,(W-(mob?20:60))/big.firstChild.offsetWidth*100)+'px';
+  const s=mob?Math.min(W*1.0,H*.58):Math.min(W*.56,H*.82);dish.style.width=dish.style.height=s+'px';cv.width=cv.height=Math.round(Math.min(1300,s*dpr));makePlate(cv.width);last=-1}
+const rnd=(i,k)=>{const x=Math.sin(i*91.7+k*47.3)*43758.5453;return x-Math.floor(x)};
+// salsa: trazo en zigzag sobre el relleno
+const PATH=[];for(let i=0;i<=60;i++){const t=i/60;PATH.push([.22+t*.56,.32+Math.sin(t*Math.PI*3.5)*.05+Math.sin(t*Math.PI*11)*.008+t*.07])}
+const CIL=[...Array(90)].map((_,i)=>({x:.25+rnd(i,1)*.52,y:.24+rnd(i,2)*.4,t:rnd(i,3),r:rnd(i,4)*6.28,s:.006+rnd(i,5)*.008,c:rnd(i,6)}));
+function draw(c){
+  const S=cv.width;cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,S,S);
+  const pl=ss(0,.12,c),tor=clamp((c-.13)/.17),fil=clamp((c-.34)/.18),sal=ss(.56,.74,c),cil=clamp((c-.76)/.16);
+  cx.translate(S/2,S/2);
+  // plato
+  const pe=eo(pl);cx.save();cx.globalAlpha=Math.min(1,pl*2);cx.scale(.85+.15*pe,.85+.15*pe);cx.rotate((1-pe)*-1.2);cx.shadowColor='rgba(90,0,40,.4)';cx.shadowBlur=40*dpr;cx.shadowOffsetY=20*dpr;cx.drawImage(plate,-S/2,-S/2,S,S);cx.restore();cx.globalAlpha=1;
+  const TS=S*.78;
+  if(tor>0){const e=eb(tor);const sc=1.5-.5*Math.min(1.05,e),rot=(1-eo(tor))*4.5;cx.save();cx.translate(0,-(1-eo(tor))*S*.5);cx.rotate(rot);cx.scale(sc,sc);
+    if(tor<1){cx.shadowColor='rgba(90,0,40,.35)';cx.shadowBlur=30*dpr;cx.shadowOffsetY=40*dpr*(1-tor)}cx.drawImage(L.tortilla,-TS/2,-TS/2,TS,TS);cx.restore()}
+  if(fil>0){const e=eb(fil);const sc=1.35-.35*Math.min(1.04,e);cx.save();cx.translate(0,-(1-eo(fil))*S*.45);cx.scale(sc,sc);cx.globalAlpha=Math.min(1,fil*2.2);
+    if(fil<1){cx.shadowColor='rgba(60,0,20,.35)';cx.shadowBlur=24*dpr;cx.shadowOffsetY=30*dpr*(1-fil)}cx.drawImage(L.relleno,-TS/2,-TS/2,TS,TS);cx.restore();cx.globalAlpha=1}
+  // salsa roja que se dibuja
+  if(sal>0){const n=Math.floor(sal*PATH.length);cx.save();cx.translate(-TS/2,-TS/2);cx.lineCap='round';cx.lineJoin='round';
+    for(const [col,w,dy] of [['rgba(80,0,0,.3)',.014,.004],['#b8230d',.011,0],['rgba(255,150,120,.55)',.0035,-.002]]){cx.strokeStyle=col;cx.lineWidth=w*TS;cx.beginPath();for(let i=0;i<n;i++){const [x,y]=PATH[i];i?cx.lineTo(x*TS,(y+dy)*TS):cx.moveTo(x*TS,(y+dy)*TS)}cx.stroke()}
+    if(sal<1&&n>0){const [x,y]=PATH[n-1];cx.fillStyle='#c3260f';cx.beginPath();cx.arc(x*TS,y*TS,TS*.012,0,7);cx.fill()}cx.restore()}
+  // cilantro y cebolla
+  if(cil>0){cx.save();cx.translate(-TS/2,-TS/2);for(const f of CIL){const k=clamp((cil-f.t*.75)/.25);if(k<=0)continue;const y=f.y*TS-(1-eo(k))*S*.4;cx.save();cx.translate(f.x*TS,y);cx.rotate(f.r+k*2);cx.globalAlpha=Math.min(1,k*3);
+      if(f.c<.7){cx.fillStyle=f.c<.35?'#2f8a2a':'#3fa335';cx.beginPath();cx.ellipse(0,0,f.s*TS,f.s*TS*.55,0,0,7);cx.fill()}else{cx.fillStyle='rgba(250,245,255,.92)';cx.fillRect(-f.s*TS*.6,-f.s*TS*.5,f.s*TS*1.2,f.s*TS)}cx.restore()}cx.restore()}
+}
+const steps=[...D.querySelectorAll('#steps span')],hint=D.getElementById('hint'),hero=D.querySelector('.hero');let cs=0;
+function frame(){const r=hero.getBoundingClientRect(),p=clamp(-r.top/(r.height-innerHeight));const target=clamp((p-.02)/.9);cs+=(target-cs)*.12;if(Math.abs(target-cs)<.0004)cs=target;
+  if(Math.abs(cs-last)>.0003||last<0){draw(cs);last=cs}
+  const ph=[ss(0,.12,cs),clamp((cs-.13)/.17),clamp((cs-.34)/.18),ss(.56,.74,cs),clamp((cs-.76)/.16)];let st=-1;ph.forEach((v,i)=>{if(v>0)st=i});steps.forEach((s,i)=>s.classList.toggle('on',i===st));
+  sun.style.setProperty('--r',(p*120).toFixed(2)+'deg');hint.style.opacity=1-ss(0,.03,p);B.classList.toggle('done',p>.94);requestAnimationFrame(frame)}
+// carta por secciones
+const chips=[...D.querySelectorAll('.chip')],panels=[...D.querySelectorAll('.panel')];
+function show(k){chips.forEach(c=>c.setAttribute('aria-pressed',c.dataset.c===k));panels.forEach(p=>{const on=p.dataset.c===k;p.hidden=!on;if(on)p.querySelectorAll('.it').forEach((it,i)=>{it.style.animation='none';void it.offsetWidth;it.style.animation='';it.style.setProperty('--i',i)})})}
+chips.forEach(c=>c.onclick=()=>{show(c.dataset.c);c.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'})});
+panels[0].querySelectorAll('.it').forEach((it,i)=>it.style.setProperty('--i',i));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -10% 0px'});
+D.querySelectorAll('.rv,#introH').forEach(el=>io.observe(el));
+Promise.all([load('img/tortilla.webp').then(i=>L.tortilla=i),load('img/relleno.webp').then(i=>L.relleno=i)]).then(()=>{layout();addEventListener('resize',()=>{clearTimeout(window.__r);window.__r=setTimeout(layout,150)});requestAnimationFrame(()=>B.classList.add('ready'));if(R){draw(1);B.classList.add('done')}else requestAnimationFrame(frame)});
+})();
+</script>
+</body>
+</html>
