@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#0a0a0a">
 <title>Domofisio, Centro de fisioterapia y rehabilitación en el centro de Sevilla</title>
 <link rel="preload" href="../assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=900&h=1240&q=75">
+<link rel="preload" as="image" href="figura.webp">
 <style>
 @font-face{font-family:Anton;src:url(../assets/fonts/anton-latin-400-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Anton;src:url(../assets/fonts/anton-latin-ext-400-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -27,11 +27,10 @@ h1,h2,h3,h4{margin:0;font-weight:400}
 .hero{position:relative;height:100svh;min-height:600px;overflow:hidden;
   background:radial-gradient(ellipse 46% 58% at 50% 46%,rgba(255,255,255,.075),rgba(255,255,255,0) 70%),var(--bg)}
 .word{position:absolute;left:0;right:0;top:50%;transform:translateY(-52%);text-align:center;white-space:nowrap;color:var(--fg);font-size:22vw;padding:0 var(--pad)}
-.figure{visibility:hidden;position:absolute;left:50%;top:50%;width:clamp(200px,24vw,380px);aspect-ratio:3/4.15;transform:translate(-50%,-50%);z-index:2}
+.figure{visibility:hidden;position:absolute;left:50%;top:50%;z-index:2}
 .figure .float{position:relative;width:100%;height:100%;animation:float 7s ease-in-out infinite alternate}
-.figure img{width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.85) contrast(1.05);
-  box-shadow:0 50px 80px -30px rgba(0,0,0,.95),0 18px 30px -18px rgba(0,0,0,.8)}
-.figure::after{content:"";position:absolute;left:12%;right:12%;bottom:-38px;height:26px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.85),rgba(0,0,0,0));animation:shadow 7s ease-in-out infinite alternate;z-index:-1}
+.figure img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 40px 50px rgba(0,0,0,.75)) brightness(1.06)}
+.figure::after{content:"";position:absolute;left:18%;right:18%;bottom:-18px;height:30px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.9),rgba(0,0,0,0));animation:shadow 7s ease-in-out infinite alternate;z-index:-1}
 @keyframes float{from{transform:translateY(6px)}to{transform:translateY(-10px)}}
 @keyframes shadow{from{transform:scaleX(1);opacity:.9}to{transform:scaleX(.86);opacity:.6}}
 .corner{position:absolute;z-index:3;font-size:12px;line-height:1.5;max-width:30ch}
@@ -115,7 +114,7 @@ footer .meta a+a{margin-left:16px}
   <div class="corner tl"><b>Domofisio</b><span>Centro de fisioterapia y rehabilitación en el centro de Sevilla</span></div>
   <div class="corner tr"><b>Calle Julio César, 4</b><span>Casco Antiguo, Sevilla</span></div>
   <h1 class="word display"><span id="word">DOMOFISIO</span></h1>
-  <div class="figure"><div class="float"><img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=900&h=1240&q=75" alt="" fetchpriority="high"></div></div>
+  <div class="figure" data-ar="0.534"><div class="float"><img src="figura.webp" alt="" fetchpriority="high"></div></div>
   <div class="corner bl"><b>Lunes a jueves</b><span>10:00–14:00, 17:00–20:00</span></div>
   <div class="corner br"><b>Cita previa</b><span>694 43 42 03</span></div>
 </header>
@@ -172,12 +171,13 @@ footer .meta a+a{margin-left:16px}
 
 <script>
 function fit(id,box,maxPx){const el=document.getElementById(id);el.style.fontSize='100px';const s=box/el.offsetWidth*100*0.99;el.parentElement.style.fontSize=Math.min(s,maxPx)+'px';el.style.fontSize=''}
-function run(){const pad=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pad'))||32;const W=document.documentElement.clientWidth-pad*2;fit('word',W,innerHeight*0.6/0.88);fit('word2',W,99999);
+function run(){const pad=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pad'))||32;const W=document.documentElement.clientWidth-pad*2;fit('word',W,innerHeight*0.5/0.88);fit('word2',W,99999);
  const w=document.getElementById('word'),fg=document.querySelector('.figure'),hero=document.querySelector('.hero');const r=w.getBoundingClientRect(),hr=hero.getBoundingClientRect();
  const n=w.textContent.trim().length,lw=r.width/n,mob=innerWidth<820;
- let fw,fh,top;
- if(!mob){fw=Math.min(Math.max(lw*(n<=5?0.72:1.25),150),400);fh=Math.min(fw*1.75,hr.height*0.78);top=(hr.height-fh)/2;}
- else{fw=Math.min(innerWidth*0.5,240);fh=fw*1.4;top=(r.top-hr.top)+r.height*0.62;w.parentElement.style.transform='translateY(-95%)';}
+ const ar=parseFloat(fg.dataset.ar)||0.7,H=hr.height,HW=hr.width;let fw,fh,top;
+ if(!mob){ if(ar<0.8){fh=H*0.8;fw=fh*ar;}else if(ar<1.15){fh=H*0.56;fw=fh*ar;}else{fw=Math.min(HW*0.5,860);fh=fw/ar;} top=(r.top-hr.top)+r.height*0.5-fh*0.5+H*0.05; }
+ else{ w.parentElement.style.transform='translateY(-120%)';const r2=w.getBoundingClientRect(); if(ar<1.15){fh=H*0.44;fw=fh*ar;}else{fw=HW*0.92;fh=fw/ar;} top=(r2.top-hr.top)+r2.height*0.45; }
+ top=Math.max(top,(mob?110:70));top=Math.min(top,H-fh-(mob?90:40));
  fg.style.width=fw+'px';fg.style.height=fh+'px';fg.style.aspectRatio='auto';fg.style.top=top+'px';fg.style.transform='translateX(-50%)';fg.style.visibility='visible';}
 (document.fonts?document.fonts.ready:Promise.resolve()).then(run);addEventListener('resize',run);
 </script>
