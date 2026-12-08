@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f4f6f8">
+<title>Óptica PISA, optometría clínica en Mairena del Aljarafe</title>
+<meta name="description" content="Óptica PISA en Mairena del Aljarafe. Examen visual completo, control de miopía, orto-K, lentes esclerales y contactología avanzada. 5,0 en Google.">
+<style>
+@font-face{font-family:Fg;src:url(../assets/fonts/familjen-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Fg;src:url(../assets/fonts/familjen-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Ak;src:url(../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Ak;src:url(../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--bg:#f4f6f8;--wh:#ffffff;--ink:#0b1b2b;--mu:#5c6b7a;--ln:#dfe5eb;--acc:#0f5fd7;--acc2:#e9f1fd;--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Ak,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:Fg,sans-serif;font-weight:600;letter-spacing:-.025em;line-height:1.02}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .16s var(--ease),background-color .25s,box-shadow .25s}
+.btn:active{transform:scale(.97)}
+.btn.p{background:var(--ink);color:#fff}.btn.p:hover{background:#13304d}
+.btn.s{background:var(--wh);border:1px solid var(--ln)}.btn.s:hover{border-color:var(--ink)}
+
+.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;padding-top:max(14px,env(safe-area-inset-top));transition:background-color .4s,box-shadow .4s}
+.top.on{background:rgba(244,246,248,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--ln)}
+.top b{font-family:Fg,sans-serif;font-weight:600;font-size:20px;letter-spacing:-.02em}
+.top b span{color:var(--acc)}
+.top .btn{min-height:42px;padding:0 18px;font-size:14px}
+
+/* portada: la carta de agudeza visual */
+.hero{height:330vh;height:330svh;position:relative}
+.hero .st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center;background:radial-gradient(ellipse 70% 60% at 50% 45%,#ffffff,var(--bg) 70%)}
+.chart{position:relative;text-align:center;font-family:Fg,sans-serif;font-weight:600;color:var(--ink);line-height:1.08;user-select:none}
+.chart div{white-space:nowrap;letter-spacing:.16em}
+.layer{will-change:filter,transform}
+#blur{filter:blur(12px)}
+#sharp{position:absolute;inset:0;-webkit-mask-image:radial-gradient(circle var(--r,0px) at var(--x,50%) var(--y,50%),#000 98%,transparent 100%);mask-image:radial-gradient(circle var(--r,0px) at var(--x,50%) var(--y,50%),#000 98%,transparent 100%)}
+.ring{position:absolute;width:calc(var(--r,0px) * 2);height:calc(var(--r,0px) * 2);border-radius:50%;border:2px solid var(--ink);box-shadow:0 0 0 10px rgba(11,27,43,.05),inset 0 0 40px rgba(15,95,215,.08);pointer-events:none;transform:translate(-50%,-50%);opacity:0}
+.dio{font-family:Fg,sans-serif;position:absolute;left:50%;top:max(86px,11vh);transform:translateX(-50%);display:flex;align-items:baseline;gap:12px;background:var(--wh);border:1px solid var(--ln);border-radius:999px;padding:8px 18px;font-size:14px;color:var(--mu);white-space:nowrap}
+.dio b{font-family:Fg,sans-serif;font-size:20px;color:var(--ink);font-feature-settings:"tnum";min-width:4.2ch;text-align:right}
+.hcap{position:absolute;left:0;right:0;bottom:max(10vh,80px);text-align:center;padding:0 20px}
+.hcap .q{position:absolute;left:0;right:0;bottom:calc(-1 * max(10vh,80px) + 22px);font-size:14px;color:var(--mu);padding:0 20px}
+.hcap h1{font-size:clamp(34px,6.4vw,76px);max-width:15ch;margin:0 auto;opacity:0;transform:translateY(16px)}
+.hcap p{color:var(--mu);max-width:44ch;margin:14px auto 0;opacity:0}
+.hcap .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px;opacity:0}
+.gstar{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--ink)}
+
+/* ojo */
+.eye{height:300vh;height:300svh;position:relative;background:var(--ink);color:#eaf1f8}
+.eye .st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;align-content:center}
+.eye .g{display:grid;gap:24px;align-items:center}
+.eye h2{font-size:clamp(34px,6vw,64px);color:#fff}
+.eye p{color:#a9bccf;max-width:42ch;margin-top:14px}
+.eye .lab{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.eye .lab span{font-size:14px;border:1px solid #2a4560;border-radius:999px;padding:6px 14px;color:#a9bccf;transition:all .4s}
+.eye .lab span.on{background:#fff;color:var(--ink);border-color:#fff}
+#eyeSvg{width:100%;max-width:640px;justify-self:center;overflow:visible}
+
+/* servicios */
+.serv{padding:130px 0 100px}
+.serv h2,.marcas h2,.ayudas h2,.visita h2{font-size:clamp(40px,8vw,88px)}
+.serv .sub{color:var(--mu);margin-top:14px;max-width:46ch}
+.sl{margin-top:50px;border-top:1px solid var(--ln)}
+.si{display:grid;grid-template-columns:1fr;gap:6px;padding:24px 0;border-bottom:1px solid var(--ln);position:relative}
+.si h3{font-size:clamp(22px,3vw,30px)}
+.si p{color:var(--mu);max-width:56ch}
+.si:before{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--ink);transition:width .7s var(--ease)}
+.si.in:before{width:100%}
+
+/* reseñas */
+.rev{padding:110px 0;background:var(--wh);border-block:1px solid var(--ln);text-align:center}
+.rev .n{font-family:Fg,sans-serif;font-weight:600;font-size:clamp(120px,26vw,280px);line-height:.85;letter-spacing:-.05em}
+.rev p{color:var(--mu);margin-top:14px;font-family:Fg,sans-serif;font-weight:500}
+.rev blockquote{max-width:34ch;margin:40px auto 0;font-size:clamp(20px,2.6vw,28px);font-family:Fg,sans-serif;font-weight:500;letter-spacing:-.01em}
+
+/* marcas */
+.marcas{padding:120px 0 80px;overflow:hidden}
+.mq{margin-top:40px;white-space:nowrap;border-block:1px solid var(--ln);padding:22px 0}
+.mq div{display:inline-block;animation:mq 36s linear infinite;font-family:Fg,sans-serif;font-weight:600;font-size:clamp(28px,4vw,46px);letter-spacing:-.02em;color:#9aa8b6}
+.mq span{margin:0 28px}
+.mq span:nth-child(3n){color:var(--ink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.marcas .note{color:var(--mu);margin-top:22px;max-width:60ch}
+
+/* ayudas */
+.ayudas{padding:110px 0}
+.ag{display:grid;gap:16px;margin-top:40px}
+.ai{background:var(--wh);border:1px solid var(--ln);border-radius:20px;padding:30px 26px}
+.ai b{display:block;font-family:Fg,sans-serif;font-weight:600;font-size:clamp(48px,7vw,72px);letter-spacing:-.04em;line-height:1;color:var(--acc)}
+.ai h3{font-size:24px;margin-top:12px}
+.ai p{color:var(--mu);margin-top:8px}
+
+/* visita */
+.visita{padding:110px 0 120px;background:var(--ink);color:#eaf1f8}
+.visita h2{color:#fff}
+.vg{display:grid;gap:36px;margin-top:40px}
+.vg h3{font-family:Ak,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8fa6bd;margin-bottom:10px}
+.vg p{font-size:19px;line-height:1.5;font-family:Fg,sans-serif;font-weight:500}
+.visita .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px}
+.visita .btn.s{background:transparent;color:#fff;border-color:#2a4560}
+.visita .btn.p{background:#fff;color:var(--ink)}
+footer{background:var(--ink);color:#8fa6bd;font-size:13px;padding:0 0 calc(34px + env(safe-area-inset-bottom))}
+footer .w{border-top:1px solid #1f3650;padding-top:28px;display:grid;gap:6px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (min-width:861px){
+  .top{padding:20px 40px}
+  .eye .g{grid-template-columns:.9fr 1.1fr;gap:60px}
+  .si{grid-template-columns:.9fr 1.1fr;gap:40px;align-items:baseline}
+  .ag{grid-template-columns:1fr 1fr}
+  .vg{grid-template-columns:1fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top"><b>Óptica <span>PISA</span></b><a class="btn p" href="tel:+34614877674">Pedir cita</a></header>
+<main>
+<section class="hero" id="hero">
+  <div class="st" id="hst">
+    <div class="dio" id="dio"><span>graduación</span><b id="dv">−3,75</b></div>
+    <div class="chart" id="chart" aria-hidden="true">
+      <div class="layer" id="blur"></div>
+      <div class="layer" id="sharp"></div>
+    </div>
+    <i class="ring" id="ring"></i>
+    <div class="hcap">
+      <p class="q" id="q">Así ve una persona con miopía. Desliza para graduarla.</p>
+      <h1 id="h1">Ver bien empieza por medir bien.</h1>
+      <p id="hp">Optometría clínica en Mairena del Aljarafe: examen visual completo, control de miopía y contactología avanzada.</p>
+      <div class="btns" id="hb"><a class="btn p" href="tel:+34614877674">Pedir cita: 614 87 76 74</a><a class="btn s" href="#servicios"><span class="gstar">5,0 en Google</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="eye" id="eye">
+  <div class="st"><div class="w g">
+    <div>
+      <h2 class="rv">La miopía también se puede frenar.</h2>
+      <p class="rv">En los niños, la miopía suele aumentar cada año. Con lentes de control de miopía, lentillas específicas u orto-K, la luz vuelve a enfocar donde debe: en la retina.</p>
+      <div class="lab"><span id="l1" class="on">Ojo con miopía</span><span id="l2">Con lente de control</span></div>
+    </div>
+    <svg id="eyeSvg" viewBox="0 0 640 400" aria-label="Esquema del ojo: la luz enfoca delante de la retina y, con la lente, sobre ella">
+      <defs><radialGradient id="eg" cx="70%" cy="50%" r="60%"><stop offset="0" stop-color="#16324f"/><stop offset="1" stop-color="#0d2236"/></radialGradient></defs>
+      <circle cx="380" cy="200" r="160" fill="url(#eg)" stroke="#3b5e82" stroke-width="2"/>
+      <path d="M232 128 C196 160 196 240 232 272" fill="none" stroke="#7fa6cf" stroke-width="3"/>
+      <ellipse cx="262" cy="200" rx="22" ry="62" fill="rgba(160,200,240,.18)" stroke="#a9c8ea" stroke-width="2"/>
+      <path d="M470 70 A160 160 0 0 1 470 330" fill="none" stroke="#ffb547" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+      <text x="520" y="66" fill="#ffb547" font-family="Ak,sans-serif" font-size="15">retina</text>
+      <g id="corr" opacity="0"><path d="M88 132 Q104 200 88 268 L116 268 Q100 200 116 132 Z" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="2"/><text x="64" y="300" fill="#fff" font-family="Ak,sans-serif" font-size="14">lente</text></g>
+      <g id="rays" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"></g>
+      <circle id="fp" cx="440" cy="200" r="6" fill="#ffb547"/>
+    </svg>
+  </div></div>
+</section>
+
+<section class="serv w" id="servicios">
+  <h2 class="rv">Lo que hacemos</h2>
+  <p class="sub rv">Una óptica con enfoque clínico: primero medimos y entendemos tu visión, después elegimos la lente.</p>
+  <div class="sl">
+    <div class="si rv"><h3>Examen visual completo</h3><p>Graduación, salud ocular y visión binocular, con pruebas diagnósticas avanzadas.</p></div>
+    <div class="si rv"><h3>Control de miopía</h3><p>Stellest 2.0, Superkid, lentillas MiSight y ortoqueratología para frenar su avance en niños.</p></div>
+    <div class="si rv"><h3>Ortoqueratología</h3><p>Lentes que se usan al dormir y te dejan ver sin gafas durante el día.</p></div>
+    <div class="si rv"><h3>Lentes esclerales</h3><p>Para queratocono y córneas irregulares que no se adaptan a una lentilla normal.</p></div>
+    <div class="si rv"><h3>Lentillas, también multifocales</h3><p>Adaptación personalizada, lentillas terapéuticas y seguimiento.</p></div>
+    <div class="si rv"><h3>Visión infantil y baja visión</h3><p>Revisión visual para niños y valoración de baja visión.</p></div>
+  </div>
+</section>
+
+<section class="rev" id="rev">
+  <div class="n" id="rn">0,0</div>
+  <p>en Google, con más de 140 reseñas</p>
+  <blockquote class="rv">Atención personalizada, cita a cita, con el mismo optometrista.</blockquote>
+</section>
+
+<section class="marcas" id="marcas">
+  <div class="w"><h2 class="rv">Lentes y monturas</h2></div>
+  <div class="mq" aria-label="Marcas: Varilux, ZEISS, INDO, Tom Ford, Persol, Ray-Ban, Etnia Barcelona, Emporio Armani, Ralph Lauren, Michael Kors, Lool, Kaleos"><div><span>Varilux</span><span>ZEISS</span><span>INDO</span><span>Tom Ford</span><span>Persol</span><span>Ray-Ban</span><span>Etnia Barcelona</span><span>Emporio Armani</span><span>Ralph Lauren</span><span>Michael Kors</span><span>Lool</span><span>Kaleos</span><span>Varilux</span><span>ZEISS</span><span>INDO</span><span>Tom Ford</span><span>Persol</span><span>Ray-Ban</span><span>Etnia Barcelona</span><span>Emporio Armani</span><span>Ralph Lauren</span><span>Michael Kors</span><span>Lool</span><span>Kaleos</span></div></div>
+  <p class="w note rv">Centramos tus lentes con Visioffice 3, una medición digital de cómo llevas la montura. Lentillas de CooperVision y Alcon.</p>
+</section>
+
+<section class="ayudas w">
+  <h2 class="rv">Ayudas</h2>
+  <div class="ag">
+    <div class="ai rv"><b>100 €</b><h3>Plan VEO</h3><p>Ayuda de hasta 100 € para gafas y lentes de los más pequeños.</p></div>
+    <div class="ai rv"><b>+65</b><h3>Tarjeta 65</h3><p>Descuento con la Tarjeta 65 de la Junta de Andalucía para mayores de 65.</p></div>
+  </div>
+</section>
+
+<section class="visita" id="visita">
+  <div class="w">
+    <h2 class="rv">Ven a vernos</h2>
+    <div class="vg">
+      <div class="rv"><h3>Dónde</h3><p>Calle Manufactura, 8, local B<br>41927 Mairena del Aljarafe</p></div>
+      <div class="rv"><h3>Horario</h3><p>Lunes a viernes<br>9:30 a 13:30 y 17:00 a 20:30</p></div>
+      <div class="rv"><h3>Contacto</h3><p><a href="tel:+34614877674">614 87 76 74</a><br><a href="mailto:opticapisasevilla@gmail.com">opticapisasevilla@gmail.com</a></p></div>
+    </div>
+    <div class="btns rv"><a class="btn p" href="tel:+34614877674">Llamar y pedir cita</a><a class="btn s" href="https://www.google.com/maps/search/?api=1&query=%C3%93ptica+PISA+Calle+Manufactura+8+Mairena+del+Aljarafe" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+</section>
+</main>
+<footer><div class="w"><span>Óptica PISA. Óptico optometrista colegiado nº 26500, NICA 68625.</span><span>Propuesta de rediseño de RenuevaWeb, no es la web oficial.</span></div></footer>
+
+<script>
+(()=>{const $=id=>document.getElementById(id),cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),seg=(p,a,b)=>cl((p-a)/(b-a)),eo=t=>1-Math.pow(1-t,3),io=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function prog(el){const r=el.getBoundingClientRect();return {p:cl(-r.top/(r.height-innerHeight)),v:r.bottom>0&&r.top<innerHeight}}
+// carta de optotipos
+const ROWS=[['E',1],['F P',.62],['T O Z',.46],['L P E D',.36],['P E C F D',.28],['E D F C Z P',.22],['F E L O P Z D',.17],['D E F P O T E C',.135]];
+function build(){const H=innerHeight,base=Math.min(H*.155,innerWidth*.38);const html=ROWS.map(([t,s])=>`<div style="font-size:${(base*s).toFixed(1)}px">${t}</div>`).join('');$('blur').innerHTML=html;$('sharp').innerHTML=html}
+build();addEventListener('resize',build);
+const hero=$('hero'),chart=$('chart'),blur=$('blur'),sharp=$('sharp'),ring=$('ring'),dv=$('dv'),q=$('q'),h1=$('h1'),hp=$('hp'),hb=$('hb'),dio=$('dio'),top=$('top');
+let mx=null,my=null;addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX;my=e.clientY}},{passive:true});
+let cur=0,t0=performance.now();
+// ojo
+const rays=$('rays'),fp=$('fp'),corr=$('corr'),eye=$('eye');let ep=0;
+const YS=[150,175,200,225,250];
+function drawEye(k){const fx=402+k*66,corrK=k;let d='';
+ YS.forEach(y=>{const y0=200+(y-200)*(1+corrK*.25);const lx=262,ly=200+(y-200)*(1+corrK*.25)*.92;
+  const sx=corrK>0?102:0;d+=`M0 ${y}L${sx} ${y}`;if(corrK>0)d+=`L${lx} ${ly}`;else d+=`L${lx} ${y}`;
+  const yl=corrK>0?ly:y;const slope=(200-yl)/(fx-lx);const ex=Math.min(538,fx+(538-fx));const ey=200+slope*(ex-fx);d+=`L${fx} 200L${ex} ${ey}`});
+ rays.setAttribute('d','');rays.innerHTML=`<path d="${d}" opacity=".9"/>`;fp.setAttribute('cx',fx);corr.setAttribute('opacity',corrK);
+ $('l1').classList.toggle('on',k<.5);$('l2').classList.toggle('on',k>=.5)}
+(function f(now){requestAnimationFrame(f);const t=(now-t0)/1000;
+ const h=prog(hero);
+ if(h.v){cur+=(h.p-cur)*.12;const p=cur;
+  const fix=io(seg(p,.05,.6));const b=12*(1-fix);blur.style.filter=`blur(${b.toFixed(2)}px)`;
+  dv.textContent=(fix>=.999?'0,00':'−'+(3.75*(1-fix)).toFixed(2).replace('.',','));
+  // lente: ratón en ordenador, recorrido automático en móvil
+  const cr=chart.getBoundingClientRect();let x,y;
+  if(mx!==null){x=mx;y=my}else{x=innerWidth/2+Math.sin(t*.7)*cr.width*.32;y=cr.top+cr.height*.45+Math.cos(t*.9)*cr.height*.25}
+  const lensOn=1-seg(p,.45,.6),R=Math.min(innerWidth,innerHeight)*.14*lensOn;
+  sharp.style.setProperty('--r',R+'px');sharp.style.setProperty('--x',(x-cr.left)+'px');sharp.style.setProperty('--y',(y-cr.top)+'px');
+  ring.style.setProperty('--r',R+'px');ring.style.left=x+'px';ring.style.top=y+'px';ring.style.opacity=lensOn*seg(p,0,.02+0.0001)>0?lensOn:lensOn;
+  const out=io(seg(p,.62,.9));chart.style.transform=`translateY(${-out*12}vh) scale(${1-out*.45})`;chart.style.opacity=1-out*.82;
+  q.style.opacity=1-seg(p,.4,.55);dio.style.opacity=1-seg(p,.7,.85);
+  const c=eo(seg(p,.66,.92));h1.style.opacity=c;h1.style.transform=`translateY(${(1-c)*16}px)`;hp.style.opacity=eo(seg(p,.74,.96));hb.style.opacity=eo(seg(p,.8,1))}
+ top.classList.toggle('on',scrollY>innerHeight*.6);
+ const e=prog(eye);if(e.v){ep+=(e.p-ep)*.12;drawEye(io(seg(ep,.25,.7)))}
+})(t0);
+const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ob.unobserve(e.target);if(e.target.id==='rev')count()}}),{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.rv,.si,#rev').forEach(x=>ob.observe(x));
+function count(){const t0=performance.now();(function k(now){const t=cl((now-t0)/1500),e=eo(t);$('rn').textContent=(5*e).toFixed(1).replace('.',',');if(t<1)requestAnimationFrame(k)})(t0)}
+})();
+</script>
+</body>
+</html>
