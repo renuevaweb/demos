@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f0d0c">
+<title>Orzáez Barber, barbería en Mairena del Aljarafe</title>
+<meta name="description" content="Barbería en Mairena del Aljarafe. Corte, barba y bonos. 5,0 en Booksy con 464 reseñas. Avenida de la Filosofía 18.">
+<link rel="preload" href="fade/000.webp" as="image">
+<style>
+@font-face{font-family:Six;src:url(../assets/fonts/six-caps-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Hk;src:url(../assets/fonts/hanken-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Hk;src:url(../assets/fonts/hanken-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Jb;src:url(../assets/fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2");font-display:swap}
+:root{--bg:#0f0d0c;--bg2:#171412;--bone:#eee6d8;--mu:#9b9086;--brass:#c39a52;--red:#a8322a;--ln:rgba(238,230,216,.12);--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;background:var(--bg)}
+body{background:var(--bg);color:var(--bone);font:400 17px/1.6 Hk,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.six{font-family:Six,Impact,sans-serif;font-weight:400;line-height:.86;letter-spacing:.005em;text-transform:uppercase}
+.mono{font-family:Jb,ui-monospace,monospace;font-feature-settings:"tnum"}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:2px;font-weight:600;font-size:15px;letter-spacing:.04em;transition:transform .16s var(--ease),background-color .25s,color .25s}
+.btn:active{transform:scale(.97)}
+.btn.b{background:var(--brass);color:#14100c}.btn.b:hover{background:#d3ac66}
+.btn.o{border:1px solid rgba(238,230,216,.35)}.btn.o:hover{border-color:var(--bone)}
+
+.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;padding-top:max(14px,env(safe-area-inset-top));transition:background-color .4s}
+.top.on{background:rgba(15,13,12,.86);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.top b{font-family:Six,sans-serif;font-weight:400;font-size:30px;letter-spacing:.04em;line-height:1}
+.top .btn{min-height:42px;padding:0 18px;font-size:13px}
+
+/* portada: el nombre cortado */
+.hero{height:320vh;height:320svh;position:relative}
+.hero .st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center}
+.hero .bgv{position:absolute;inset:0;background:url(fade/000.webp) center/cover;opacity:0;filter:brightness(.55) saturate(.9);transform:scale(1.15)}
+.name{position:relative;width:100%;text-align:center}
+.name .half{display:block;font-family:Six,sans-serif;font-size:min(46vw,64vh);line-height:.8;color:var(--bone);text-transform:uppercase;letter-spacing:.01em;white-space:nowrap;will-change:transform;padding-top:.12em}
+.name .a{clip-path:polygon(0 0,100% 0,100% 38%,0 62%)}
+.name .b2{position:absolute;inset:0;clip-path:polygon(0 62%,100% 38%,100% 100%,0 100%)}
+.blade{position:absolute;left:-10%;width:120%;top:50%;height:2px;background:linear-gradient(90deg,transparent,var(--brass) 20%,#fff 50%,var(--brass) 80%,transparent);transform-origin:left center;transform:rotate(-13deg) scaleX(0);box-shadow:0 0 18px rgba(195,154,82,.8)}
+.hcopy{position:absolute;left:0;right:0;bottom:max(12vh,90px);text-align:center;padding:0 20px;opacity:0;transform:translateY(20px)}
+.hcopy h1{font-weight:400;font-size:clamp(17px,2.2vw,22px);max-width:30ch;margin:0 auto;color:var(--bone)}
+.hcopy .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.hint{position:absolute;left:0;right:0;bottom:24px;text-align:center;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mu)}
+.rating{position:absolute;top:max(84px,12vh);left:0;right:0;text-align:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.rating b{color:var(--brass);font-weight:600}
+
+/* cinta de servicios */
+.tape{border-block:1px solid var(--ln);overflow:hidden;white-space:nowrap;padding:16px 0;background:var(--bg2)}
+.tape div{display:inline-block;animation:mq 32s linear infinite;font-family:Six,sans-serif;font-size:44px;line-height:1;text-transform:uppercase;letter-spacing:.04em}
+.tape span{margin:0 26px}.tape i{display:inline-block;width:46px;height:2px;background:var(--brass);vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* el degradado, fotograma a fotograma */
+.fade{height:420vh;height:420svh;position:relative}
+.fade .st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#fv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fade .sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,13,12,.85),rgba(15,13,12,.1) 55%),linear-gradient(0deg,rgba(15,13,12,.7),transparent 40%)}
+.fade .tx{position:absolute;left:max(20px,6vw);bottom:14vh;max-width:460px;opacity:0;transform:translateY(24px)}
+.fade .tx h2{font-family:Six,sans-serif;font-weight:400;font-size:clamp(64px,11vw,150px);line-height:.86;text-transform:uppercase}
+.fade .tx p{color:#d9d0c3;margin-top:14px;max-width:34ch}
+.bar{position:absolute;right:max(20px,4vw);top:50%;transform:translateY(-50%);width:2px;height:40vh;background:rgba(238,230,216,.18)}
+.bar i{position:absolute;left:0;top:0;width:2px;height:0;background:var(--brass)}
+.bar span{position:absolute;right:12px;font-size:11px;letter-spacing:.16em;color:var(--mu);white-space:nowrap}
+
+/* precios */
+.precios{padding:130px 0 90px}
+.precios h2,.equipo h2,.visita h2{font-family:Six,sans-serif;font-weight:400;font-size:clamp(80px,17vw,200px);line-height:.84;text-transform:uppercase}
+.precios .sub{color:var(--mu);margin-top:18px;max-width:46ch}
+.list{margin-top:50px;border-top:1px solid var(--ln)}
+.it{display:grid;grid-template-columns:1fr auto;gap:6px 18px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--ln)}
+.it h3{font-weight:600;font-size:20px}
+.it .p{font-size:22px;color:var(--brass)}
+.it small{grid-column:1/-1;color:var(--mu);font-size:14px}
+.it .ln{display:none}
+.bonos{margin-top:46px;display:grid;gap:16px}
+.bono{position:relative;padding:28px 24px;border:1px solid rgba(195,154,82,.45);background:linear-gradient(135deg,rgba(195,154,82,.08),transparent 60%)}
+.bono h3{font-family:Six,sans-serif;font-weight:400;font-size:54px;line-height:.9;text-transform:uppercase}
+.bono .p{font-size:26px;color:var(--brass);margin-top:8px}
+.bono p{color:var(--mu);margin-top:8px;font-size:15px}
+.bono .tag{position:absolute;top:-12px;right:18px;background:var(--brass);color:#14100c;font-size:12px;font-weight:600;letter-spacing:.06em;padding:4px 10px}
+
+/* reseñas */
+.score{padding:110px 0;text-align:center;border-block:1px solid var(--ln);background:radial-gradient(ellipse at 50% 0%,rgba(195,154,82,.1),transparent 60%)}
+.score .n{font-family:Six,sans-serif;font-size:clamp(150px,34vw,360px);line-height:.8;color:var(--bone)}
+.stars{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.stars svg{width:34px;height:34px}
+.stars path{fill:none;stroke:var(--brass);stroke-width:1.5;stroke-dasharray:80;stroke-dashoffset:80;transition:stroke-dashoffset 1.2s var(--ease),fill .6s .9s}
+.score.in .stars path{stroke-dashoffset:0;fill:var(--brass)}
+.score p{color:var(--mu);margin-top:16px}
+
+/* equipo */
+.equipo{padding:120px 0}
+.team{margin-top:40px;display:grid;gap:0;border-top:1px solid var(--ln)}
+.team div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:22px 0;border-bottom:1px solid var(--ln)}
+.team b{font-family:Six,sans-serif;font-weight:400;font-size:clamp(48px,9vw,96px);line-height:.9;text-transform:uppercase}
+.team span{color:var(--mu);font-size:14px;text-align:right}
+
+/* visita */
+.visita{padding:110px 0 120px;background:var(--bg2)}
+.vg{display:grid;gap:40px;margin-top:40px}
+.vg h3{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mu);font-weight:400;margin-bottom:10px}
+.vg p{font-size:20px;line-height:1.45}
+.vg .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+footer{padding:36px 0 calc(36px + env(safe-area-inset-bottom));color:var(--mu);font-size:13px;border-top:1px solid var(--ln)}
+footer .w{display:grid;gap:6px}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.mask{overflow:hidden}.mask>*{display:block;transform:translateY(102%);transition:transform 1.1s var(--ease)}.mask.in>*{transform:none}
+
+@media (min-width:861px){
+  .top{padding:20px 40px}
+  .it{grid-template-columns:auto 1fr auto}.it .ln{display:block;border-bottom:1px dotted rgba(238,230,216,.25);transform:translateY(-6px)}.it small{grid-column:1/-1}
+  .bonos{grid-template-columns:1fr 1fr}
+  .vg{grid-template-columns:1fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top"><b>Orzáez</b><a class="btn b" href="https://booksy.com/es-es/71270_orzaez-barber_barberia_29895_mairena-del-aljarafe" target="_blank" rel="noopener">Pedir cita</a></header>
+<main>
+<section class="hero" id="hero">
+  <div class="st">
+    <div class="bgv" id="bgv"></div>
+    <p class="rating" id="rating"><b>5,0</b> en Booksy con 464 reseñas</p>
+    <div class="name" aria-label="Orzáez Barber">
+      <span class="half a" id="ha">Orzáez</span>
+      <span class="half b2" id="hb" aria-hidden="true">Orzáez</span>
+      <i class="blade" id="blade"></i>
+    </div>
+    <div class="hcopy" id="hcopy"><h1>Barbería en Mairena del Aljarafe. Corte, barba y bonos, con cita en un minuto.</h1><div class="btns"><a class="btn b" href="https://booksy.com/es-es/71270_orzaez-barber_barberia_29895_mairena-del-aljarafe" target="_blank" rel="noopener">Reservar en Booksy</a><a class="btn o" href="#precios">Ver precios</a></div></div>
+    <p class="hint" id="hint">Desliza</p>
+  </div>
+</section>
+
+<div class="tape" aria-hidden="true"><div><span>Corte</span><i></i><span>Barba</span><i></i><span>Afeitado de cabeza</span><i></i><span>Bonos</span><i></i><span>Lavado y peinado</span><i></i><span>Corte</span><i></i><span>Barba</span><i></i><span>Afeitado de cabeza</span><i></i><span>Bonos</span><i></i><span>Lavado y peinado</span><i></i></div></div>
+
+<section class="fade" id="fade">
+  <div class="st">
+    <canvas id="fv" width="480" height="910" aria-label="Degradado hecho a máquina"></canvas>
+    <div class="sh"></div>
+    <div class="tx" data-at="0,.34"><h2>Degradado<br>a mano</h2><p>Máquina, peine y paciencia. Sin prisas aunque haya cola.</p></div>
+    <div class="tx" data-at=".34,.68"><h2>Treinta<br>minutos</h2><p>Lo que dura un corte. Entras con cita y sales a la hora que te dijimos.</p></div>
+    <div class="tx" data-at=".68,1.1"><h2>Cada línea<br>en su sitio</h2><p>Repasamos contornos y nuca antes de quitarte la capa.</p></div>
+    <div class="bar" aria-hidden="true"><i id="fbar"></i></div>
+  </div>
+</section>
+
+<section class="precios w" id="precios">
+  <h2 class="mask"><span>Precios</span></h2>
+  <p class="sub rv">Los mismos que en Booksy. Sin suplementos.</p>
+  <div class="list">
+    <div class="it rv"><h3>Corte de pelo</h3><span class="ln"></span><span class="p mono">14,00 €</span><small>30 minutos</small></div>
+    <div class="it rv"><h3>Corte + barba</h3><span class="ln"></span><span class="p mono">19,00 €</span><small>45 minutos</small></div>
+    <div class="it rv"><h3>Arreglo de barba</h3><span class="ln"></span><span class="p mono">9,00 €</span><small>20 minutos</small></div>
+    <div class="it rv"><h3>Barba + afeitado de cabeza</h3><span class="ln"></span><span class="p mono">14,00 €</span><small>30 minutos</small></div>
+    <div class="it rv"><h3>Lavado de cabeza con peinado</h3><span class="ln"></span><span class="p mono">3,00 €</span><small>15 minutos</small></div>
+  </div>
+  <div class="bonos">
+    <div class="bono rv"><span class="tag">Bono</span><h3>4 cortes<br>en 2 meses</h3><p class="p mono">45,00 €</p><p>Sale a 11,25 € el corte. Se paga en la primera visita.</p></div>
+    <div class="bono rv"><span class="tag">Bono</span><h3>4 cortes + barba<br>en 2 meses</h3><p class="p mono">65,00 €</p><p>Sale a 16,25 € la visita. Se paga en la primera visita.</p></div>
+  </div>
+</section>
+
+<section class="score" id="score">
+  <div class="n" id="sn">0,0</div>
+  <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg></div>
+  <p>de 5 en Booksy, con <span class="mono" id="rc">0</span> reseñas</p>
+</section>
+
+<section class="equipo w">
+  <h2 class="mask"><span>El equipo</span></h2>
+  <div class="team">
+    <div class="rv"><b>Javier Orzáez</b><span>barbero y fundador</span></div>
+    <div class="rv"><b>Samuel Gil</b><span>barbero</span></div>
+  </div>
+</section>
+
+<section class="visita" id="visita">
+  <div class="w">
+    <h2 class="mask"><span>Ven</span></h2>
+    <div class="vg">
+      <div class="rv"><h3>Dónde</h3><p>Avenida de la Filosofía, 18, local 1<br>41927 Mairena del Aljarafe</p></div>
+      <div class="rv"><h3>Horario</h3><p>Mañanas de 10:00 a 14:00<br>Tardes de 15:30 a 19:00</p><p style="font-size:14px;color:var(--mu);margin-top:8px">Los días y huecos libres, siempre al día en Booksy.</p></div>
+      <div class="rv"><h3>Cita</h3><p>Reserva en Booksy y elige barbero y hora.</p><div class="btns"><a class="btn b" href="https://booksy.com/es-es/71270_orzaez-barber_barberia_29895_mairena-del-aljarafe" target="_blank" rel="noopener">Pedir cita</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Orz%C3%A1ez+Barber+Mairena+del+Aljarafe" target="_blank" rel="noopener">Cómo llegar</a></div></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="w"><span>Orzáez Barber, Mairena del Aljarafe</span><span>Propuesta de rediseño de RenuevaWeb, no es la web oficial. Vídeo: Pexels.</span></div></footer>
+
+<script>
+(()=>{const $=id=>document.getElementById(id),cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),seg=(p,a,b)=>cl((p-a)/(b-a)),eo=t=>1-Math.pow(1-t,3),io=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function prog(el){const r=el.getBoundingClientRect();return {p:cl(-r.top/(r.height-innerHeight)),v:r.bottom>0&&r.top<innerHeight}}
+const hero=$('hero'),ha=$('ha'),hb=$('hb'),blade=$('blade'),hcopy=$('hcopy'),bgv=$('bgv'),hint=$('hint'),rating=$('rating'),top=$('top');
+const fade=$('fade'),cv=$('fv'),g=cv.getContext('2d'),fbar=$('fbar'),txs=[...fade.querySelectorAll('.tx')];
+// fotogramas
+const N=48,F=[];function ld(i){const im=new Image();im.decoding='async';im.onload=()=>{if(i===0)g.drawImage(im,0,0,480,910)};im.src='fade/'+String(i).padStart(3,'0')+'.webp';F[i]=im}
+ld(0);new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){for(let i=1;i<N;i++)ld(i);o.disconnect()}},{rootMargin:'200% 0px'}).observe(fade);
+let last=-1;function draw(i){let j=i;while(j>0&&!(F[j]&&F[j].complete&&F[j].naturalWidth))j--;if(j!==last&&F[j]&&F[j].naturalWidth){g.drawImage(F[j],0,0,480,910);last=j}}
+// canvas cubriendo como object-fit:cover
+function fit(){const W=innerWidth,H=innerHeight,s=Math.max(W/480,H/910);cv.style.width=480*s+'px';cv.style.height=910*s+'px';cv.style.left=(W-480*s)/2+'px';cv.style.top=(H-910*s)/2+'px'}
+fit();addEventListener('resize',fit);
+let hp=0,fp=0;
+(function f(){requestAnimationFrame(f);
+ const h=prog(hero);hp+=(h.p-hp)*.12;
+ if(h.v){const cut=io(seg(hp,.05,.32)),apart=io(seg(hp,.3,.75));
+  blade.style.transform=`rotate(-13deg) scaleX(${cut})`;blade.style.opacity=1-seg(hp,.36,.5);
+  ha.style.transform=`translate(${-apart*16}vw,${-apart*34}vh) rotate(${-apart*6}deg)`;hb.style.transform=`translate(${apart*16}vw,${apart*34}vh) rotate(${apart*6}deg)`;
+  ha.style.opacity=hb.style.opacity=1-seg(hp,.6,.85);
+  bgv.style.opacity=seg(hp,.3,.7);bgv.style.transform=`scale(${1.15-.15*seg(hp,.3,1)})`;
+  const c=eo(seg(hp,.68,.9));hcopy.style.opacity=c;hcopy.style.transform=`translateY(${(1-c)*20}px)`;
+  hint.style.opacity=1-seg(hp,0,.08);rating.style.opacity=1-seg(hp,.2,.4)}
+ top.classList.toggle('on',scrollY>innerHeight*.5);
+ const fv=prog(fade);if(fv.v){fp+=(fv.p-fp)*.14;draw(Math.round(cl(fp/.96)*(N-1)));fbar.style.height=(fp*100)+'%';
+  txs.forEach(e=>{const [a,b]=e.dataset.at.split(',').map(Number);const v=seg(fp,a,a+.07)*(1-seg(fp,b-.07,b));e.style.opacity=v;e.style.transform=`translateY(${(1-v)*24}px)`})}
+})();
+// apariciones
+const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ob.unobserve(e.target);if(e.target.id==='score')count()}}),{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.rv,.mask,#score').forEach(e=>ob.observe(e));
+function count(){const t0=performance.now();(function k(now){const t=cl((now-t0)/1600),e=eo(t);$('sn').textContent=(5*e).toFixed(1).replace('.',',');$('rc').textContent=Math.round(464*e);if(t<1)requestAnimationFrame(k)})(t0)}
+})();
+</script>
+</body>
+</html>
