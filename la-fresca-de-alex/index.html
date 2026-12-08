@@ -4,324 +4,285 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#ffffff">
-<title>La Fresca de Alex · Cervecería de mar en Mairena del Aljarafe</title>
-<meta name="description" content="Cervecería de mar en Mairena del Aljarafe. Atún rojo de almadraba, fritura, chacinas y caña bien tirada. Av. de las Civilizaciones 34.">
-<link rel="preload" href="img/ext.jpg" as="image">
+<meta name="theme-color" content="#0d1f2c">
+<title>La Fresca de Alex · Cervecería de mar · Mairena del Aljarafe</title>
+<meta name="description" content="Cervecería de mar en Mairena del Aljarafe. Atún rojo de almadraba, fritura, chacinas y conservas. Av. de las Civilizaciones 34.">
+<link rel="preload" href="img/night-1200.webp" as="image" media="(max-width:860px)">
+<link rel="preload" href="img/night-1600.webp" as="image" media="(min-width:861px)">
+<link rel="preload" href="../assets/fonts/cinzel-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:IS;src:url(../assets/fonts/instrument-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:IS;src:url(../assets/fonts/instrument-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:IS;src:url(../assets/fonts/instrument-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:PM;src:url(../assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:PM;src:url(../assets/fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-:root{--ink:#0d1726;--mute:#5d6878;--line:#e4e7ec;--blue:#1e4f9a;--red:#b3262c;--gold:#e5a21a;--ease:cubic-bezier(.23,1,.32,1)}
+@font-face{font-family:Cz;src:url(../assets/fonts/cinzel-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Cz;src:url(../assets/fonts/cinzel-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Lx;src:url(../assets/fonts/lexend-exa-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Lx;src:url(../assets/fonts/lexend-exa-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Jd;src:url(../assets/fonts/judson-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Jd;src:url(../assets/fonts/judson-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{--bg:#0d1f2c;--bg2:#112838;--bg3:#16334a;--cu:#d39969;--tx:#e9eef1;--mu:#9fb2bf;--ln:rgba(211,153,105,.35);--ease:cubic-bezier(.23,1,.32,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;overflow-x:clip}
-body{background:#fff;color:var(--ink);font:400 17px/1.55 IS,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:400 17px/1.6 Jd,Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-h1,h2,h3{font-weight:500;letter-spacing:-.025em;line-height:1.04}
-.mono{font-family:PM,ui-monospace,monospace;font-feature-settings:"tnum"}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.cz{font-family:Cz,serif;font-weight:400;text-transform:uppercase;letter-spacing:.04em;line-height:1.08;color:var(--cu)}
+.lx{font-family:Lx,sans-serif;font-weight:300;text-transform:uppercase;letter-spacing:.06em;color:var(--cu)}
+.dot{display:block;width:12px;height:12px;border-radius:50%;background:var(--cu);margin:28px auto 0}
 
-/* barra */
-.bar{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;padding-top:max(14px,env(safe-area-inset-top));color:#fff;transition:color .4s,background-color .4s,border-color .4s;border-bottom:1px solid transparent}
-.bar.on{color:var(--ink);background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-color:var(--line)}
-.bar b{font-weight:600;font-size:16px;letter-spacing:-.01em}
-.bar a.r{font-size:14px;font-weight:500;text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:7px 14px;transition:transform .16s var(--ease)}
-.bar a.r:active{transform:scale(.97)}
+/* cabecera */
+.hd{position:fixed;inset:0 0 auto;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;padding-top:max(16px,env(safe-area-inset-top));transition:background-color .5s,padding .5s}
+.hd.on{background:rgba(13,31,44,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);padding-block:10px}
+.mono{width:54px;height:54px;border:1px solid var(--cu);border-radius:50%;display:grid;place-items:center;font-family:Cz,serif;color:var(--cu);font-size:22px;line-height:1;transition:width .5s,height .5s}
+.hd.on .mono{width:44px;height:44px;font-size:18px}
+.res{font-family:Lx,sans-serif;font-weight:300;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--cu);background:#1d4560;border:1px solid #2a5a7a;padding:12px 18px;border-radius:3px;transition:background-color .25s,transform .16s var(--ease)}
+.res:hover{background:#245272}.res:active{transform:scale(.97)}
 
-/* hero: entrar */
-.hero{height:460vh;height:460svh;position:relative}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#fff}
-.ph{position:absolute;inset:0;will-change:transform,opacity}
-.ph img{width:100%;height:100%;object-fit:cover}
-#ext img{object-position:54% 70%}#ext{transform-origin:54% 70%}
-#night img{object-position:66% 66%}#night{transform-origin:66% 66%;opacity:0}
-.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,14,24,.55),rgba(8,14,24,0) 28%,rgba(8,14,24,0) 60%,rgba(8,14,24,.6));pointer-events:none}
-.veil{position:absolute;inset:0;background:#fff;opacity:0}
-.cap{position:absolute;left:20px;right:20px;bottom:max(28px,env(safe-area-inset-bottom));color:#fff}
-.cap h1{font-size:clamp(44px,12vw,104px);font-weight:500}
-.cap p{margin-top:10px;font-size:15px;opacity:.9}
-.hint{position:absolute;left:50%;bottom:22px;width:1px;height:46px;background:rgba(255,255,255,.35);overflow:hidden;display:none}
-.hint:after{content:"";position:absolute;left:0;top:-46px;width:1px;height:46px;background:#fff;animation:hint 1.8s var(--ease) infinite}
-@keyframes hint{to{top:46px}}
-.inside{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:90px 20px 40px;opacity:0;pointer-events:none}
-.inside.live{pointer-events:auto}
-.inside h2{font-size:clamp(46px,13vw,128px);font-weight:500;letter-spacing:-.04em}
-.inside h2 span{display:block;color:var(--blue)}
-.inside .facts{margin-top:28px;display:grid;gap:14px;border-top:1px solid var(--line);padding-top:18px;max-width:720px}
-.inside .facts div{display:flex;justify-content:space-between;gap:16px;font-size:15px}
-.inside .facts dt{color:var(--mute)}
-.inside .facts dd{text-align:right}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:500;font-size:15px;text-decoration:none;transition:transform .16s var(--ease),background-color .2s}
-.btn:active{transform:scale(.97)}
-.btn.p{background:var(--ink);color:#fff}
-.btn.s{border:1px solid var(--ink)}
+/* portada */
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;display:grid;place-items:center;text-align:center}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 9s linear}
+.slide.on img{transform:scale(1)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,22,32,.78),rgba(9,22,32,.55) 45%,rgba(9,22,32,.85))}
+.ht{position:relative;z-index:2;padding:0 16px}
+.ht h1{font-size:clamp(50px,15vw,150px);letter-spacing:.06em;line-height:.95}
+.ht h1 span{display:block}
+.ht h1 small{display:block;font-size:.42em;letter-spacing:.32em;margin-top:.3em}
+.ht p{font-family:Lx,sans-serif;font-weight:300;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--tx);margin-top:26px;opacity:.85}
+.bars{position:absolute;z-index:2;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:8px}
+.bars button{width:34px;height:14px;background:none;border:0;cursor:pointer;position:relative}
+.bars button:before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:rgba(211,153,105,.35)}
+.bars button i{position:absolute;left:0;top:6px;height:1px;width:0;background:var(--cu)}
+.bars button.on i{animation:bar 6.5s linear forwards}
+@keyframes bar{to{width:100%}}
+.ltr{display:inline-block;opacity:0;transform:translateY(.25em);filter:blur(6px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease),filter 1.1s var(--ease)}
+.go .ltr{opacity:1;transform:none;filter:none}
 
-/* mar */
-.sea{padding:120px 0 90px}
-.sea h2{font-size:clamp(34px,8.4vw,76px);max-width:14ch}
-.sea svg{width:100%;height:70px;margin:46px 0 34px;overflow:visible}
-.sea .cols{display:grid;gap:22px;color:var(--mute);max-width:980px}
-.sea .cols p{max-width:46ch}
-.sea strong{color:var(--ink);font-weight:500}
+/* intro */
+.intro{padding:120px 0 110px;text-align:center}
+.intro h2{font-size:clamp(30px,7.4vw,64px);max-width:16ch;margin:0 auto}
+.intro p{max-width:58ch;margin:30px auto 0;color:var(--tx);font-size:18px}
 
-/* vino */
-.pour{height:380vh;height:380svh}
-.pour .st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#fff}
-.pour .pin{height:100%;display:flex;flex-direction:column;padding-top:max(96px,calc(env(safe-area-inset-top) + 84px))}
-.pour h2{font-size:clamp(32px,8vw,72px);max-width:12ch}
-.pour .tx{flex:0 0 auto;position:relative;z-index:1}
-.pour .tx p{color:var(--mute);margin-top:12px;max-width:38ch;font-size:16px}
-.vid{flex:1;min-height:0;position:relative;margin:0 -20px}
-.vid canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
+/* historia */
+.story{display:grid;gap:40px;padding-bottom:120px}
+.story figure{position:relative;overflow:hidden}
+.story figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.story .t{align-self:center}
+.story .t h3{font-size:clamp(17px,4.4vw,22px);line-height:1.5;letter-spacing:.06em}
+.story .t p{margin-top:24px;color:var(--mu)}
+
+/* cinco formas */
+.five{background:linear-gradient(180deg,var(--bg),var(--bg2) 40%,var(--bg));padding:90px 0 110px;overflow:hidden}
+.five .num{display:flex;align-items:flex-end;gap:14px}
+.five .num b{font-family:Cz,serif;font-weight:400;font-size:clamp(130px,36vw,260px);line-height:.8;color:var(--cu)}
+.five .num span{font-size:clamp(18px,4.6vw,34px);padding-bottom:10px;max-width:12ch}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:44px 20px 6px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:0 0 78%;max-width:520px;scroll-snap-align:start}
+.rail img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.rail figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:17px}
+.rail figcaption em{font-family:Lx,sans-serif;font-style:normal;font-weight:300;font-size:13px;letter-spacing:.06em;color:var(--cu);white-space:nowrap}
+.five .note{margin-top:30px;color:var(--mu);max-width:56ch}
+
+/* la casa */
+.casa{padding:110px 0}
+.casa h2{font-size:clamp(34px,8vw,72px)}
+.casa .lead{margin-top:18px;color:var(--mu);max-width:52ch}
+.rooms{margin-top:56px;display:grid;gap:56px;position:relative}
+.room{display:grid;gap:18px}
+.room img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.room h3{font-size:22px}
+.room p{color:var(--mu);max-width:44ch}
+
+/* del mar */
+.mar{display:grid;gap:40px;padding:20px 0 120px}
+.mar img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% 50%}
+.mar .t{align-self:center}
+.mar h2{font-size:clamp(30px,7vw,56px)}
+.mar p{margin-top:22px;color:var(--mu);max-width:46ch}
+.band{position:relative;height:56vh;min-height:340px;overflow:hidden}
+.band img{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover;will-change:transform}
+.band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg),rgba(13,31,44,0) 30%,rgba(13,31,44,0) 70%,var(--bg))}
+.band q{position:absolute;inset:0;z-index:2;display:grid;place-items:center;text-align:center;padding:0 24px;font-family:Cz,serif;text-transform:uppercase;font-size:clamp(24px,6vw,52px);letter-spacing:.05em;line-height:1.15;color:var(--tx);quotes:none}
+
 /* carta */
-.carta{padding:110px 0 40px;border-top:1px solid var(--line)}
-.carta>.wrap>h2{font-size:clamp(40px,10vw,96px)}
-.carta .note{color:var(--mute);font-size:14px;margin-top:12px;max-width:52ch}
-.groups{display:grid;gap:56px;margin-top:56px}
-.grp h3{font-size:22px;font-weight:500;padding-bottom:12px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline}
-.grp h3 small{font-family:PM,monospace;font-size:12px;color:var(--mute);font-weight:400;letter-spacing:0}
-.row{display:flex;gap:14px;justify-content:space-between;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
-.row span:first-child{max-width:70%}
-.row .mono{font-size:14px;white-space:nowrap}
+.carta{padding:120px 0 90px}
+.carta>.w>h2{font-size:clamp(40px,11vw,96px);text-align:center}
+.carta .sub{text-align:center;color:var(--mu);margin:16px auto 0;max-width:52ch}
+.gs{display:grid;gap:60px;margin-top:70px}
+.g h3{font-size:21px;letter-spacing:.08em;padding-bottom:14px;border-bottom:1px solid var(--ln);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.g h3 small{font-family:Lx,sans-serif;font-weight:300;font-size:10px;letter-spacing:.12em;color:var(--mu)}
+.it{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid rgba(159,178,191,.14)}
+.it span:last-child{font-family:Lx,sans-serif;font-weight:300;font-size:13px;letter-spacing:.04em;color:var(--cu);white-space:nowrap}
 
-/* atún */
-.tuna{padding:110px 0 36px}
-.tuna h2{font-size:clamp(36px,9vw,92px);max-width:12ch}
-.tuna h2 em{font-style:normal;color:var(--red)}
-.tuna p.l{color:var(--mute);margin-top:14px;max-width:40ch}
-.tdish{display:grid;gap:22px;padding-bottom:40px}
-.tdish figure{position:relative;overflow:hidden;border-radius:6px;aspect-ratio:4/5}
-.tdish figure img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.4s var(--ease)}
-.tdish figure.in img{transform:none}
-.tdish figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-size:14px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+/* visita */
+.visit{padding:110px 0 120px;text-align:center;background:var(--bg2)}
+.visit h2{font-size:clamp(30px,7.6vw,64px)}
+.visit address{font-style:normal;margin-top:30px;font-size:18px;line-height:1.5}
+.hrs{display:grid;grid-template-columns:auto auto;justify-content:center;column-gap:34px;row-gap:6px;margin-top:40px;font-family:Lx,sans-serif;font-weight:300;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--cu);text-align:left}
+.hrs .off{color:var(--mu)}
+.vbtn{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:44px}
+.res.ghost{background:none}
+.gg{margin-top:46px;color:var(--mu);font-size:15px}
+.gg b{font-family:Cz,serif;font-weight:400;color:var(--tx);font-size:26px;margin-right:8px}
+footer{padding:50px 0 calc(40px + env(safe-area-inset-bottom));border-top:1px solid rgba(159,178,191,.12)}
+footer .w{display:grid;gap:22px}
+footer .wm{font-size:30px;letter-spacing:.08em}
+footer .c{display:grid;gap:6px;color:var(--mu);font-size:15px}
+footer small{font-family:Lx,sans-serif;font-weight:300;font-size:10px;letter-spacing:.1em;color:#6d8292;text-transform:uppercase;line-height:1.8}
 
-/* galería */
-.gal{padding:90px 0 100px}
-.gal h2{font-size:clamp(34px,8vw,64px)}
-.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 20px 8px;margin-top:6px;scrollbar-width:none}
-.strip::-webkit-scrollbar{display:none}
-.strip figure{flex:0 0 72%;scroll-snap-align:center;max-width:380px}
-.strip img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:6px}
-.strip figcaption{font-size:14px;color:var(--mute);margin-top:8px}
-
-/* info */
-.info{padding:100px 0 60px;border-top:1px solid var(--line)}
-.info h2{font-size:clamp(40px,10vw,96px)}
-.igrid{display:grid;gap:44px;margin-top:44px}
-.igrid h3{font-size:15px;font-weight:500;color:var(--mute);margin-bottom:12px;letter-spacing:0}
-.hrs .row{font-size:16px}
-.hrs .off{color:var(--mute)}
-.big{font-size:clamp(26px,6vw,40px);letter-spacing:-.02em;line-height:1.15;text-decoration:none;display:block}
-.score{display:flex;align-items:baseline;gap:10px;margin-top:8px}
-.score b{font-size:44px;font-weight:500;letter-spacing:-.03em}
-.score span{color:var(--mute);font-size:15px}
-footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom));color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
-footer .wrap{display:grid;gap:8px}
-
-.rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
 .rv.in{opacity:1;transform:none}
+.im{overflow:hidden}
+.im img{transform:scale(1.12);transition:transform 1.8s var(--ease)}
+.im.in img{transform:none}
+#cur{position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--cu);z-index:40;pointer-events:none;opacity:0;transition:opacity .3s,width .3s,height .3s,margin .3s}
 
-@media (min-width:860px){
-  .cap{left:48px;bottom:48px}
-  .inside{padding:110px 48px 60px;align-items:flex-start}
-  .inside>div{width:min(1120px,100%);margin-inline:auto}
-  .sea .cols{grid-template-columns:1fr 1fr;gap:48px}
-  .pour .pin{flex-direction:row;align-items:center;padding-top:0;gap:48px}
-  .pour .tx{flex:1}
-  .vid{flex:0 0 auto;height:92%;aspect-ratio:9/16;margin:0}
-  #wine{height:86svh}
-  .groups{grid-template-columns:1fr 1fr;column-gap:72px;row-gap:64px}
-  .tdish{grid-template-columns:1fr 1fr}
-  .strip{padding-inline:max(20px,(100% - 1120px)/2)}
-  .strip figure{flex-basis:32%}
-  .igrid{grid-template-columns:1.1fr 1fr 1fr}
-  .bar{padding:18px 48px}
+@media (min-width:861px){
+  .hd{padding:24px 44px}.hd.on{padding-block:12px}
+  .mono{width:64px;height:64px;font-size:26px}
+  .story{grid-template-columns:1fr 1fr;gap:90px}
+  .rail{padding-inline:max(20px,(100% - 1180px)/2)}
+  .rail figure{flex-basis:40%}
+  .rooms{grid-template-columns:repeat(3,1fr);gap:28px}
+  .mar{grid-template-columns:1.1fr 1fr;gap:90px}
+  .gs{grid-template-columns:1fr 1fr;column-gap:90px;row-gap:70px}
+  footer .w{grid-template-columns:1fr auto;align-items:end}
+  #cur{opacity:1}
 }
 </style>
 </head>
 <body>
-<header class="bar" id="bar"><b>La Fresca de Alex</b><a class="r" href="tel:+34641105168">Reservar</a></header>
+<div id="cur" aria-hidden="true"></div>
+<header class="hd" id="hd">
+  <a class="mono" href="#top" aria-label="La Fresca de Alex, inicio">F</a>
+  <a class="res" href="tel:+34641105168">Reservar</a>
+</header>
 
-<section class="hero" id="hero">
-  <div class="stage">
-    <div class="ph" id="ext"><img src="img/ext.jpg" alt="Fachada de La Fresca de Alex con su terraza y toldos blancos" fetchpriority="high"></div>
-    <div class="ph" id="night"><img src="img/night.jpg" alt="Entrada de La Fresca de Alex de noche" loading="eager"></div>
-    <div class="shade" id="shade"></div>
-    <div class="veil" id="veil"></div>
-    <div class="cap" id="cap">
-      <h1>La Fresca<br>de Alex</h1>
-      <p>Cervecería de mar en Mairena del Aljarafe. Desliza para entrar.</p>
-    </div>
-    <div class="inside" id="inside"><div>
-      <h2>Bienvenido.<span>Siéntate donde quieras.</span></h2>
-      <dl class="facts">
-        <div><dt>Dónde</dt><dd>Av. de las Civilizaciones, 34</dd></div>
-        <div><dt>Hoy</dt><dd id="today">Consulta el horario abajo</dd></div>
-        <div><dt>Reservas</dt><dd><a href="tel:+34641105168" class="mono">641 10 51 68</a></dd></div>
-      </dl>
-      <div class="btns"><a class="btn p" href="#carta">Ver la carta</a><a class="btn s" href="https://www.google.com/maps/place/La+Fresca+de+Alex/@37.3419333,-6.0571374,17z" target="_blank" rel="noopener">Cómo llegar</a></div>
-    </div></div>
+<section class="hero" id="top">
+  <div class="slide on"><picture><source media="(min-width:861px)" srcset="img/night-1600.webp"><img src="img/night-1200.webp" alt="Entrada de La Fresca de Alex de noche"></picture></div>
+  <div class="slide"><picture><source media="(min-width:861px)" srcset="img/mesa-1800.webp"><img src="img/mesa-1000.webp" alt="Mesa con platos para compartir" loading="lazy"></picture></div>
+  <div class="slide"><picture><source media="(min-width:861px)" srcset="img/ext-2000.webp"><img src="img/ext-1200.webp" alt="Terraza de La Fresca de Alex bajo los toldos blancos" loading="lazy"></picture></div>
+  <div class="ht" id="ht">
+    <h1 class="cz" aria-label="La Fresca de Alex"><span data-split>La Fresca</span><small data-split>de Alex</small></h1>
+    <p>Cervecería de mar en Mairena del Aljarafe</p>
+    <span class="dot"></span>
+  </div>
+  <div class="bars" id="bars"><button class="on" aria-label="Foto 1"><i></i></button><button aria-label="Foto 2"><i></i></button><button aria-label="Foto 3"><i></i></button></div>
+</section>
+
+<section class="intro w">
+  <h2 class="cz rv">Aquí se bebe mirando al mar, aunque no lo veas</h2>
+  <p class="rv">Una cervecería marinera en el Nuevo Bulevar de Mairena. Barra de azulejo azul, madera, lámparas de fibra y una terraza amplia bajo los toldos blancos, con el atún rojo de almadraba como especialidad de la casa.</p>
+  <span class="dot rv"></span>
+</section>
+
+<section class="story w">
+  <figure class="im rv"><picture><source media="(min-width:861px)" srcset="img/beer-1080.webp"><img src="img/beer-900.webp" alt="Caña de La Fresca de Alex en la terraza" loading="lazy"></picture></figure>
+  <div class="t">
+    <h3 class="lx rv">La Fresca de Alex la lleva Álex González junto a su familia, los mismos que abrieron Majareta en Tomares.</h3>
+    <p class="rv">Producto del mar, fritura bien hecha, chacinas y conservas para acompañar una caña muy fría. Cocina andaluza de siempre con alguna vuelta de tuerca, pensada para compartir en la terraza.</p>
   </div>
 </section>
 
-<section class="sea" id="sea">
-  <div class="wrap">
-    <h2 class="rv">Aquí se bebe mirando al mar, aunque no lo veas.</h2>
-    <svg viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path id="wave" d="M0 35 L1000 35" fill="none" stroke="#1e4f9a" stroke-width="1.5" vector-effect="non-scaling-stroke"/><path id="wave2" d="M0 50 L1000 50" fill="none" stroke="#1e4f9a" stroke-opacity=".35" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
-    <div class="cols">
-      <p class="rv">Una <strong>cervecería marinera</strong> en el Nuevo Bulevar de Mairena: barra de azulejo azul, madera, lámparas de fibra y una terraza amplia bajo los toldos blancos.</p>
-      <p class="rv">La lleva Álex González con su familia, los mismos de Majareta en Tomares. En la carta manda el <strong>atún rojo de almadraba</strong>, con fritura gaditana, chacinas y conservas para acompañar la caña.</p>
-    </div>
+<section class="five">
+  <div class="w num rv"><b>5</b><span class="cz">formas de pedir el atún rojo</span></div>
+  <div class="rail">
+    <figure class="im"><img src="img/corte-900.webp" srcset="img/corte-900.webp 900w, img/corte-1600.webp 1600w" sizes="(min-width:861px) 40vw, 78vw" alt="Ronqueo de un atún rojo" loading="lazy"><figcaption>El ronqueo del atún <em>almadraba</em></figcaption></figure>
+    <figure class="im"><img src="img/tosta-900.webp" srcset="img/tosta-900.webp 900w, img/tosta-1600.webp 1600w" sizes="(min-width:861px) 40vw, 78vw" alt="Tosta de atún trufado" loading="lazy"><figcaption>Tosta de atún trufado <em>7,50 €</em></figcaption></figure>
+    <figure class="im"><img src="img/dados-900.webp" srcset="img/dados-900.webp 900w, img/dados-1600.webp 1600w" sizes="(min-width:861px) 40vw, 78vw" alt="Atún rojo en taco" loading="lazy"><figcaption>Taco de atún <em>7,50 €</em></figcaption></figure>
+    <figure class="im"><img src="img/brioche-900.webp" srcset="img/brioche-900.webp 900w, img/brioche-1600.webp 1600w" sizes="(min-width:861px) 40vw, 78vw" alt="Brioche" loading="lazy"><figcaption>Brioche de atún <em>9,00 €</em></figcaption></figure>
+        <figure class="im"><img src="img/tartar-900.webp" srcset="img/tartar-900.webp 900w, img/tartar-1200.webp 1200w" sizes="(min-width:861px) 40vw, 78vw" alt="Tartar de atún con huevo y patatas" loading="lazy"><figcaption>Tartar con huevo y patatas <em>13,00 €</em></figcaption></figure>
+  </div>
+  <p class="w note rv">De almadraba, la pesca tradicional del atún rojo en la costa de Cádiz. En tosta, en taco, en brioche o en tartar.</p>
+</section>
+
+<div class="band" id="band"><img src="img/sea-2000.webp" srcset="img/sea-1000.webp 1000w, img/sea-2000.webp 2000w" sizes="100vw" alt="" loading="lazy"><q class="rv">Del Atlántico a Mairena</q></div>
+
+<section class="casa w">
+  <h2 class="cz rv">La casa</h2>
+  <p class="lead rv">Tres sitios donde sentarse, según el día y la hora.</p>
+  <div class="rooms">
+    <div class="room"><div class="im rv"><img src="img/ext-1200.webp" srcset="img/ext-1200.webp 1200w, img/ext-2000.webp 2000w" sizes="(min-width:861px) 33vw, 100vw" alt="Terraza" loading="lazy"></div><h3 class="cz rv">La terraza</h3><p class="rv">Amplia, a la sombra de los árboles y bajo los toldos blancos.</p></div>
+    <div class="room"><div class="im rv"><img src="img/beer2-900.webp" srcset="img/beer2-900.webp 900w, img/beer2-1600.webp 1600w" sizes="(min-width:861px) 33vw, 100vw" alt="La barra de La Fresca de Alex" loading="lazy"></div><h3 class="cz rv">La barra</h3><p class="rv">Azulejo azul, madera y el expositor de marisco a la vista.</p></div>
+    <div class="room"><div class="im rv"><img src="img/night-1200.webp" sizes="(min-width:861px) 33vw, 100vw" alt="Salón de noche" loading="lazy"></div><h3 class="cz rv">El salón</h3><p class="rv">Ladrillo visto, piedra clara y suelo hidráulico, con luz cálida por la noche.</p></div>
   </div>
 </section>
 
-<section class="pour" id="pour">
-  <div class="st"><div class="wrap pin">
-    <div class="tx">
-      <h2 class="rv">Y para el atún, una copa de tinto.</h2>
-      <p class="rv">Una copa sin prisa con el tartar o la tosta. Pregunta en barra qué vinos tienen abiertos ese día.</p>
-    </div>
-    <div class="vid"><canvas id="wine" width="720" height="1280" aria-label="Copa de vino tinto llenándose"></canvas></div>
-  </div></div>
+<section class="mar w">
+  <div class="im rv"><img src="img/mesa-1000.webp" srcset="img/mesa-1000.webp 1000w, img/mesa-1800.webp 1800w" sizes="(min-width:861px) 52vw, 100vw" alt="Mesa con platos para compartir" loading="lazy"></div>
+  <div class="t">
+    <h2 class="cz rv">Fritura, marisco y conservas</h2>
+    <p class="rv">Boquerones, chocos, tortillitas de camarones y salmonetes recién fritos. Ensaladilla de gambas, salpicón de marisco, mojama de Isla Cristina y anchoas del Cantábrico para abrir la mesa.</p>
+  </div>
 </section>
 
 <section class="carta" id="carta">
-  <div class="wrap">
-    <h2 class="rv">La carta</h2>
-    <p class="note rv">Precios en euros, tapa y ración cuando las hay. Pueden cambiar según temporada; el pan o los picos van aparte (1,00).</p>
-    <div class="groups" id="groups"></div>
+  <div class="w">
+    <h2 class="cz rv">La carta</h2>
+    <p class="sub rv">Tapa y ración cuando las hay. Precios orientativos; el pan o los picos van aparte.</p>
+    <div class="gs" id="gs"></div>
   </div>
 </section>
 
-<section class="tuna" id="tuna"><div class="wrap">
-    <h2 class="rv">Atún <em>rojo</em> de almadraba.</h2>
-    <p class="l rv">La especialidad de la casa: en tosta trufada, en taco, en brioche y en tartar.</p>
-</div></section>
-
-<section class="wrap tdish" id="tdish">
-  <figure><img src="img/tosta.jpg" alt="Tostas de atún rojo" loading="lazy"><figcaption>Tosta de atún</figcaption></figure>
-  <figure><img src="img/tartar.jpg" alt="Tartar de atún con huevo y patatas" loading="lazy"><figcaption>Tartar con huevo y patatas</figcaption></figure>
-</section>
-
-<section class="gal">
-  <div class="wrap"><h2 class="rv">De la barra a la mesa</h2></div>
-  <div class="strip">
-    <figure><img src="img/croq.jpg" alt="Croquetas" loading="lazy"><figcaption>Croquetas</figcaption></figure>
-    <figure><img src="img/brioche.jpg" alt="Brioche" loading="lazy"><figcaption>Brioche</figcaption></figure>
-    <figure><img src="img/tosta2.jpg" alt="Tosta de atún" loading="lazy"><figcaption>Tosta de atún</figcaption></figure>
-    <figure><img src="img/tarta.jpg" alt="Tarta de queso" loading="lazy"><figcaption>Tarta de queso</figcaption></figure>
-    <figure><img src="img/beer2.jpg" alt="Caña en el interior" loading="lazy"><figcaption>Dentro, en la barra</figcaption></figure>
-  </div>
-</section>
-
-<section class="info" id="info">
-  <div class="wrap">
-    <h2 class="rv">Te esperamos</h2>
-    <div class="igrid">
-      <div class="hrs">
-        <h3>Horario</h3>
-        <div class="row"><span>Lunes</span><span class="mono off">Cerrado</span></div>
-        <div class="row"><span>Martes</span><span class="mono off">Consultar</span></div>
-        <div class="row"><span>Miércoles</span><span class="mono off">Cerrado</span></div>
-        <div class="row"><span>Jueves</span><span class="mono">12:30–16:00 · 20:00–23:00</span></div>
-        <div class="row"><span>Viernes</span><span class="mono">12:30–23:00</span></div>
-        <div class="row"><span>Sábado</span><span class="mono">12:30–23:00</span></div>
-        <div class="row"><span>Domingo</span><span class="mono">12:30–23:00</span></div>
-      </div>
-      <div>
-        <h3>Reservas</h3>
-        <a class="big mono" href="tel:+34641105168">641 10 51 68</a>
-        <h3 style="margin-top:34px">Dónde</h3>
-        <p class="big" style="font-size:22px">Av. de las Civilizaciones, 34<br>41927 Mairena del Aljarafe</p>
-        <div class="btns"><a class="btn p" href="tel:+34641105168">Llamar</a><a class="btn s" href="https://www.google.com/maps/place/La+Fresca+de+Alex/@37.3419333,-6.0571374,17z" target="_blank" rel="noopener">Abrir en Maps</a></div>
-      </div>
-      <div>
-        <h3>En Google</h3>
-        <div class="score"><b>4,4</b><span>sobre 5 · 360 opiniones</span></div>
-        <h3 style="margin-top:34px">Instagram</h3>
-        <a class="big" href="https://www.instagram.com/lafrescadealex/" target="_blank" rel="noopener" style="font-size:22px">@lafrescadealex</a>
-      </div>
+<section class="visit">
+  <div class="w">
+    <h2 class="cz rv">Bienvenido a La Fresca</h2>
+    <address class="rv">Av. de las Civilizaciones, 34<br>41927 Mairena del Aljarafe, Sevilla</address>
+    <div class="hrs rv">
+      <span>Jueves</span><span>12:30–16:00 y 20:00–23:00</span>
+      <span>Viernes</span><span>12:30–23:00</span>
+      <span>Sábado</span><span>12:30–23:00</span>
+      <span>Domingo</span><span>12:30–23:00</span>
+      <span class="off">Martes</span><span class="off">Consultar</span>
+      <span class="off">Lunes y miércoles</span><span class="off">Cerrado</span>
     </div>
+    <div class="vbtn rv"><a class="res" href="tel:+34641105168">Reservar al 641 10 51 68</a><a class="res ghost" href="https://www.google.com/maps/search/?api=1&query=La+Fresca+de+Alex+Mairena+del+Aljarafe" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="gg rv"><b>4,4</b>en Google, con 360 opiniones</p>
   </div>
 </section>
 
-<footer><div class="wrap">
-  <span>La Fresca de Alex · Cervecería de mar · Mairena del Aljarafe</span>
-  <span>Propuesta de rediseño de RenuevaWeb, no es la web oficial.</span>
+<footer><div class="w">
+  <div><div class="cz wm">La Fresca de Alex</div></div>
+  <div class="c">
+    <a href="tel:+34641105168">641 10 51 68</a>
+    <a href="https://www.instagram.com/lafrescadealex/" target="_blank" rel="noopener">@lafrescadealex</a>
+    <small>Propuesta de rediseño de RenuevaWeb, no es la web oficial.<br>Fotos del local: La Fresca de Alex. Otras fotos: Unsplash.</small>
+  </div>
 </div></footer>
 
 <script>
 const MENU=[
  ["Clásicos","tapa / ración",[["Ensaladilla de gambas","4,20 / 8,00"],["Papas aliñás","3,50 / 7,00"],["Salpicón de marisco","3,90 / 7,00"],["Salmorejo","4,00"]]],
  ["Atún rojo de almadraba","",[["Tosta de atún trufado","7,50"],["Taco de atún","7,50"],["Brioche de atún","9,00"],["Mini tartar","10,00"],["Tartar con huevo y patatas","13,00"]]],
- ["Fritos","tapa / ración",[["Tortillitas de camarones (unidad)","2,80"],["Boquerones","4,50 / 9,00"],["Chocos","4,50 / 9,00"],["Tiras de rosada","4,50 / 9,00"],["Salmonetes","9,90"],["Acedías","9,90"]]],
- ["De la casa","",[["Croqueta de carabinero","4,40"],["Croqueta de chuletón",""],["Bacalao con tomate y alioli gratinado","12,50"],["Brioche de carrillada y payoyo","9,00"]]],
+ ["Fritos","tapa / ración",[["Tortillitas de camarones, unidad","2,80"],["Boquerones","4,50 / 9,00"],["Chocos","4,50 / 9,00"],["Tiras de rosada","4,50 / 9,00"],["Salmonetes","9,90"],["Acedías","9,90"]]],
+ ["De la casa","",[["Croqueta de carabinero","4,40"],["Croqueta de chuletón","—"],["Bacalao con tomate y alioli gratinado","12,50"],["Brioche de carrillada y payoyo","9,00"]]],
  ["Montaditos","",[["Gambas al ajillo","3,90"],["Caballa con piquillos","3,90"]]],
  ["Conservas","",[["Patatas fritas San Nicasio","2,20"],["Mojama de Isla Cristina","4,80"],["Anchoas del Cantábrico","11,00"]]],
  ["Chacinas","tapa / ración",[["Chicharrón de Cádiz","3,50 / 7,00"],["Lomo en manteca","8,00"]]],
- ["Postres","",[["Tarta de queso payoyo","6,00"],["Coulant de chocolate con helado de avellana","5,50"],["Torrija con helado de leche merengada","6,50"]]]
+ ["Postres","",[["Tarta de queso payoyo","6,00"],["Coulant con helado de avellana","5,50"],["Torrija con helado de leche merengada","6,50"]]]
 ];
-document.getElementById('groups').innerHTML=MENU.map(([t,s,r])=>`<div class="grp rv"><h3>${t}${s?`<small>${s}</small>`:''}</h3>${r.map(([n,p])=>`<div class="row"><span>${n}</span><span class="mono">${p||'consultar'}</span></div>`).join('')}</div>`).join('');
+document.getElementById('gs').innerHTML=MENU.map(([t,s,r])=>`<div class="g rv"><h3 class="cz">${t}${s?`<small>${s}</small>`:''}</h3>${r.map(([n,p])=>`<div class="it"><span>${n}</span><span>${p}</span></div>`).join('')}</div>`).join('');
 
-// hoy
-(()=>{const d=new Date().getDay();const H=["12:30–23:00","Cerrado","Consultar","Cerrado","12:30–16:00 · 20:00–23:00","12:30–23:00","12:30–23:00"];document.getElementById('today').textContent=H[d]})();
+// letras de la portada
+document.querySelectorAll('[data-split]').forEach(el=>{const t=el.textContent;el.textContent='';[...t].forEach((c,i)=>{const s=document.createElement('span');s.className='ltr';s.textContent=c===' '?' ':c;s.style.transitionDelay=(0.15+i*0.06)+'s';s.style.display='inline-block';el.appendChild(s)})});
+requestAnimationFrame(()=>setTimeout(()=>document.getElementById('ht').classList.add('go'),120));
 
-const $=id=>document.getElementById(id);
-const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
-const seg=(p,a,b)=>cl((p-a)/(b-a));
-const io=(t)=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
-const eo=(t)=>1-Math.pow(1-t,3);
-function prog(el){const r=el.getBoundingClientRect();const h=r.height-innerHeight;return h>0?cl(-r.top/h):(r.top<innerHeight?1:0)}
+// carrusel portada
+const sl=[...document.querySelectorAll('.slide')],bt=[...document.querySelectorAll('#bars button')];let cur=0,tm;
+function show(i){sl[cur].classList.remove('on');bt[cur].classList.remove('on');cur=i;sl[cur].classList.add('on');void bt[cur].offsetWidth;bt[cur].classList.add('on');clearTimeout(tm);tm=setTimeout(()=>show((cur+1)%sl.length),6500)}
+bt.forEach((b,i)=>b.addEventListener('click',()=>show(i)));tm=setTimeout(()=>show(1),6500);
 
-// reveals
-const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ob.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
-document.querySelectorAll('.rv,.tdish figure').forEach(e=>ob.observe(e));
+// apariciones
+const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ob.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+document.querySelectorAll('.rv,.im').forEach(e=>ob.observe(e));
 
-// vino: secuencia real
-const WN=96,wimgs=[];let wl=0;const wc=document.getElementById('wine'),wx=wc.getContext('2d');let wcur=-1;
-function loadWine(){for(let i=0;i<WN;i++){const im=new Image();im.decoding='async';im.onload=()=>{wl++;if(i===0)drawW(0,true)};im.src='wine/'+String(i).padStart(3,'0')+'.webp';wimgs[i]=im}}
-function drawW(i,force){i=Math.max(0,Math.min(WN-1,i));let j=i;while(j>0&&!(wimgs[j]&&wimgs[j].complete&&wimgs[j].naturalWidth))j--;if(j===wcur&&!force)return;const im=wimgs[j];if(im&&im.complete&&im.naturalWidth){wx.drawImage(im,0,0,720,1280);wcur=j}}
-new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){loadWine();o.disconnect()}},{rootMargin:'150% 0px'}).observe(document.getElementById('pour'));
-const hero=$('hero'),ext=$('ext'),night=$('night'),veil=$('veil'),cap=$('cap'),inside=$('inside'),shade=$('shade'),bar=$('bar');
-const pour=$('pour');
-const sea=$('sea'),w1=$('wave'),w2=$('wave2');
-let hp=0,pp=0,t0=performance.now();
+// cabecera y parallax suave
+const hd=document.getElementById('hd'),band=document.getElementById('band'),bimg=band.querySelector('img');
+let tick=false;function onS(){if(tick)return;tick=true;requestAnimationFrame(()=>{hd.classList.toggle('on',scrollY>innerHeight*.6);const r=band.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){const k=(r.top+r.height/2-innerHeight/2)/innerHeight;bimg.style.transform=`translate3d(0,${(k*-10).toFixed(2)}%,0)`}tick=false})}
+addEventListener('scroll',onS,{passive:true});onS();
 
-function wave(path,amp,ph,base,k){let d='';for(let x=0;x<=1000;x+=20){const y=base+Math.sin(x*k+ph)*amp+Math.sin(x*k*2.3+ph*1.4)*amp*.35;d+=(x?'L':'M')+x+' '+y.toFixed(2)}path.setAttribute('d',d)}
-
-function frame(now){
-  const t=(now-t0)/1000;
-  // HERO
-  hp+=(prog(hero)-hp)*.14;const p=hp;
-  const a=io(seg(p,0,.42));
-  ext.style.transform=`scale(${1+a*1.9})`;
-  ext.style.opacity=1-seg(p,.3,.44);
-  ext.style.filter=`blur(${(seg(p,.3,.44)*6).toFixed(2)}px)`;
-  const b=seg(p,.32,.46),c=io(seg(p,.44,.84));
-  night.style.opacity=b;
-  night.style.transform=`scale(${1.35-b*.35+c*4.2})`;
-  night.style.filter=`brightness(${1+c*.9}) blur(${(c*c*5).toFixed(2)}px)`;
-  shade.style.opacity=1-seg(p,.6,.8);
-  veil.style.opacity=eo(seg(p,.66,.86));
-  const cp=seg(p,0,.14);cap.style.opacity=1-cp;cap.style.transform=`translateY(${-cp*30}px)`;
-  const ip=eo(seg(p,.82,.98));inside.style.opacity=ip;inside.style.transform=`translateY(${(1-ip)*26}px)`;inside.classList.toggle('live',ip>.6);
-  bar.classList.toggle('on',p>.8||hero.getBoundingClientRect().bottom<innerHeight*.5);
-
-  // MAR: ondas
-  const sr=sea.getBoundingClientRect();
-  if(sr.top<innerHeight&&sr.bottom>0){const k=cl((innerHeight-sr.top)/(innerHeight*.9));const amp=eo(k)*11;wave(w1,amp,t*1.6,35,.012);wave(w2,amp*.7,t*1.2+1,52,.015)}
-
-  // VINO
-  const pr=pour.getBoundingClientRect();
-  if(pr.top<innerHeight&&pr.bottom>0){pp+=(prog(pour)-pp)*.2;drawW(Math.round(cl((pp-.03)/.9)*(WN-1)))}
-
-  requestAnimationFrame(frame);
-}
-requestAnimationFrame(frame);
+// punto que sigue al ratón
+if(matchMedia('(pointer:fine)').matches){const c=document.getElementById('cur');let x=-50,y=-50,tx=-50,ty=-50;addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY});(function f(){x+=(tx-x)*.18;y+=(ty-y)*.18;c.style.transform=`translate3d(${x}px,${y}px,0)`;requestAnimationFrame(f)})()}
 </script>
 </body>
 </html>
