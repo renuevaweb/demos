@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a0a0b">
-<title>renuevaweb · Webs a medida para negocios locales</title>
-<meta name="description" content="Rediseñamos la web de tu negocio antes de que nos la pidas. Si te gusta, es tuya. Diseño web a medida en Sevilla y el Aljarafe.">
+<title>renuevaweb, webs a medida para negocios locales en Sevilla</title>
+<meta name="description" content="Creamos o renovamos la web de tu negocio. Primera entrega en 1 a 7 días o te devolvemos el 50%. Webs económicas con mantenimiento mensual en Sevilla y el Aljarafe.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-40 -190 766 766'%3E%3Crect x='-40' y='-190' width='766' height='766' rx='120' fill='%230a0a0b'/%3E%3Cpath fill='%23fff' d='M85 0 L0 69 L247 374 L395 253 L326 168 L264 219 Z M376 0 L291 69 L538 374 L686 254 L617 169 L554 218 Z'/%3E%3C/svg%3E">
 <link rel="preload" href="laptop.glb" as="fetch" crossorigin>
 <link rel="preload" href="studio.hdr" as="fetch" crossorigin>
@@ -152,6 +152,22 @@ main,footer,.nav{position:relative;z-index:1}
 .bar:hover i{background:#fff}
 .track{cursor:grab}.track.drag{cursor:grabbing;scroll-snap-type:none}.track.drag a{pointer-events:none}
 
+/* precio */
+.price{padding:130px 0 40px}
+.price h2{font-weight:300;font-size:clamp(36px,8vw,84px);line-height:1;letter-spacing:-.02em}
+.price .sub{color:var(--mu);margin-top:16px;max-width:46ch}
+.plans{display:grid;gap:18px;margin-top:46px}
+.plan{border:1px solid var(--ln);border-radius:18px;padding:30px 26px;background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,0))}
+.plan .k{font-size:12px;letter-spacing:.2em;color:var(--mu)}
+.plan h3{font-weight:500;font-size:30px;letter-spacing:.02em;margin:8px 0 18px}
+.plan ul{list-style:none;display:grid;gap:10px}
+.plan li{padding-left:22px;position:relative;color:#cfcfd2}
+.plan li:before{content:"";position:absolute;left:0;top:.72em;width:10px;height:1px;background:#f4f4f2}
+.guar{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:22px 0}
+.guar b{font-weight:500;letter-spacing:.06em}
+.guar span{color:var(--mu)}
+@media (min-width:861px){.plans{grid-template-columns:1fr 1fr}}
+
 @media (min-width:861px){
   .nav{padding:24px 44px}
   .track{padding-inline:max(20px,(100% - 1200px)/2);gap:28px}
@@ -179,9 +195,9 @@ main,footer,.nav{position:relative;z-index:1}
     <div id="lead"><span>renuevaweb</span><b>diseño web para negocios locales</b></div>
     <div id="hlogo"><div class="lg wm" id="lg"><svg class="sym" viewBox="0 0 686 374" aria-hidden="true"><use href="#s"/></svg><span>renueva<i>web</i></span></div></div>
     <div class="hl">
-      <h1>tu web, rehecha antes de pedirla.</h1>
-      <p>Elegimos negocios con buen producto y una web que no le hace justicia. Les diseñamos la nueva y se la enseñamos terminada.</p>
-      <div class="btns"><a class="pill solid" href="#trabajo">ver propuestas</a><a class="pill" href="https://wa.me/34650485146" target="_blank" rel="noopener">escribir por whatsapp</a></div>
+      <h1>tu web nueva, en menos de una semana.</h1>
+      <p>Creamos o renovamos la web de tu negocio. Primera entrega en 1 a 7 días o te devolvemos el 50%.</p>
+      <div class="btns"><a class="pill solid" href="#contacto">quiero mi web</a><a class="pill" href="https://wa.me/34650485146" target="_blank" rel="noopener">escribir por whatsapp</a></div>
     </div>
     <div id="hint"><span>desliza</span><b></b></div>
   </div>
@@ -192,22 +208,22 @@ main,footer,.nav{position:relative;z-index:1}
 </section>
 
 <section class="man w">
-  <p id="man">No esperamos a que nos llames. Buscamos tu negocio, rehacemos tu web desde cero y te la enseñamos ya terminada. Si te gusta, es tuya. Si no, la borramos ese mismo día.</p>
+  <p id="man">Si tu web se ha quedado vieja, o todavía no tienes, escríbenos. Te la diseñamos desde cero, a medida de tu negocio, y en una semana como mucho la tienes en tu móvil.</p>
 </section>
 
 <section id="pase" aria-label="Pase de acceso">
   <div class="st">
     <div id="gl2" aria-hidden="true"></div>
     <div class="tx t1" data-at=".06,.36"><h3>con nombre propio.</h3><p>Ninguna web sale de una plantilla. Cada propuesta lleva el nombre, la carta y las fotos de su negocio.</p></div>
-    <div class="tx t2" data-at=".38,.66"><h3>hecha antes de la primera llamada.</h3><p>Cuando hablamos contigo, tu web nueva ya existe y la puedes abrir en el móvil.</p></div>
-    <div class="tx t3" data-at=".7,1.06"><h3>tu pase está listo.</h3><p>Solo falta que la veas.</p></div>
+    <div class="tx t2" data-at=".38,.66"><h3>lista en 1 a 7 días.</h3><p>Es el plazo de la primera entrega. Si no llegamos a tiempo, te devolvemos el 50% del precio de la web.</p></div>
+    <div class="tx t3" data-at=".7,1.06"><h3>tu pase está listo.</h3><p>Solo falta que nos cuentes qué negocio tienes.</p></div>
   </div>
 </section>
 
 <section class="work" id="trabajo">
   <div class="w head">
     <h2 class="rv">propuestas<br>recientes</h2>
-    <p class="rv">Rediseños hechos para negocios de Sevilla y el Aljarafe. Ábrelas desde el móvil: es donde las ven sus clientes.</p>
+    <p class="rv">Algunas webs que hemos diseñado para negocios de Sevilla y el Aljarafe. Ábrelas desde el móvil: es donde las ven sus clientes.</p>
   </div>
   <div class="track" id="track">
     <a class="card" href="../pizzeria-da-simona/" target="_blank" rel="noopener"><div class="phone"><div class="scr"><img src="img/pizzeria-da-simona.webp" alt="Propuesta para Pizzería Da Simona" loading="lazy"></div></div><div class="meta"><b>Da Simona</b><span>pizzería</span></div><span class="live">ver en vivo</span></a>
@@ -223,10 +239,10 @@ main,footer,.nav{position:relative;z-index:1}
 <section class="how w">
   <h2 class="rv">cómo trabajamos</h2>
   <div class="steps">
-    <div class="step"><h3>elegimos</h3><p>Buscamos negocios con buen producto, buenas reseñas y una web antigua, lenta o que en el móvil no se ve bien.</p></div>
-    <div class="step"><h3>rediseñamos</h3><p>Hacemos la web nueva con tu carta, tus fotos, tu horario y tu forma de reservar. Cada diseño es único: ni plantillas ni webs repetidas.</p></div>
-    <div class="step"><h3>te la enseñamos</h3><p>Te mandamos el enlace para que la veas en tu móvil. Está en un sitio privado, no aparece en Google y, si no te interesa, se borra.</p></div>
-    <div class="step"><h3>la publicamos</h3><p>Si te gusta, ajustamos lo que quieras y la ponemos en marcha con tu dominio.</p></div>
+    <div class="step"><h3>nos escribes</h3><p>Cuéntanos qué negocio tienes y si quieres renovar tu web o crear una nueva. A veces somos nosotros quienes te escribimos con una propuesta ya diseñada.</p></div>
+    <div class="step"><h3>diseñamos</h3><p>Hacemos tu web desde cero con tu carta, tus fotos, tu horario y tu forma de reservar. Nada de plantillas.</p></div>
+    <div class="step"><h3>primera entrega en 1 a 7 días</h3><p>Te mandamos el enlace para que la veas en tu móvil. Si no llegamos en ese plazo, te devolvemos el 50% del precio de la web.</p></div>
+    <div class="step"><h3>ajustamos y publicamos</h3><p>Nos pides los cambios que quieras y la ponemos en marcha. Después seguimos contigo: hasta 3 rondas de cambios al mes con el mantenimiento.</p></div>
   </div>
 </section>
 
@@ -236,14 +252,26 @@ main,footer,.nav{position:relative;z-index:1}
     <div class="rv"><span>pensada primero para el móvil</span><span>donde entra casi todo tu público</span></div>
     <div class="rv"><span>diseño y animaciones a medida</span><span>hecha para tu negocio, no adaptada</span></div>
     <div class="rv"><span>carta, horario y reservas a un toque</span><span>llamar, WhatsApp o cómo llegar</span></div>
+    <div class="rv"><span>entrega en 1 a 7 días</span><span>o te devolvemos el 50%</span></div>
     <div class="rv"><span>preparada para Google</span><span>títulos, descripciones y datos del local</span></div>
     <div class="rv"><span>rápida</span><span>fotos optimizadas y código ligero</span></div>
   </div>
 </section>
 
+<section class="price w" id="precio">
+  <h2 class="rv">precio claro</h2>
+  <p class="sub rv">Webs económicas, sin sorpresas. Pagas dos cosas, y siempre sabes qué incluye cada una.</p>
+  <div class="plans">
+    <div class="plan rv"><span class="k">pago único</span><h3>la web</h3><ul><li>Diseño a medida y desarrollo completo</li><li>Versión para móvil y ordenador</li><li>Carta, horario, reservas y contacto</li><li>Primera entrega en 1 a 7 días</li></ul></div>
+    <div class="plan rv"><span class="k">cada mes</span><h3>el mantenimiento</h3><ul><li>Alojamiento de la web, siempre en línea</li><li>Hasta 3 rondas de cambios al mes: carta, precios, fotos, horarios</li><li>Revisiones para que todo siga funcionando</li></ul></div>
+  </div>
+  <div class="guar rv"><b>garantía</b><span>Si la primera entrega no está en 7 días, te devolvemos el 50% del precio de la web.</span></div>
+  <div class="rv" style="margin-top:34px"><a class="pill solid" href="#contacto">pedir presupuesto</a></div>
+</section>
+
 <section class="cta" id="contacto">
   <h2 class="rv">hablemos.</h2>
-  <p class="rv">Cuéntanos qué negocio tienes y te enseñamos cómo podría ser su web.</p>
+  <p class="rv">Cuéntanos qué negocio tienes y si quieres renovar tu web o crear una. Te respondemos el mismo día con una propuesta y un presupuesto.</p>
   <div class="btns rv"><a class="pill solid" href="https://wa.me/34650485146" target="_blank" rel="noopener">whatsapp</a><a class="pill" href="tel:+34650485146">llamar al 650 485 146</a></div>
   <a class="mail rv" href="mailto:javimpereda@gmail.com">javimpereda@gmail.com</a>
 </section>
