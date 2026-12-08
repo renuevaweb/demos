@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f7f5f0">
+<title>Clínica Dental SADE, dentistas en Mairena del Aljarafe</title>
+<meta name="description" content="Clínica Dental SADE en Mairena del Aljarafe. Ortodoncia invisible, implantes, blanqueamiento y odontopediatría. Primera visita gratuita.">
+<style>
+@font-face{font-family:Gb;src:url(../assets/fonts/gabarito-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Gb;src:url(../assets/fonts/gabarito-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:On;src:url(../assets/fonts/onest-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:On;src:url(../assets/fonts/onest-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--bg:#f7f5f0;--wh:#fff;--ink:#17211f;--mu:#5f6b68;--ln:#e3e0d8;--tl:#2f6f66;--tl2:#e3efec;--gum:#e9a7a4;--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 On,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:Gb,sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:14px;font-weight:500;font-size:15px;transition:transform .16s var(--ease),background-color .25s}
+.btn:active{transform:scale(.97)}
+.btn.p{background:var(--tl);color:#fff}.btn.p:hover{background:#245a53}
+.btn.s{background:var(--wh);border:1px solid var(--ln)}.btn.s:hover{border-color:var(--ink)}
+.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;padding-top:max(14px,env(safe-area-inset-top));transition:background-color .4s,box-shadow .4s}
+.top.on{background:rgba(247,245,240,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--ln)}
+.top b{font-family:Gb,sans-serif;font-size:21px;letter-spacing:-.03em}.top b span{color:var(--tl)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px}
+
+/* portada: la sonrisa que se alinea */
+.hero{height:360vh;height:360svh;position:relative}
+.hero .st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;padding:max(86px,11vh) 20px max(28px,5vh)}
+.hhead{text-align:center}
+.hhead h1{font-size:clamp(38px,7.4vw,92px);max-width:14ch;margin:0 auto}
+.hhead h1 em{font-style:normal;color:var(--tl)}
+.smile{position:relative;align-self:center;justify-self:center;width:min(92vw,880px)}
+#teeth{width:100%;overflow:visible;display:block}
+.meters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.chip{display:flex;align-items:center;gap:10px;background:var(--wh);border:1px solid var(--ln);border-radius:999px;padding:8px 16px;font-size:14px;color:var(--mu)}
+.chip b{font-family:Gb,sans-serif;font-size:18px;color:var(--ink);min-width:3.2ch;text-align:right}
+.chip i{display:block;width:70px;height:6px;border-radius:6px;background:var(--ln);overflow:hidden;position:relative}
+.chip i:after{content:"";position:absolute;inset:0;width:var(--v,0%);background:var(--tl);border-radius:6px}
+.hcta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px;opacity:0;transform:translateY(12px)}
+.hint{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mu)}
+
+/* tratamientos */
+.trat{padding:120px 0 90px}
+.trat h2,.equipo h2,.ninos h2,.op h2,.visita h2{font-size:clamp(40px,8vw,92px)}
+.trat .sub{color:var(--mu);margin-top:14px;max-width:46ch}
+.tg{margin-top:46px;display:grid;gap:14px}
+.tc{background:var(--wh);border:1px solid var(--ln);border-radius:22px;padding:26px 24px;display:grid;gap:8px;transition:transform .5s var(--ease),border-color .3s}
+.tc:hover{transform:translateY(-4px);border-color:#cfd9d6}
+.tc h3{font-size:26px}
+.tc p{color:var(--mu)}
+.tc svg{width:46px;height:46px;stroke:var(--tl);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* primera visita */
+.free{background:var(--tl);color:#fff;padding:100px 0;overflow:hidden;position:relative}
+.free .big{font-family:Gb,sans-serif;font-weight:700;font-size:clamp(90px,22vw,260px);line-height:.85;letter-spacing:-.05em}
+.free p{max-width:40ch;margin-top:20px;color:#d8ebe7;font-size:19px}
+.free .btn{background:#fff;color:var(--tl);margin-top:26px}
+
+/* equipo */
+.equipo{padding:120px 0}
+.team{margin-top:44px;display:grid;gap:0;border-top:1px solid var(--ln)}
+.tm{display:grid;gap:4px;padding:22px 0;border-bottom:1px solid var(--ln)}
+.tm b{font-family:Gb,sans-serif;font-weight:600;font-size:clamp(24px,3.4vw,34px);letter-spacing:-.02em}
+.tm span{color:var(--mu)}
+
+/* niños */
+.ninos{padding:110px 0;background:var(--tl2)}
+.ninos .g{display:grid;gap:30px;align-items:center}
+.ninos p{color:#3e504c;max-width:44ch;margin-top:14px}
+.quotes{display:grid;gap:14px}
+.q{background:var(--wh);border-radius:18px;padding:20px 22px;font-size:17px}
+.q small{display:block;color:var(--mu);font-size:13px;margin-top:8px}
+
+/* opiniones */
+.op{padding:110px 0}
+.qs{margin-top:40px;display:grid;gap:14px}
+
+/* visita */
+.visita{padding:110px 0 120px;background:var(--ink);color:#eef3f1}
+.visita h2{color:#fff}
+.vg{display:grid;gap:34px;margin-top:40px}
+.vg h3{font-family:On,sans-serif;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#9fb3ae;margin-bottom:10px}
+.vg p{font-size:19px;line-height:1.5}
+.visita .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px}
+.visita .btn.s{background:transparent;color:#fff;border-color:#3a4a47}
+footer{background:var(--ink);color:#8fa39e;font-size:13px;padding:0 0 calc(34px + env(safe-area-inset-bottom))}
+footer .w{border-top:1px solid #2b3836;padding-top:28px;display:grid;gap:6px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (min-width:861px){
+  .top{padding:20px 40px}
+  .tg{grid-template-columns:repeat(3,1fr)}
+  .tm{grid-template-columns:1fr 1fr;align-items:baseline}
+  .ninos .g{grid-template-columns:1fr 1fr;gap:60px}
+  .qs{grid-template-columns:repeat(3,1fr)}
+  .vg{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top"><b>Clínica <span>SADE</span></b><a class="btn p" href="https://www.doctoralia.es/alicia-zarza-rebollo/dentista/mairena-del-aljarafe" target="_blank" rel="noopener">Pedir cita</a></header>
+<main>
+<section class="hero" id="hero">
+  <div class="st">
+    <div class="hhead"><h1 id="h1">Tu sonrisa, <em>en su sitio.</em></h1></div>
+    <div class="smile"><svg id="teeth" viewBox="0 0 900 380" aria-label="Dientes torcidos que se alinean y se blanquean al bajar"></svg></div>
+    <div>
+      <div class="meters"><span class="chip">alineación <i id="m1"></i><b id="v1">0%</b></span><span class="chip">color <b id="v2">A3</b></span></div>
+      <div class="hcta" id="hcta"><a class="btn p" href="https://www.doctoralia.es/alicia-zarza-rebollo/dentista/mairena-del-aljarafe" target="_blank" rel="noopener">Primera visita gratuita</a><a class="btn s" href="#tratamientos">Ver tratamientos</a></div>
+    </div>
+    <p class="hint" id="hint">Desliza</p>
+  </div>
+</section>
+
+<section class="trat w" id="tratamientos">
+  <h2 class="rv">Tratamientos</h2>
+  <p class="sub rv">Odontología general y especialidades en la misma clínica, en Mairena del Aljarafe.</p>
+  <div class="tg">
+    <div class="tc rv"><svg viewBox="0 0 48 48"><path d="M10 20c0-6 6-9 14-9s14 3 14 9-2 14-6 18c-2 2-4 0-5-4l-1-4h-4l-1 4c-1 4-3 6-5 4-4-4-6-12-6-18z"/><path d="M8 18c6-3 26-3 32 0"/></svg><h3>Ortodoncia invisible</h3><p>Alineadores transparentes y ortodoncia para niños y adultos.</p></div>
+    <div class="tc rv"><svg viewBox="0 0 48 48"><path d="M16 6h16l-2 14H18z"/><path d="M19 20l1 8h8l1-8"/><path d="M21 28v6M27 28v6M20 34h8l-1 8h-6z"/></svg><h3>Implantes</h3><p>Implantología, cirugía oral, periodoncia y prótesis.</p></div>
+    <div class="tc rv"><svg viewBox="0 0 48 48"><path d="M12 22c0-6 5-10 12-10s12 4 12 10-2 13-5 16c-2 2-3 0-4-3l-1-4h-4l-1 4c-1 3-2 5-4 3-3-3-5-10-5-16z"/><path d="M34 8l2-4M38 12l4-2M36 16h4"/></svg><h3>Blanqueamiento</h3><p>Valoración del color y blanqueamiento dental.</p></div>
+    <div class="tc rv"><svg viewBox="0 0 48 48"><circle cx="24" cy="18" r="8"/><path d="M12 42c1-8 6-12 12-12s11 4 12 12"/><path d="M20 18h.01M28 18h.01M21 22c2 1 4 1 6 0"/></svg><h3>Odontopediatría</h3><p>Dentistas para los más pequeños, con calma y explicaciones sencillas.</p></div>
+    <div class="tc rv"><svg viewBox="0 0 48 48"><path d="M8 24h32M14 16l-6 8 6 8M34 16l6 8-6 8"/></svg><h3>ATM y estética</h3><p>Trastornos de la articulación y estética dental.</p></div>
+    <div class="tc rv"><svg viewBox="0 0 48 48"><path d="M10 34l14-20 14 20z"/><path d="M18 30h12"/></svg><h3>Higiene y revisión</h3><p>Limpieza bucodental, flúor y revisiones periódicas.</p></div>
+  </div>
+</section>
+
+<section class="free" id="free">
+  <div class="w">
+    <div class="big rv">0 €</div>
+    <p class="rv">La primera visita es gratuita. Te revisamos, te explicamos lo que vemos y sales con un plan claro, sin compromiso.</p>
+    <a class="btn rv" href="https://www.doctoralia.es/alicia-zarza-rebollo/dentista/mairena-del-aljarafe" target="_blank" rel="noopener">Reservar primera visita</a>
+  </div>
+</section>
+
+<section class="equipo w">
+  <h2 class="rv">El equipo</h2>
+  <div class="team">
+    <div class="tm rv"><b>Dra. Cristina Herráez Galindo</b><span>Implantología, cirugía oral, periodoncia y prótesis</span></div>
+    <div class="tm rv"><b>Dra. Susana Fuillerat Eguino</b><span>Ortodoncia, ATM y estética dental</span></div>
+    <div class="tm rv"><b>Dra. Alicia Zarza Rebollo</b><span>Odontología general, odontopediatría y ortodoncia</span></div>
+    <div class="tm rv"><b>Dr. Manuel Jesús Jiménez Varo</b><span>Odontología general y odontopediatría</span></div>
+    <div class="tm rv"><b>Fuensanta Jiménez Jiménez</b><span>Higienista dental: limpieza, flúor y periodoncia</span></div>
+  </div>
+</section>
+
+<section class="ninos">
+  <div class="w g">
+    <div><h2 class="rv">Los peques, tranquilos.</h2><p class="rv">Primeras visitas pensadas para que los niños entren sin miedo y salgan sabiendo cuidar sus dientes.</p></div>
+    <div class="quotes">
+      <div class="q rv">«Trato maravilloso con los niños y con sus familiares»<small>Irene, en Doctoralia</small></div>
+      <div class="q rv">«La niña se sintió a gusto y tranquila»<small>Yordy, en Doctoralia</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="op w">
+  <h2 class="rv">Lo que dicen</h2>
+  <div class="qs">
+    <div class="q rv" style="background:var(--wh);border:1px solid var(--ln)">«Muy amable y paciente. Lo ha revisado todo»<small>Tamara, en Doctoralia</small></div>
+    <div class="q rv" style="background:var(--wh);border:1px solid var(--ln)">«Trato excelente, puntualidad y servicio impecable»<small>MGLR, en Doctoralia</small></div>
+    <div class="q rv" style="background:var(--wh);border:1px solid var(--ln)">«Me ha encantado todo. El trato. Las explicaciones. Las instalaciones»<small>Adela, en Doctoralia</small></div>
+  </div>
+</section>
+
+<section class="visita" id="visita">
+  <div class="w">
+    <h2 class="rv">Te esperamos</h2>
+    <div class="vg">
+      <div class="rv"><h3>Dónde</h3><p>Avenida de San Juan, 26<br>41927 Mairena del Aljarafe</p></div>
+      <div class="rv"><h3>Primera visita</h3><p>Gratuita y sin compromiso</p></div>
+      <div class="rv"><h3>Cita</h3><p>Reserva online con el profesional que prefieras.</p></div>
+    </div>
+    <div class="btns rv"><a class="btn p" href="https://www.doctoralia.es/alicia-zarza-rebollo/dentista/mairena-del-aljarafe" target="_blank" rel="noopener">Pedir cita online</a><a class="btn s" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Dental+SADE+Avenida+de+San+Juan+26+Mairena+del+Aljarafe" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+</section>
+</main>
+<footer><div class="w"><span>Clínica Dental SADE, Mairena del Aljarafe. Opiniones de pacientes publicadas en Doctoralia.</span><span>Propuesta de rediseño de RenuevaWeb, no es la web oficial.</span></div></footer>
+
+<script>
+(()=>{const $=id=>document.getElementById(id),cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),seg=(p,a,b)=>cl((p-a)/(b-a)),eo=t=>1-Math.pow(1-t,3),io=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,lerp=(a,b,t)=>a+(b-a)*t;
+const NS='http://www.w3.org/2000/svg',svg=$('teeth');
+const mk=(tag,at,par=svg)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);par.appendChild(e);return e};
+const defs=mk('defs',{});
+const lg=mk('linearGradient',{id:'tg',x1:0,y1:0,x2:0,y2:1},defs);const s1=mk('stop',{offset:0,'stop-color':'#fffdf6'},lg),s2=mk('stop',{offset:1,'stop-color':'#e6d6b0'},lg);
+const lg2=mk('linearGradient',{id:'ag',x1:0,y1:0,x2:0,y2:1},defs);mk('stop',{offset:0,'stop-color':'#ffffff','stop-opacity':.55},lg2);mk('stop',{offset:1,'stop-color':'#dff1ee','stop-opacity':.25},lg2);
+// encía superior e inferior
+mk('path',{d:'M20 118 C 160 40, 740 40, 880 118 L 880 150 C 740 92, 160 92, 20 150 Z',fill:'#e9a7a4'});
+mk('path',{d:'M60 300 C 200 350, 700 350, 840 300 L 840 268 C 700 318, 200 318, 60 268 Z',fill:'#e9a7a4'});
+const W=[44,52,60,70,88,88,70,60,52,44],LW=[42,44,48,56,58,58,56,48,44,42];
+const R=[[-14,10,-8],[9,-12,6],[-18,6,10],[12,8,-7],[-6,-10,4],[16,4,-5],[-11,12,6],[14,-8,-9],[-9,10,5],[13,-6,8]];
+const T=[];let x=450-W.reduce((a,b)=>a+b+4,0)/2;
+W.forEach((w,i)=>{const cx=x+w/2,d=Math.abs(i-4.5)/4.5,h=120-d*22,top=112-Math.pow(d,2)*-10+ (1-Math.cos(d*1.2))*6;
+ const g=mk('g',{});const p=mk('path',{d:`M${-w/2} 0 Q ${-w/2} ${h*.9} ${-w*.18} ${h} L ${w*.18} ${h} Q ${w/2} ${h*.9} ${w/2} 0 Z`,fill:'url(#tg)',stroke:'#d9c79f','stroke-width':1.2},g);
+ mk('path',{d:`M${-w*.28} ${h*.15} Q ${-w*.34} ${h*.55} ${-w*.2} ${h*.8}`,stroke:'#fff','stroke-width':3,fill:'none','stroke-linecap':'round',opacity:.7},g);
+ T.push({g,cx,cy:top,r:R[i],w});x+=w+4});
+let lx=450-LW.reduce((a,b)=>a+b+3,0)/2;const L=[];
+LW.forEach((w,i)=>{const cx=lx+w/2,d=Math.abs(i-4.5)/4.5,h=92-d*16;const g=mk('g',{});mk('path',{d:`M${-w/2} 0 Q ${-w/2} ${-h*.9} ${-w*.2} ${-h} L ${w*.2} ${-h} Q ${w/2} ${-h*.9} ${w/2} 0 Z`,fill:'url(#tg)',stroke:'#d9c79f','stroke-width':1.2},g);L.push({g,cx,cy:300-d*d*18,r:[-R[9-i][0]*.8,-R[9-i][1]*.6,R[9-i][2]*.6]});lx+=w+3});
+// alineador transparente
+const al=mk('path',{d:'M40 112 C 170 52, 730 52, 860 112 L 860 246 C 730 266, 170 266, 40 246 Z',fill:'url(#ag)',stroke:'#9fd3c9','stroke-width':2,opacity:0});
+const shine=mk('rect',{x:-200,y:60,width:60,height:260,fill:'#fff',opacity:0,transform:'skewX(-20)'});
+const hero=$('hero'),h1=$('h1'),m1=$('m1'),v1=$('v1'),v2=$('v2'),hcta=$('hcta'),hint=$('hint'),top=$('top');
+const SH=['A3','A2','A1','B1','BL'];let cur=0;
+const c1=[230,214,176],c2=[255,253,246],cA=[250,247,240];
+(function f(){requestAnimationFrame(f);const r=hero.getBoundingClientRect();
+ if(r.bottom>0){const p=cl(-r.top/(r.height-innerHeight));cur+=(p-cur)*.1;const k=io(seg(cur,.04,.55)),wt=io(seg(cur,.55,.82)),fin=eo(seg(cur,.8,.96));
+  T.forEach(t=>{const [rot,dy,dx]=t.r;t.g.setAttribute('transform',`translate(${t.cx+dx*(1-k)} ${t.cy+dy*(1-k)}) rotate(${rot*(1-k)})`)});
+  L.forEach(t=>{const [rot,dy,dx]=t.r;t.g.setAttribute('transform',`translate(${t.cx+dx*(1-k)} ${t.cy+dy*(1-k)}) rotate(${rot*(1-k)})`)});
+  al.setAttribute('opacity',(.9*Math.sin(Math.PI*seg(cur,.2,.62))).toFixed(3));
+  const c=c1.map((a,i)=>Math.round(lerp(a,cA[i],wt)));s2.setAttribute('stop-color',`rgb(${c})`);
+  shine.setAttribute('x',lerp(-200,1100,seg(cur,.6,.85)));shine.setAttribute('opacity',(.55*Math.sin(Math.PI*seg(cur,.6,.85))).toFixed(3));
+  const pc=Math.round(k*100);v1.textContent=pc+'%';m1.style.setProperty('--v',pc+'%');v2.textContent=SH[Math.min(4,Math.floor(wt*4.999))];
+  hcta.style.opacity=fin;hcta.style.transform=`translateY(${(1-fin)*12}px)`;hint.style.opacity=1-seg(cur,0,.06)}
+ top.classList.toggle('on',scrollY>innerHeight*.6)})();
+const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ob.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.rv').forEach(x=>ob.observe(x));
+})();
+</script>
+</body>
+</html>
