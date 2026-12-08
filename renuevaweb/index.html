@@ -8,6 +8,7 @@
 <meta name="description" content="Rediseñamos la web de tu negocio antes de que nos la pidas. Si te gusta, es tuya. Diseño web a medida en Sevilla y el Aljarafe.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-40 -190 766 766'%3E%3Crect x='-40' y='-190' width='766' height='766' rx='120' fill='%230a0a0b'/%3E%3Cpath fill='%23fff' d='M85 0 L0 69 L247 374 L395 253 L326 168 L264 219 Z M376 0 L291 69 L538 374 L686 254 L617 169 L554 218 Z'/%3E%3C/svg%3E">
 <link rel="preload" href="laptop.glb" as="fetch" crossorigin>
+<link rel="preload" href="studio.hdr" as="fetch" crossorigin>
 <link rel="preload" href="../assets/fonts/urbanist-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Urbanist;src:url(../assets/fonts/urbanist-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
@@ -109,6 +110,48 @@ footer .brand svg{width:24px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
 .rv.in{opacity:1;transform:none}
 
+
+/* carga */
+#pre{position:fixed;inset:0;z-index:100;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;transition:opacity 1s var(--ease),visibility 1s}
+#pre.out{opacity:0;visibility:hidden}
+#pre svg{width:110px;overflow:visible}
+#pre .p1,#pre .p2{transform-box:fill-box;transform-origin:center;animation:pin 1.4s var(--ease) both}
+#pre .p1{--x:-120px;--r:-40deg}#pre .p2{--x:120px;--r:40deg;animation-delay:.12s}
+@keyframes pin{from{transform:translate(var(--x),-60px) rotate(var(--r));opacity:0}to{transform:none;opacity:1}}
+#pre .sp{animation:spin 2.4s var(--ease) 1.4s infinite}
+@keyframes spin{0%{transform:rotate(0)}40%,100%{transform:rotate(360deg)}}
+#preN{font-size:13px;letter-spacing:.2em;color:#9a9aa0;font-variant-numeric:tabular-nums}
+html:not(.loaded) body{overflow:hidden}
+/* estrellas de fondo */
+#sky{position:fixed;inset:0;z-index:0;pointer-events:none}
+main,footer,.nav{position:relative;z-index:1}
+/* partículas */
+#part{height:300vh;height:300svh;position:relative}
+#part .st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#pc{position:absolute;inset:0;width:100%;height:100%}
+#part .l,#part .r{position:absolute;top:50%;font-weight:500;font-size:clamp(20px,3.2vw,40px);letter-spacing:.08em;transform:translateY(-50%);opacity:0;transition:opacity .8s var(--ease)}
+#part .l{left:6vw}#part .r{right:6vw}
+#part .cap{position:absolute;left:0;right:0;bottom:12vh;text-align:center;color:var(--mu);font-size:15px;padding:0 24px;opacity:0;transition:opacity .8s var(--ease)}
+#part.on .l,#part.on .r,#part.on .cap{opacity:1}
+@media (max-width:860px){#part .l{top:20%;left:0;right:0;text-align:center}#part .r{top:auto;bottom:24%;left:0;right:0;text-align:center;transform:none}}
+/* pase */
+#pase{height:520vh;height:520svh;position:relative}
+#pase .st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(ellipse 60% 70% at 50% 30%,#141418,#070708 70%)}
+#gl2{position:absolute;inset:0}
+#pase .st:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,7,8,.75),rgba(7,7,8,0) 30%,rgba(7,7,8,0) 62%,rgba(7,7,8,.85))}
+#pase .tx{z-index:2}#gl2 canvas{width:100%!important;height:100%!important;display:block}
+#pase .tx{position:absolute;max-width:380px;opacity:0;pointer-events:none}
+#pase .tx h3{font-weight:300;font-size:clamp(26px,3.6vw,44px);line-height:1.1}
+#pase .tx p{color:var(--mu);margin-top:12px;font-size:15px}
+#pase .t1{left:6vw;bottom:14vh}#pase .t2{right:6vw;top:22vh;text-align:right}#pase .t3{right:6vw;bottom:14vh;text-align:right}
+@media (max-width:860px){#pase .tx{left:20px;right:20px;max-width:none;text-align:left}#pase .t1,#pase .t3{bottom:8vh;top:auto}#pase .t2{top:12vh}}
+/* barra de desplazamiento propia */
+.bar{position:relative;width:min(1200px,100% - 40px);margin:6px auto 0;height:28px;cursor:pointer;touch-action:none}
+.bar:before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:#222227;border-radius:2px}
+.bar i{position:absolute;top:8px;height:12px;left:0;width:20%;border-radius:12px;background:#f4f4f2;transition:background-color .2s}
+.bar:hover i{background:#fff}
+.track{cursor:grab}.track.drag{cursor:grabbing;scroll-snap-type:none}.track.drag a{pointer-events:none}
+
 @media (min-width:861px){
   .nav{padding:24px 44px}
   .track{padding-inline:max(20px,(100% - 1200px)/2);gap:28px}
@@ -122,11 +165,14 @@ footer .brand svg{width:24px}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="s" viewBox="0 0 686 374"><path d="M85 0 L0 69 L247 374 L395 253 L326 168 L264 219 Z M376 0 L291 69 L538 374 L686 254 L617 169 L554 218 Z"/></symbol></svg>
 
+<div id="pre" aria-hidden="true"><svg viewBox="0 0 686 374"><g class="sp" style="transform-box:fill-box;transform-origin:center"><path class="p1" fill="#fff" d="M85 0 L0 69 L247 374 L395 253 L326 168 L264 219 Z"/><path class="p2" fill="#fff" d="M376 0 L291 69 L538 374 L686 254 L617 169 L554 218 Z"/></g></svg><span id="preN">0%</span></div>
+<canvas id="sky" aria-hidden="true"></canvas>
 <header class="nav" id="nav">
   <a class="brand wm" href="#intro" aria-label="renuevaweb, inicio"><svg class="sym" viewBox="0 0 686 374" aria-hidden="true"><use href="#s"/></svg><span>renueva<i>web</i></span></a>
   <a class="pill" href="#contacto">hablemos</a>
 </header>
 
+<main>
 <section id="intro">
   <div id="stage">
     <div id="gl" aria-hidden="true"></div>
@@ -141,8 +187,21 @@ footer .brand svg{width:24px}
   </div>
 </section>
 
+<section id="part" aria-label="renuevaweb">
+  <div class="st"><canvas id="pc"></canvas><span class="l">diseño</span><span class="r">a medida</span><p class="cap">cada web se dibuja desde cero, pieza a pieza, para un solo negocio.</p></div>
+</section>
+
 <section class="man w">
   <p id="man">No esperamos a que nos llames. Buscamos tu negocio, rehacemos tu web desde cero y te la enseñamos ya terminada. Si te gusta, es tuya. Si no, la borramos ese mismo día.</p>
+</section>
+
+<section id="pase" aria-label="Pase de acceso">
+  <div class="st">
+    <div id="gl2" aria-hidden="true"></div>
+    <div class="tx t1" data-at=".06,.36"><h3>con nombre propio.</h3><p>Ninguna web sale de una plantilla. Cada propuesta lleva el nombre, la carta y las fotos de su negocio.</p></div>
+    <div class="tx t2" data-at=".38,.66"><h3>hecha antes de la primera llamada.</h3><p>Cuando hablamos contigo, tu web nueva ya existe y la puedes abrir en el móvil.</p></div>
+    <div class="tx t3" data-at=".7,1.06"><h3>tu pase está listo.</h3><p>Solo falta que la veas.</p></div>
+  </div>
 </section>
 
 <section class="work" id="trabajo">
@@ -150,7 +209,7 @@ footer .brand svg{width:24px}
     <h2 class="rv">propuestas<br>recientes</h2>
     <p class="rv">Rediseños hechos para negocios de Sevilla y el Aljarafe. Ábrelas desde el móvil: es donde las ven sus clientes.</p>
   </div>
-  <div class="track">
+  <div class="track" id="track">
     <a class="card" href="../pizzeria-da-simona/" target="_blank" rel="noopener"><div class="phone"><div class="scr"><img src="img/pizzeria-da-simona.webp" alt="Propuesta para Pizzería Da Simona" loading="lazy"></div></div><div class="meta"><b>Da Simona</b><span>pizzería</span></div><span class="live">ver en vivo</span></a>
     <a class="card" href="../tasca-del-frijolito/" target="_blank" rel="noopener"><div class="phone"><div class="scr"><img src="img/tasca-del-frijolito.webp" alt="Propuesta para Tasca del Frijolito" loading="lazy"></div></div><div class="meta"><b>El Frijolito</b><span>cocina mexicana</span></div><span class="live">ver en vivo</span></a>
     <a class="card" href="../la-locanda-di-andrea/" target="_blank" rel="noopener"><div class="phone"><div class="scr"><img src="img/la-locanda-di-andrea.webp" alt="Propuesta para La Locanda di Andrea" loading="lazy"></div></div><div class="meta"><b>La Locanda</b><span>pasta italiana</span></div><span class="live">ver en vivo</span></a>
@@ -158,6 +217,7 @@ footer .brand svg{width:24px}
     <a class="card" href="../jf-detail/" target="_blank" rel="noopener"><div class="phone"><div class="scr"><img src="img/jf-detail.webp" alt="Propuesta para JF Detail" loading="lazy"></div></div><div class="meta"><b>JF Detail</b><span>detallado de coches</span></div><span class="live">ver en vivo</span></a>
     <a class="card" href="../la-fresca-de-alex/" target="_blank" rel="noopener"><div class="phone"><div class="scr"><img src="img/la-fresca-de-alex.webp" alt="Propuesta para La Fresca de Alex" loading="lazy"></div></div><div class="meta"><b>La Fresca de Alex</b><span>cervecería de mar</span></div><span class="live">ver en vivo</span></a>
   </div>
+  <div class="bar" id="bar" role="scrollbar" aria-controls="track" aria-label="Desplazar propuestas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><i></i></div>
 </section>
 
 <section class="how w">
@@ -188,6 +248,7 @@ footer .brand svg{width:24px}
   <a class="mail rv" href="mailto:javimpereda@gmail.com">javimpereda@gmail.com</a>
 </section>
 
+</main>
 <footer><div class="w">
   <span class="brand wm"><svg class="sym" viewBox="0 0 686 374" aria-hidden="true"><use href="#s"/></svg><span>renueva<i>web</i></span></span>
   <span>Mairena del Aljarafe, Sevilla</span>
@@ -208,10 +269,44 @@ function onS(){if(tick)return;tick=true;requestAnimationFrame(()=>{
 addEventListener('scroll',onS,{passive:true});onS();
 const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ob.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
 document.querySelectorAll('.rv,.card,.step').forEach(e=>ob.observe(e));
+
+// cielo de estrellas
+(()=>{const c=document.getElementById('sky'),g=c.getContext('2d');let S=[],w,h;const d=Math.min(devicePixelRatio,2);
+function rs(){w=c.width=innerWidth*d;h=c.height=innerHeight*d;c.style.width=innerWidth+'px';c.style.height=innerHeight+'px';S=Array.from({length:Math.round(innerWidth*innerHeight/5200)},()=>({x:Math.random()*w,y:Math.random()*h,r:(Math.random()*1.1+.25)*d,a:Math.random()*6.28,s:.4+Math.random()*1.4,z:Math.random()}))}
+rs();addEventListener('resize',rs);
+(function f(t){g.clearRect(0,0,w,h);const sy=scrollY*d;for(const s of S){const y=((s.y-sy*s.z*.15)%h+h)%h;g.globalAlpha=.25+.55*(.5+.5*Math.sin(t/1000*s.s+s.a));g.fillStyle='#fff';g.beginPath();g.arc(s.x,y,s.r,0,6.283);g.fill()}requestAnimationFrame(f)})(0)})();
+
+// símbolo de partículas
+(()=>{const sec=document.getElementById('part'),c=document.getElementById('pc'),g=c.getContext('2d');let P=[],w,h,d=Math.min(devicePixelRatio,2);
+function build(){w=c.width=c.clientWidth*d;h=c.height=c.clientHeight*d;const o=document.createElement('canvas');const sz=Math.min(w*.78,h*.62*686/374);o.width=Math.ceil(sz);o.height=Math.ceil(sz*374/686);const x=o.getContext('2d');x.scale(o.width/686,o.height/374);x.fill(new Path2D(window.RW_SYMBOL.d));
+const data=x.getImageData(0,0,o.width,o.height).data;P=[];const step=Math.max(3,Math.round(sz/(innerWidth<860?120:200)));
+for(let yy=0;yy<o.height;yy+=step)for(let xx=0;xx<o.width;xx+=step){if(data[(yy*o.width+xx)*4+3]>128){const a=Math.random()*6.28,r=(.4+Math.random())*Math.max(w,h)*.7;P.push({tx:(w-o.width)/2+xx,ty:(h-o.height)/2+yy,sx:w/2+Math.cos(a)*r,sy:h/2+Math.sin(a)*r,s:Math.random(),z:Math.random()})}}}
+build();addEventListener('resize',build);let cur=0;
+(function f(t){requestAnimationFrame(f);const r=sec.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));cur+=(p-cur)*.08;
+sec.classList.toggle('on',cur>.55&&cur<.98);g.clearRect(0,0,w,h);
+for(const q of P){const k=Math.min(1,Math.max(0,(cur-.04-q.s*.22)/.34));const e=1-Math.pow(1-k,3);const out=Math.max(0,(cur-.86)/.14);
+const jx=Math.sin(t/900+q.s*20)*2*d,jy=Math.cos(t/1100+q.z*20)*2*d;
+let x=q.sx+(q.tx-q.sx)*e+jx,y=q.sy+(q.ty-q.sy)*e+jy;x+=(x-w/2)*out*1.4*q.z;y+=(y-h/2)*out*1.4*q.z;
+g.globalAlpha=(.25+.75*e)*(1-out*.9);g.fillStyle='#fff';g.fillRect(x,y,(1+q.z*1.2)*d,(1+q.z*1.2)*d)}})(0)})();
+
+// barra y arrastre de las propuestas
+(()=>{const tr=document.getElementById('track'),bar=document.getElementById('bar'),th=bar.querySelector('i');
+function sync(){const max=tr.scrollWidth-tr.clientWidth;const f=tr.clientWidth/tr.scrollWidth;th.style.width=(f*100)+'%';const p=max>0?tr.scrollLeft/max:0;th.style.left=(p*(1-f)*100)+'%';bar.setAttribute('aria-valuenow',Math.round(p*100));bar.style.display=max>4?'':'none'}
+tr.addEventListener('scroll',sync,{passive:true});addEventListener('resize',sync);sync();
+function toBar(e){const r=bar.getBoundingClientRect(),f=tr.clientWidth/tr.scrollWidth;const p=Math.min(1,Math.max(0,(e.clientX-r.left-r.width*f/2)/(r.width*(1-f))));tr.scrollLeft=p*(tr.scrollWidth-tr.clientWidth)}
+let bd=false;bar.addEventListener('pointerdown',e=>{bd=true;bar.setPointerCapture(e.pointerId);tr.style.scrollSnapType='none';toBar(e)});bar.addEventListener('pointermove',e=>{if(bd)toBar(e)});bar.addEventListener('pointerup',()=>{bd=false;tr.style.scrollSnapType=''});
+bar.addEventListener('keydown',e=>{if(e.key==='ArrowRight')tr.scrollBy({left:300,behavior:'smooth'});if(e.key==='ArrowLeft')tr.scrollBy({left:-300,behavior:'smooth'})});
+let dx=null,sl=0,moved=0;tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dx=e.clientX;sl=tr.scrollLeft;moved=0});
+addEventListener('pointermove',e=>{if(dx===null)return;const m=e.clientX-dx;moved=Math.abs(m);if(moved>4)tr.classList.add('drag');tr.scrollLeft=sl-m});
+addEventListener('pointerup',()=>{if(dx===null)return;dx=null;setTimeout(()=>tr.classList.remove('drag'),0)});
+tr.addEventListener('click',e=>{if(moved>6){e.preventDefault();moved=0}},true);
+tr.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&matchMedia('(pointer:fine)').matches){const max=tr.scrollWidth-tr.clientWidth;if((e.deltaY>0&&tr.scrollLeft<max-2)||(e.deltaY<0&&tr.scrollLeft>2)){}}},{passive:true});
+tr.addEventListener('dragstart',e=>e.preventDefault())})();
+
 // tamaño del logo de relevo = el de la pantalla del portátil
 function lw(){const W=innerWidth,H=stage.clientHeight;const scrW=Math.max(W,H*1.6);const f=Math.min(.42,Math.max(.18,(W<700?.74:.36)*W/scrW));document.getElementById('lg').style.setProperty('--lw',(scrW*f)+'px')}
 lw();addEventListener('resize',lw);
 </script>
-<script type="module" src="intro.js"></script>
+<script type="module" src="main.js"></script>
 </body>
 </html>
