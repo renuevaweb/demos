@@ -17,7 +17,7 @@
 :root{--bg:#0a0a0a;--ink:#f2f2ef;--dim:rgba(242,242,239,.56);--line:rgba(242,242,239,.14);--red:#e3141b;--pad:clamp(20px,3.4vw,48px);--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'Inter T',system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'Inter T',system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;overflow-x:hidden;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 h1,h2,h3,h4,p{margin:0}
@@ -36,8 +36,8 @@ h1,h2,h3,h4,p{margin:0}
 @media (hover:hover) and (pointer:fine){.nav a:not(.cta):hover{color:var(--ink)}}
 
 /* HERO: el lavado */
-.wash{position:relative;height:540svh}
-.stage{position:sticky;top:0;height:100svh;overflow:hidden;isolation:isolate;
+.wash{position:relative;height:540vh;height:540svh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate;
   background:radial-gradient(ellipse 60% 44% at 50% 62%,rgba(255,255,255,.07),transparent 70%),radial-gradient(ellipse 80% 30% at 50% 100%,rgba(227,20,27,.0),transparent),#0a0a0a}
 .floor{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.025));pointer-events:none}
 .word{position:absolute;left:0;right:0;top:0;text-align:center;white-space:nowrap;pointer-events:none;z-index:1;
@@ -187,10 +187,6 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
  .contact{grid-template-columns:1fr 1fr;gap:24px}
  .follow{display:none}
 }
-@media (prefers-reduced-motion:reduce){
- .wash{height:auto}.stage{position:relative}
- .word .ch,.big-t .ch,.zona .ch,.lead .w,.rv,.car-in{transform:none!important;opacity:1!important;transition:none!important}
-}
 </style>
 </head>
 <body>
@@ -319,7 +315,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
 
 <script>
 (()=>{
-const D=document,B=D.body,R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const D=document,B=D.body,R=false;
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ss=(a,b,v)=>{const t=clamp((v-a)/(b-a));return t*t*(3-2*t)};
 const split=(el,cls)=>{const t=el.textContent;let i=0;el.innerHTML=t.split(' ').map(w=>'<span style="display:inline-block;white-space:nowrap">'+[...w].map(c=>`<span class="chm"><span class="${cls}" style="--i:${i++}">${c}</span></span>`).join('')+'</span>').join(' ')};
 

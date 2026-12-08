@@ -14,7 +14,7 @@
 @font-face{font-family:Chivo;src:url(../assets/fonts/chivo-700.woff2) format('woff2');font-weight:700;font-display:swap}
 :root{--bg:#090d0a;--pitch:#0f2516;--pitch2:#12301c;--gold:#ffc21a;--chalk:#f1f1e8;--dim:rgba(241,241,232,.62);--line:rgba(241,241,232,.14);--pad:clamp(20px,3.6vw,56px);--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--chalk);font:400 16px/1.55 Chivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--chalk);font:400 16px/1.55 Chivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}h1,h2,h3,h4,p,ul,figure{margin:0;padding:0}ul{list-style:none}
 ::selection{background:var(--gold);color:#000}
 .st{font-family:Staat,Impact,sans-serif;font-weight:400;line-height:.86;letter-spacing:.005em}
@@ -26,8 +26,8 @@ a{color:inherit;text-decoration:none}h1,h2,h3,h4,p,ul,figure{margin:0;padding:0}
 .nav a.go{background:var(--gold);color:#0a0a0a;box-shadow:none}
 @media (hover:hover) and (pointer:fine){.nav a:not(.go):hover{background:rgba(241,241,232,.1)}}
 
-.hero{position:relative;height:500svh}
-.stage{position:sticky;top:0;height:100svh;overflow:hidden;isolation:isolate;background:var(--bg)}
+.hero{position:relative;height:500vh;height:500svh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate;background:var(--bg)}
 .grass{position:absolute;left:-10%;right:-10%;bottom:-10%;height:62%;transform:perspective(700px) rotateX(58deg);transform-origin:50% 100%;background:repeating-linear-gradient(90deg,var(--pitch) 0 9%,var(--pitch2) 9% 18%);opacity:.9}
 .grass::before{content:"";position:absolute;left:50%;top:6%;width:34%;aspect-ratio:1;border:3px solid rgba(241,241,232,.28);border-radius:50%;transform:translateX(-50%)}
 .grass::after{content:"";position:absolute;left:0;right:0;top:calc(6% + 17%*1);height:3px;background:rgba(241,241,232,.28)}
@@ -118,7 +118,6 @@ footer .meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
  .tiles{grid-template-columns:repeat(2,1fr)}
  .peek{display:none}
 }
-@media (prefers-reduced-motion:reduce){.hero{height:auto}.stage{position:relative}.rv,.bg.rv,.ml .rv,.pc .rv{opacity:1!important;transform:none!important;clip-path:none!important}}
 </style>
 </head>
 <body>

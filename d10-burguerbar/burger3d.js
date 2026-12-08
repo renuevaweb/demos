@@ -1,5 +1,5 @@
 import * as THREE from '../assets/js/three.min.js';
-const D=document,B=D.body,R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const D=document,B=D.body,R=false;
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ss=(a,b,v)=>{const t=clamp((v-a)/(b-a));return t*t*(3-2*t)},eo=t=>1-Math.pow(1-t,3);
 const stage=D.getElementById('stage'),host=D.getElementById('bwrap'),big=D.getElementById('big');
 // ---------- texturas procedurales ----------
@@ -75,7 +75,7 @@ function render(now){const dt=Math.min(.05,(now-prevT)/1000);prevT=now;
   const built=clamp((cs-.0)/.9);
   // gira siempre; mas rapido al terminar y nunca se para
   const speed=.35+ss(.85,1,cs)*.55;spin+=dt*speed;mx+=(tmx-mx)*.05;burger.rotation.y=spin+mx*1.2;burger.rotation.z=Math.sin(now/1600)*.025;
-  const hF=8+ (TOTAL-8)*ss(0,1,built);const camD=hF*2.55+12;cam.position.set(0,hF*.55+camD*.42,camD);cam.lookAt(0,hF*.42,0);
+  const hF=8+ (TOTAL-8)*ss(0,1,built);const camD=(hF*2.55+12)*Math.max(1,1.05/cam.aspect);cam.position.set(0,hF*.55+camD*.42,camD);cam.lookAt(0,hF*.42,0);
   // marcador
   const m=Math.round(clamp(cs/.9)*90);minEl.textContent=(cs>=.9&&p>.9)?"90+3'":m+"'";
   let nm=cs<=0.001?'Calentamiento':LAYERS[idx][0];if(cs>=.9)nm='Lista para comer';if(nm!==lastName){nowEl.innerHTML=`<span>${nm}</span>`;lastName=nm}
