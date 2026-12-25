@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#3b2620">
+<title>Clínica Samalea · Fisioterapia para toda la familia en Mairena del Aljarafe</title>
+<meta name="description" content="Fisioterapia pediátrica, suelo pélvico, deportiva, osteopatía, psicología, nutrición y podología en Av. de la Filosofía, 24, Mairena del Aljarafe. Pide cita por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clínica Samalea · Mairena del Aljarafe">
+<meta property="og:description" content="Un equipo para cada etapa, del bebé al deportista. 5 de 5 en 796 opiniones.">
+<meta property="og:image" content="https://renuevaweb.github.io/demos/clinica-samalea/img/og.jpg">
+<link rel="preload" href="../assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/equipo.webp" as="image">
+<style>
+@font-face{font-family:Ds;src:url(../assets/fonts/dm-serif-display-latin-400-normal.woff2) format('woff2');font-display:block}
+@font-face{font-family:Ds;src:url(../assets/fonts/dm-serif-display-latin-400-italic.woff2) format('woff2');font-style:italic;font-display:block}
+@font-face{font-family:Fg;src:url(../assets/fonts/figtree-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Fg;src:url(../assets/fonts/figtree-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+:root{--choc:#3b2620;--choc2:#2a1a15;--mint:#56c9ae;--mint2:#d9f3ec;--blush:#f6dede;--white:#fdfdfc;--ink:#2a1a15;--e:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font:400 17px/1.55 Fg,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.note{position:fixed;inset:0 0 auto;z-index:60;background:var(--choc2);color:#d9c6bf;font:400 11px/1 Fg,sans-serif;text-align:center;padding:6px 10px;padding-top:calc(6px + env(safe-area-inset-top));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header{position:fixed;left:0;right:0;top:calc(23px + env(safe-area-inset-top));z-index:50;display:flex;justify-content:flex-end;align-items:center;padding:10px 14px}
+header::before{content:"";position:absolute;inset:0;background:rgba(253,253,252,.96);box-shadow:0 1px 0 rgba(0,0,0,.07);opacity:0;transition:opacity .3s;z-index:-1}
+header.solid::before{opacity:1}
+header .wm{margin-right:auto;font:400 22px/1 Ds,serif;color:var(--choc);text-decoration:none;opacity:0;transition:opacity .3s}
+header.solid .wm{opacity:1}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;background:var(--choc);color:#fff;font:600 15px/1 Fg,sans-serif;padding:13px 17px;text-decoration:none;cursor:pointer;transition:transform .16s var(--e),background .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.m{background:var(--mint);color:var(--choc2)}
+.btn.out{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+@media(hover:hover){.btn:hover{background:var(--choc2)}.btn.m:hover{background:#6ad6bc}.btn.out:hover{background:rgba(0,0,0,.04)}}
+
+/* EL EQUIPO */
+.team{height:620vh;position:relative}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:var(--white)}
+.ttl{position:absolute;left:18px;right:18px;top:calc(72px + env(safe-area-inset-top));z-index:4}
+.ttl b{display:block;font:400 clamp(50px,14.6vw,150px)/.9 Ds,serif;color:var(--choc);letter-spacing:-.01em}
+.ttl b i{color:var(--mint);font-style:italic}
+.ttl h1{margin-top:10px;font:600 14px/1.35 Fg,sans-serif;color:#6d5650;max-width:32ch}
+.strip{position:absolute;left:0;right:0;top:calc(206px + env(safe-area-inset-top));height:min(52svh,520px);overflow:hidden}
+.roll{position:absolute;left:0;top:0;will-change:transform}
+.roll img{width:100%;height:100%}
+#jump{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#jump{opacity:0;object-position:50% 70%}
+.tag{position:absolute;left:18px;right:18px;bottom:calc(90px + env(safe-area-inset-bottom));z-index:4;min-height:84px}
+.tag div{position:absolute;left:0;right:0;bottom:0;transition:opacity .35s,transform .5s var(--e)}
+.tag div.o{opacity:0;transform:translateY(-10px)}.tag div.i{opacity:0;transform:translateY(12px)}
+.tag small{display:block;font:600 12px/1 Fg,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#9a807a;margin-bottom:8px}
+.tag b{display:block;font:400 clamp(30px,8.6vw,60px)/1 Ds,serif;color:var(--choc)}
+.tag span{display:block;margin-top:6px;font:400 15px/1.35 Fg,sans-serif;color:#5e4a45;max-width:34ch}
+.count{position:absolute;right:18px;bottom:calc(98px + env(safe-area-inset-bottom));z-index:4;font:600 12px/1 Fg,sans-serif;color:#9a807a}
+.burst{position:absolute;left:50%;top:calc(206px + env(safe-area-inset-top) + min(26svh,260px));z-index:5;transform:translate(-50%,-50%) scale(.8);opacity:0;background:var(--mint);color:var(--choc2);border-radius:999px;padding:14px 22px;text-align:center;box-shadow:0 14px 30px rgba(59,38,32,.25);white-space:nowrap}
+.burst b{display:block;font:400 40px/1 Ds,serif}
+.burst span{font:600 13px/1 Fg,sans-serif}
+.dock{position:absolute;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:6;display:flex;gap:8px;max-width:520px;margin:0 auto}
+.dock a{flex:1;justify-content:center}
+
+section{position:relative}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+h2{font:400 clamp(42px,11.5vw,104px)/.95 Ds,serif;color:var(--choc);letter-spacing:-.01em}
+h2 i{color:var(--mint);font-style:italic}
+.lede{font-size:19px;max-width:34ch;margin-top:16px;color:#4d3b36}
+.etapas{padding:96px 0 40px}
+.et{margin-top:30px;display:grid;gap:10px}
+.et div{border-radius:18px;padding:20px 18px 22px;background:var(--mint2)}
+.et div:nth-child(2){background:var(--blush)}
+.et div:nth-child(3){background:#efe7e2}
+.et div:nth-child(4){background:var(--mint2)}
+.et b{display:block;font:400 28px/1.05 Ds,serif;color:var(--choc)}
+.et span{display:block;margin-top:8px;font-size:16px;color:#4d3b36}
+.ph2{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ph2 img{width:100%;height:100%;object-fit:cover;border-radius:16px;aspect-ratio:3/4}
+.say{padding:90px 0 40px}
+.say .sc{margin-top:16px;font:600 14px/1 Fg,sans-serif;color:#8a716a}
+.say .sc b{font:400 54px/1 Ds,serif;color:var(--choc);margin-right:8px;vertical-align:-6px}
+.say ul{list-style:none;margin-top:28px}
+.say li{padding:20px 0;border-top:1px solid #eadfdb;font:400 22px/1.35 Ds,serif;color:var(--choc)}
+.say li span{display:block;margin-top:8px;font:600 12px/1 Fg,sans-serif;color:#9a807a}
+.cita{padding:90px 0;background:var(--choc);color:#fff;margin-top:60px}
+.cita h2{color:#fff}.cita .lede{color:#dccbc5}
+form{margin-top:30px;display:grid;gap:18px;max-width:560px;background:var(--white);color:var(--ink);border-radius:20px;padding:20px 18px}
+fieldset{border:0}
+legend,.fl{display:block;font:600 13px/1 Fg,sans-serif;color:#6d5650;margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0}
+.opts span{display:inline-block;padding:11px 14px;border-radius:999px;border:2px solid #eadfdb;font:600 15px/1 Fg,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .16s var(--e)}
+.opts label:active span{transform:scale(.97)}
+.opts input:checked+span{background:var(--mint);border-color:var(--mint);color:var(--choc2)}
+.opts input:focus-visible+span{outline:2px solid var(--choc);outline-offset:2px}
+.f input{width:100%;border:2px solid #eadfdb;border-radius:12px;font:400 17px/1.2 Fg,sans-serif;color:var(--ink);padding:12px;outline:none}
+.f input:focus{border-color:var(--choc)}
+form .btn{justify-content:center;padding:16px}
+.cita .alt{margin-top:20px;font-size:15px;color:#dccbc5}.cita .alt a{color:#fff;font-weight:600}
+.where{padding:90px 0 40px}
+.hours{margin-top:22px;border-top:2px solid var(--choc);max-width:440px}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #eadfdb}
+.hours b{font-weight:600}
+.where address{font-style:normal;font-size:21px;line-height:1.4;margin-top:26px}
+.where .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.where img{border-radius:16px;width:100%;margin-top:28px}
+footer{padding:30px 20px calc(110px + env(safe-area-inset-bottom));font:400 12px/1.6 Fg,sans-serif;color:#9a807a;max-width:1140px;margin:0 auto}
+.fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;box-shadow:0 8px 22px rgba(0,0,0,.2);transition:transform .35s var(--e),opacity .25s}
+.fab.hide{transform:translateY(150%);opacity:0;pointer-events:none}
+.up{opacity:0;transform:translateY(24px);transition:opacity .8s var(--e),transform .8s var(--e)}
+.up.on{opacity:1;transform:none}
+@media(min-width:900px){
+  header{padding:14px 32px}
+  .ttl{left:48px;top:110px;max-width:34%}
+  .ttl b{font-size:6.4vw}
+  .strip{left:38%;right:0;top:0;bottom:0;height:auto}
+  .tag{left:48px;right:auto;width:32%;bottom:130px}
+  .count{left:48px;right:auto;bottom:104px}
+  .burst{left:69%;top:55%}
+  .dock{left:48px;right:auto;margin:0;width:32%;bottom:36px}
+  .et{grid-template-columns:1fr 1fr}
+  .etapas .wrap,.say .wrap,.cita .wrap,.where .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  .et,.ph2{margin-top:0}
+  .say ul{margin-top:0}
+  form{margin-top:0}
+  .where img{margin-top:0}
+  .fab{display:none}
+}
+@media(prefers-reduced-motion:reduce){.up{opacity:1;transform:none;transition:none}.tag div{transition:none}}
+</style>
+</head>
+<body>
+<div class="note">Propuesta de RenuevaWeb · no es la web oficial</div>
+<header id="hd">
+  <a class="wm" href="#top">Clínica Samalea</a>
+  <a class="btn" href="https://wa.me/34621298834?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20en%20Cl%C3%ADnica%20Samalea." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Pedir cita</a>
+</header>
+<main id="top">
+<section class="team" id="team" data-scene aria-label="El equipo de Clínica Samalea">
+  <div class="stage" id="stage">
+    <div class="ttl"><b>Clínica <i>Samalea</i></b><h1>Fisioterapia y salud para toda la familia en Mairena del Aljarafe</h1></div>
+    <div class="strip" id="strip">
+      <div class="roll" id="roll"><img src="img/equipo.webp" alt="El equipo de Clínica Samalea delante de la clínica" id="stand"></div>
+      <img src="img/salto.webp" alt="El equipo de Clínica Samalea saltando delante de la clínica" id="jump">
+    </div>
+    <div class="tag" id="tag" aria-live="polite"><div><small>Un equipo para cada etapa</small><b>Fisioterapia pediátrica</b><span>Desde prematuros, displasia de cadera o fisioterapia respiratoria.</span></div></div>
+    <div class="count" id="count">1 / 7</div>
+    <div class="burst" id="burst"><b>5,0</b><span>en 796 opiniones de Google</span></div>
+    <div class="dock"><a class="btn" href="#cita">Pedir cita</a><a class="btn out" href="tel:+34621298834">Llamar</a></div>
+  </div>
+</section>
+
+<section class="etapas">
+  <div class="wrap">
+    <div class="up">
+      <h2>Del bebé <i>al deportista</i></h2>
+      <p class="lede">Fisioterapia, osteopatía, suelo pélvico, psicología, nutrición, podología y sueño infantil, en el mismo sitio y con el mismo trato.</p>
+    </div>
+    <div class="et up">
+      <div><b>Bebés y niños</b><span>Fisioterapia pediátrica y neurológica infantil, sueño infantil y psicología infantil.</span></div>
+      <div><b>Embarazo y posparto</b><span>Suelo pélvico, acompañamiento en el embarazo, lactancia materna y entrenamiento adaptado a embarazadas.</span></div>
+      <div><b>Deporte y lesiones</b><span>Fisioterapia deportiva y osteopatía, para volver a entrenar cuanto antes.</span></div>
+      <div><b>Día a día</b><span>Dolor de espalda, estrés, nutrición y podología con estudio de la pisada.</span></div>
+    </div>
+  </div>
+  <div class="wrap"><div class="ph2 up"><img src="img/sala.webp" alt="Fisioterapeuta tratando a un paciente en camilla" loading="lazy" decoding="async"><img src="img/consulta.webp" alt="Dos profesionales de la clínica conversando" loading="lazy" decoding="async" style="object-position:30% 50%"></div></div>
+</section>
+
+<section class="say">
+  <div class="wrap">
+    <div class="up"><h2>Lo que <i>cuentan</i></h2><p class="sc"><b>5,0</b>de 5 · 796 opiniones en Google</p></div>
+    <ul class="up">
+      <li>«Profesionalidad, atención y trato exquisito, con unos precios más que ajustados.»<span>Paciente en Google</span></li>
+      <li>«Venía bastante mal y me atendieron en el mismo día por suerte, y la sesión fue estupenda.»<span>Paciente en Google</span></li>
+      <li>«Enhorabuena, volveremos a repetir la familia completa.»<span>Paciente en Google</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cita" id="cita">
+  <div class="wrap">
+    <div class="up"><h2>Pide <i>cita</i></h2><p class="lede">Dinos para quién es y qué necesita. Le llega a la clínica por WhatsApp, ya escrito.</p></div>
+    <form data-wa="621298834" data-intro="Hola, quería pedir cita en Clínica Samalea (os escribo desde la web).">
+      <fieldset><legend>¿Para quién?</legend><div class="opts">
+        <label><input type="radio" name="w" value="Para mí" data-l="Paciente" checked><span>Para mí</span></label>
+        <label><input type="radio" name="w" value="Para mi bebé o mi hijo" data-l="Paciente"><span>Bebé o niño</span></label>
+        <label><input type="radio" name="w" value="Embarazo o posparto" data-l="Paciente"><span>Embarazo o posparto</span></label>
+      </div></fieldset>
+      <fieldset><legend>¿Qué necesita?</legend><div class="opts">
+        <label><input type="radio" name="s" value="Fisioterapia" data-l="Servicio" checked><span>Fisioterapia</span></label>
+        <label><input type="radio" name="s" value="Suelo pélvico" data-l="Servicio"><span>Suelo pélvico</span></label>
+        <label><input type="radio" name="s" value="Osteopatía" data-l="Servicio"><span>Osteopatía</span></label>
+        <label><input type="radio" name="s" value="Psicología" data-l="Servicio"><span>Psicología</span></label>
+        <label><input type="radio" name="s" value="Nutrición o podología" data-l="Servicio"><span>Nutrición o podología</span></label>
+      </div></fieldset>
+      <label class="f"><span class="fl">Tu nombre</span><input type="text" data-l="Nombre" autocomplete="given-name"></label>
+      <button class="btn m" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Enviar por WhatsApp</button>
+    </form>
+  </div>
+  <div class="wrap"><p class="alt">O llama al <a href="tel:+34621298834">621 29 88 34</a></p></div>
+</section>
+
+<section class="where">
+  <div class="wrap">
+    <div class="up">
+      <h2>En <i>Mairena</i></h2>
+      <div class="hours">
+        <div><b>Lunes a jueves</b><span>8:30 – 21:00</span></div>
+        <div><b>Viernes</b><span>9:00 – 14:00</span></div>
+        <div><b>Sábado y domingo</b><span>Cerrado</span></div>
+      </div>
+      <address>Av. de la Filosofía, 24, local 1<br>41927 Mairena del Aljarafe, Sevilla</address>
+      <div class="acts">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Samalea+Av.+de+la+Filosof%C3%ADa+24+Mairena+del+Aljarafe" target="_blank" rel="noopener">Abrir en el mapa</a>
+        <a class="btn out" href="tel:+34621298834">Llamar</a>
+      </div>
+    </div>
+    <img class="up" src="img/fachada.webp" alt="Fachada de Clínica Samalea en la Avenida de la Filosofía" loading="lazy" decoding="async">
+  </div>
+</section>
+</main>
+<footer>Clínica Samalea · Av. de la Filosofía, 24, local 1 · 41927 Mairena del Aljarafe (Sevilla) · 621 29 88 34<br>Propuesta de rediseño hecha por RenuevaWeb. No es la web oficial de la clínica.</footer>
+<a class="btn m fab hide" id="fab" href="#cita">Pedir cita</a>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const roll=$('roll'),team=$('team'),strip=$('strip'),jump=$('jump'),tag=$('tag'),count=$('count'),burst=$('burst'),hd=$('hd'),fab=$('fab'),cita=$('cita');
+const S=[['Fisioterapia pediátrica','Desde prematuros, displasia de cadera o fisioterapia respiratoria.'],['Suelo pélvico','Incontinencia, dolor pélvico y acompañamiento durante el embarazo.'],['Fisioterapia deportiva','Lesiones, sobrecargas y vuelta a entrenar.'],['Osteopatía','Cefaleas, vértigos, mandíbula o problemas digestivos.'],['Psicología','Infantil, perinatal, deportiva y general.'],['Nutrición y lactancia','Dietas a medida, alimentación del bebé y asesoramiento en lactancia.'],['Podología','Estudio de la pisada y consejo de calzado.']];
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),eio=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,back=t=>{const c=1.6;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)};
+let si=0;
+function setS(i){if(i===si)return;si=i;const o=tag.querySelector('div:not(.o)');o.classList.add('o');setTimeout(()=>o.remove(),400);const n=document.createElement('div');n.className='i';n.innerHTML='<small>Un equipo para cada etapa</small><b>'+S[i][0]+'</b><span>'+S[i][1]+'</span>';tag.append(n);requestAnimationFrame(()=>requestAnimationFrame(()=>n.classList.remove('i')));count.textContent=(i+1)+' / 7'}
+function frame(){
+  const r=team.getBoundingClientRect(),p=cl(-r.top/(team.offsetHeight-innerHeight));
+  const W=strip.clientWidth,H=strip.clientHeight,Z=innerWidth>=900?1.05:1.75,rh=H*Z,rw=rh*1600/1068;
+  roll.style.width=rw+'px';roll.style.height=rh+'px';
+  const pan=cl(p/.72);
+  const x=-(rw-W)*eio(pan),y=-(rh-H)*.78;
+  const j=cl((p-.74)/.12);
+  roll.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;
+  jump.style.opacity=cl(j*1.6).toFixed(3);
+  jump.style.transform=`translateY(${(-16*Math.sin(cl(j*1.3)*Math.PI)).toFixed(1)}px) scale(${(1.08-.08*back(j)).toFixed(4)})`;
+  setS(Math.min(6,Math.floor(pan*7)));
+  const b=cl((p-.84)/.08);burst.style.opacity=b.toFixed(3);burst.style.transform=`translate(-50%,-50%) scale(${(.8+.2*back(b)).toFixed(3)})`;
+  tag.style.opacity=(1-cl((p-.76)/.06)).toFixed(3);count.style.opacity=tag.style.opacity;
+  hd.classList.toggle('solid',r.bottom<70);
+  const cr=cita.getBoundingClientRect();fab.classList.toggle('hide',r.bottom>innerHeight*.3||(cr.top<innerHeight&&cr.bottom>0));
+}
+let tk=0;function onS(){if(!tk){tk=1;requestAnimationFrame(()=>{tk=0;frame()})}}
+if(RM){jump.style.opacity=1;burst.style.opacity=1;burst.style.transform='translate(-50%,-50%)';team.style.height='100svh';addEventListener('scroll',()=>{const r=team.getBoundingClientRect();hd.classList.toggle('solid',r.bottom<70);const cr=cita.getBoundingClientRect();fab.classList.toggle('hide',r.bottom>innerHeight*.3||(cr.top<innerHeight&&cr.bottom>0))},{passive:true})}
+else{addEventListener('scroll',onS,{passive:true});addEventListener('resize',onS);addEventListener('load',frame);frame()}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+document.querySelectorAll('.up').forEach(el=>io.observe(el));
+document.querySelectorAll('form[data-wa]').forEach(f=>f.addEventListener('submit',ev=>{ev.preventDefault();const p=[f.dataset.intro];f.querySelectorAll('[data-l]').forEach(x=>{const v=(x.type==='radio')?(x.checked?x.value:''):x.value.trim();if(v)p.push(x.dataset.l+': '+v)});window.open('https://wa.me/34'+f.dataset.wa+'?text='+encodeURIComponent(p.join('\n')),'_blank')}));
+</script>
+</body>
+</html>
