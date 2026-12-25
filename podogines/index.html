@@ -1,88 +1,289 @@
-<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#f2f5f7">
-<title>Clínica del Pie Podogines · Podología en Gines</title><meta name="description" content="Podología en Gines para adultos y niños. Pide cita por WhatsApp.">
-<meta property="og:title" content="Clínica del Pie Podogines · Podología en Gines"><meta property="og:description" content="Podología en Gines para adultos y niños. Pide cita por WhatsApp."><meta property="og:image" content="img/p02.webp">
-<style>@font-face{font-family:'Urbanist';src:url(../assets/fonts/urbanist-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:'Urbanist';src:url(../assets/fonts/urbanist-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:'Urbanist';src:url(../assets/fonts/urbanist-latin-500-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}@font-face{font-family:'Judson';src:url(../assets/fonts/judson-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;overflow-x:clip}body{margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-a{color:inherit;text-decoration:none}h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}img{display:block;max-width:100%;height:auto}
-button,input,select,textarea{font:inherit;color:inherit}svg{width:1em;height:1em;flex:none}
-:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:2px}
-::selection{background:var(--sel);color:var(--selc)}
-html{scrollbar-color:var(--focus) transparent}
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#0f1720">
+<title>Clínica del Pie Podogines · Podología en Gines</title>
+<meta name="description" content="Podología en Gines: durezas y talones, uñas (también en niños), estudio de la pisada y plantillas. Edificio Terrats, 1.ª planta, puerta 14. Pide cita por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clínica del Pie Podogines · Podología en Gines">
+<meta property="og:description" content="Estudio de la pisada, plantillas, uñas y quiropodia. 4,9 de 5 en Google.">
+<meta property="og:image" content="https://renuevaweb.github.io/demos/podogines/img/og.jpg">
+<link rel="preload" href="../assets/fonts/schibsted-grotesk-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Sch;src:url(../assets/fonts/schibsted-grotesk-latin-800-normal.woff2) format('woff2');font-weight:800;font-display:block}
+@font-face{font-family:Pub;src:url(../assets/fonts/public-sans-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Pub;src:url(../assets/fonts/public-sans-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+:root{--night:#0f1720;--night2:#16212c;--paper:#f4f6f7;--ink:#0f1720;--chair:#1497cf;--mute:#7d8a96;--e:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.55 Pub,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.note{position:fixed;inset:0 0 auto;z-index:60;background:#000;color:#aab4be;font:400 11px/1 Pub,sans-serif;text-align:center;padding:6px 10px;padding-top:calc(6px + env(safe-area-inset-top));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header{position:fixed;left:0;right:0;top:calc(23px + env(safe-area-inset-top));z-index:50;display:flex;justify-content:space-between;align-items:center;padding:10px 16px;color:#fff;transition:color .3s}
+header::before{content:"";position:absolute;inset:0;background:rgba(244,246,247,.95);box-shadow:0 1px 0 rgba(15,23,32,.1);opacity:0;transition:opacity .3s;z-index:-1}
+header.solid{color:var(--ink)}header.solid::before{opacity:1}
+.wm{font:800 19px/1 Sch,sans-serif;letter-spacing:-.02em;text-decoration:none}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;border:0;border-radius:12px;background:var(--chair);color:#fff;font:600 15px/1 Pub,sans-serif;padding:13px 16px;text-decoration:none;cursor:pointer;transition:transform .16s var(--e),background .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.dark{background:var(--ink)}
+.btn.out{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media(hover:hover){.btn:hover{background:#0f84b8}.btn.dark:hover{background:#000}.btn.out:hover{background:rgba(15,23,32,.05)}}
 
-:root{--bg:#f2f5f7;--ink:#11304d;--blue:#1d5f9e;--soft:#dde7ef;--line:#c9d6e1;--focus:#1d5f9e;--sel:#1d5f9e;--selc:#fff}
-body{background:var(--bg);color:var(--ink);font:400 18px/1.6 Urbanist,system-ui,sans-serif}
-.w{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:500}
-header .n{font-size:18px;letter-spacing:.01em}
-header a{display:flex;gap:8px;align-items:center}header svg{width:18px;height:18px}
-.hero{display:grid;gap:36px;padding:30px 0 80px}
-h1{font-weight:500;font-size:clamp(48px,8vw,100px);line-height:.98;letter-spacing:-.035em}
-h1 em{font-family:Judson,serif;font-weight:400;color:var(--blue)}
-.lead{max-width:36ch;margin-top:22px;font-size:clamp(18px,1.6vw,21px)}
-.pick{background:#fff;padding:clamp(22px,3vw,34px);border-radius:6px;box-shadow:0 1px 0 var(--line),0 20px 40px -30px rgba(17,48,77,.5)}
-.pick p{font-weight:500;margin-bottom:14px}
+/* PISADA */
+.walk{height:620vh;position:relative;background:var(--night)}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;color:#fff;background:radial-gradient(120% 70% at 50% 100%,#1b2a38 0%,var(--night) 65%)}
+.grid{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.2px);background-size:14px 14px;mask-image:linear-gradient(180deg,transparent 0,#000 30%,#000 80%,transparent)}
+.title{position:absolute;left:18px;right:18px;top:calc(78px + env(safe-area-inset-top));z-index:2}
+.title b{display:block;font:800 clamp(58px,17.5vw,190px)/.86 Sch,sans-serif;letter-spacing:-.045em}
+.title h1{margin-top:12px;font:400 15px/1.4 Pub,sans-serif;color:#b8c3cd;max-width:28ch}
+#steps{position:absolute;left:0;top:0;width:100%;height:100%}
+.phase{position:absolute;left:18px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:2;font:600 12px/1 Pub,sans-serif;color:#8d9aa6;letter-spacing:.04em;text-transform:uppercase}
+.phase strong{display:block;margin-top:8px;font:800 34px/1 Sch,sans-serif;letter-spacing:-.03em;text-transform:none;color:#fff;height:36px;overflow:hidden;position:relative;width:240px}
+.phase strong span{position:absolute;left:0;top:0;transition:transform .45s var(--e),opacity .3s}
+.phase strong span.o{transform:translateY(-100%);opacity:0}
+.phase strong span.i{transform:translateY(100%);opacity:0}
+.scale{position:absolute;right:18px;bottom:calc(100px + env(safe-area-inset-bottom));z-index:2;display:grid;gap:6px;justify-items:end;font:600 10px/1 Pub,sans-serif;color:#8d9aa6;letter-spacing:.05em}
+.scale i{display:block;width:10px;height:120px;border-radius:5px;background:linear-gradient(0deg,#1b3a8a,#19b5d8,#48c774,#f2d43d,#f08a24,#e0322b)}
+.bar{position:absolute;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:var(--ink);border-radius:16px;padding:12px 12px 12px 16px;max-width:520px;margin:0 auto}
+.bar p{font:400 14px/1.3 Pub,sans-serif}
+.bar p b{display:block;font:800 17px/1.15 Sch,sans-serif;letter-spacing:-.02em}
+.closing{position:absolute;left:18px;right:18px;top:44%;z-index:2;font:800 clamp(34px,9.6vw,84px)/.95 Sch,sans-serif;letter-spacing:-.04em;opacity:0;transform:translateY(16px);max-width:12ch}
+.closing em{font-style:normal;color:var(--chair)}
+
+section{position:relative}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+h2{font:800 clamp(42px,11.5vw,104px)/.92 Sch,sans-serif;letter-spacing:-.045em}
+.lede{font-size:19px;max-width:34ch;margin-top:18px;color:#36424d}
+.ana{padding:100px 0 50px}
+.ana figure{margin-top:30px;border-radius:16px;overflow:hidden;aspect-ratio:4/3}
+.ana figure img{width:100%;height:100%;object-fit:cover}
+.what{padding:50px 0 40px}
+.list{margin-top:30px;border-top:2px solid var(--ink)}
+.list div{padding:20px 0 22px;border-bottom:1px solid #d6dce1;display:grid;gap:6px}
+.list b{font:800 24px/1.1 Sch,sans-serif;letter-spacing:-.025em}
+.list span{color:#45525d;font-size:16px;max-width:44ch}
+.story{margin:70px 0 0;background:var(--night);color:#fff;padding:70px 0 80px}
+.story p.k{font:600 12px/1 Pub,sans-serif;color:var(--chair);letter-spacing:.06em;text-transform:uppercase;margin-bottom:22px}
+.story blockquote{font:800 clamp(28px,7.6vw,58px)/1.06 Sch,sans-serif;letter-spacing:-.035em;max-width:18ch}
+.story blockquote em{font-style:normal;color:var(--chair)}
+.story cite{display:block;margin-top:18px;font:400 15px/1.5 Pub,sans-serif;font-style:normal;color:#aab4be;max-width:44ch}
+.say{padding:90px 0 40px}
+.score{margin-top:14px;font:600 14px/1 Pub,sans-serif;color:var(--mute)}
+.score b{font:800 52px/1 Sch,sans-serif;color:var(--ink);letter-spacing:-.04em;margin-right:8px;vertical-align:-6px}
+.say ul{list-style:none;margin-top:30px;display:grid;gap:0}
+.say li{padding:20px 0;border-top:1px solid #d6dce1;font-size:20px;line-height:1.4}
+.say li span{display:block;margin-top:8px;font:600 12px/1 Pub,sans-serif;color:var(--mute)}
+.cita{padding:90px 0;background:var(--chair);color:#fff;margin-top:70px}
+.cita .lede{color:#dff1fa}
+form{margin-top:32px;display:grid;gap:22px;max-width:560px}
+fieldset{border:0}
+legend,.fl{display:block;font:600 12px/1 Pub,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#d2ecf8;margin-bottom:12px}
 .opts{display:flex;flex-wrap:wrap;gap:8px}
-.opts input{position:absolute;opacity:0}
-.opts span{display:block;padding:11px 16px;border-radius:999px;border:1px solid var(--line);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.opts input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
-.opts input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
-.pick label.n2{display:grid;gap:6px;margin-top:18px;font-size:14px;color:#557089}
-.pick label.n2 input{border:0;border-bottom:1.5px solid var(--line);padding:8px 0;font-size:18px;background:transparent;border-radius:0}
-.pick label.n2 input:focus{outline:none;border-color:var(--blue)}
-.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:999px;background:var(--blue);color:#fff;font-weight:600;transition:transform .16s cubic-bezier(.23,1,.32,1),background .2s}
-.b:hover{background:#174f85}.b:active{transform:scale(.97)}.b svg{width:19px;height:19px}
-.pick .b{width:100%;margin-top:20px}
-.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;clip-path:inset(0 0 100% 0 round 6px);animation:reveal 1.3s cubic-bezier(.77,0,.175,1) .2s forwards}
-@keyframes reveal{to{clip-path:inset(0 0 0 0 round 6px)}}
-@media(min-width:940px){.hero{grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}.hero .photo{grid-row:span 2}}
-.what{background:#fff;padding:90px 0}
-h2{font-weight:500;font-size:clamp(34px,4.8vw,62px);line-height:1;letter-spacing:-.03em;max-width:15ch}
-.grid{display:grid;gap:0;margin-top:44px;border-top:1px solid var(--line)}
-.grid div{padding:24px 0;border-bottom:1px solid var(--line)}
-.grid h3{font-weight:600;font-size:22px}.grid p{color:#466079;margin-top:6px;max-width:44ch}
-@media(min-width:820px){.grid{grid-template-columns:1fr 1fr;column-gap:56px}}
-.place{padding:90px 0}
-.place .pair{display:grid;gap:14px;margin-top:36px}
-.place img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
-.place figcaption{font-size:15px;color:#557089;margin-top:10px}
-@media(min-width:820px){.place .pair{grid-template-columns:1fr 1fr;gap:24px}}
-.voices{padding:0 0 90px}
-.voices blockquote{margin:0;font-family:Judson,serif;font-size:clamp(26px,3.4vw,40px);line-height:1.2;max-width:28ch}
-.voices cite{display:block;margin-top:16px;font-style:normal;font-size:15px;color:#557089}
-.voices ul{margin-top:36px;display:grid;gap:12px;color:#355572}
-.go{background:var(--ink);color:#e9f0f6;padding:80px 0 110px}
-.go h2{color:#fff}.go p{font-size:clamp(20px,2.2vw,24px);margin-top:20px;max-width:34ch}
-.go .b{margin-top:28px;background:#fff;color:var(--ink)}.go .b:hover{background:#dde7ef}
-.go a.m{display:inline-flex;gap:8px;align-items:center;margin:28px 0 0 18px;border-bottom:1px solid #6d88a3;padding-bottom:3px}
-footer{font-size:14px;color:#9fb3c6;padding-top:60px}
-.fab{position:fixed;left:16px;right:16px;bottom:14px;z-index:9}.fab .b{width:100%;box-shadow:0 14px 30px -12px rgba(17,48,77,.6)}
-@media(min-width:820px){.fab{display:none}}
-</style></head><body>
-<div class="w"><header><span class="n">Clínica del Pie Podogines</span><a href="tel:+34620008454"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 16.5v2.8a1.9 1.9 0 0 1-2 1.9A18 18 0 0 1 2.8 5a1.9 1.9 0 0 1 1.9-2h2.8a1.9 1.9 0 0 1 1.9 1.6c.1.9.4 1.8.7 2.6a1.9 1.9 0 0 1-.4 2l-1.2 1.2a15 15 0 0 0 5.6 5.6l1.2-1.2a1.9 1.9 0 0 1 2-.4c.8.3 1.7.6 2.6.7a1.9 1.9 0 0 1 1.7 1.9Z"/></svg>620 00 84 54</a></header>
-<section class="hero"><div><h1>Tus pies, <em>en buenas manos.</em></h1><p class="lead">Podología en Gines, con calma y explicándote siempre qué tienes y cómo evitar que vuelva. Para adultos y para niños.</p></div>
-<figure class="photo"><img src="img/p02.webp" width="1400" height="1050" alt="Gabinete de podología con sillón y lámpara" class="" fetchpriority=high></figure>
-<form class="pick" data-wa="620008454" data-intro="Hola, quería pedir cita en la Clínica del Pie Podogines."><p>¿Qué te pasa?</p><div class="opts">
-<label><input type="radio" name="m" value="Uña encarnada" data-l="Motivo"><span>Uña encarnada</span></label><label><input type="radio" name="m" value="Durezas o callos" data-l="Motivo"><span>Durezas o callos</span></label><label><input type="radio" name="m" value="Dolor al pisar" data-l="Motivo"><span>Dolor al pisar</span></label><label><input type="radio" name="m" value="Es para mi hijo/a" data-l="Motivo"><span>Es para mi hijo/a</span></label><label><input type="radio" name="m" value="Otra cosa" data-l="Motivo"><span>Otra cosa</span></label></div>
-<label class="n2">Tu nombre<input data-l="Nombre" autocomplete="name"></label><button class="b"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8.2 8.2 0 0 1-4.1-3.6c-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.8 3.6.6.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>Pedir cita por WhatsApp</button></form></section></div>
-<section class="what"><div class="w"><h2>Lo que solemos tratar</h2><div class="grid">
-<div><h3>Uñas</h3><p>Uñas encarnadas, engrosadas o que duelen. Con niños, sin prisas y explicando el cuidado en casa.</p></div>
-<div><h3>Durezas, callos y talones</h3><p>Quiropodia para que vuelvas a andar cómodo y con los talones como nuevos.</p></div>
-<div><h3>Estudio de la pisada</h3><p>Para entender por qué te duele y si te ayudarían unas plantillas.</p></div>
-<div><h3>Cuando algo molesta</h3><p>Si notas algo y no sabes qué es, lo miramos con calma hasta dar con ello.</p></div></div></div></section>
-<section class="place"><div class="w"><h2>Fácil de encontrar</h2><div class="pair">
-<figure><img src="img/p01.webp" width="1400" height="934" alt="Edificio Terrats en Gines" class="" loading=lazy><figcaption>Edificio Terrats, calle Ingeniería 3. Sube a la 1.ª planta, puerta 14.</figcaption></figure>
-<figure><img src="img/p00.webp" width="1400" height="1050" alt="Sala de espera de la clínica" class="" loading=lazy><figcaption>La sala de espera.</figcaption></figure></div></div></section>
-<section class="voices"><div class="w"><blockquote>«Me atendieron muy bien, lo localizaron enseguida y me solucionaron el problema.»</blockquote><cite>Paciente en Google · 4,9 de 5 con 30 opiniones</cite>
-<ul><li>«Una gran profesional, cercana y amable con mi hija.»</li><li>«Es súper amable y cercana.»</li></ul></div></section>
-<section class="go"><div class="w"><h2>Pide tu cita</h2><p>Calle Ingeniería 3, Edificio Terrats, 1.ª planta, puerta 14. 41960 Gines.</p>
-<a class="b" href="https://wa.me/34620008454?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20en%20la%20Cl%C3%ADnica%20del%20Pie%20Podogines."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8.2 8.2 0 0 1-4.1-3.6c-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.8 3.6.6.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>Escribir por WhatsApp</a><a class="m" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20del%20Pie%20Podogines%20Calle%20Ingenier%C3%ADa%203%20Gines"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Cómo llegar</a>
-<footer>Clínica del Pie Podogines · Podología en Gines, Sevilla</footer></div></section>
-<div class="fab"><a class="b" href="https://wa.me/34620008454?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20en%20la%20Cl%C3%ADnica%20del%20Pie%20Podogines."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8.2 8.2 0 0 1-4.1-3.6c-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.8 3.6.6.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>Pedir cita</a></div>
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0}
+.opts span{display:inline-block;padding:12px 15px;border-radius:12px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5);font:600 15px/1 Pub,sans-serif;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s,transform .16s var(--e)}
+.opts label:active span{transform:scale(.97)}
+.opts input:checked+span{background:#fff;color:#0d6f99;box-shadow:none}
+.opts input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+.f input{width:100%;background:transparent;border:0;border-bottom:1.5px solid rgba(255,255,255,.55);color:#fff;font:400 19px/1.3 Pub,sans-serif;padding:8px 0;outline:none;border-radius:0}
+.f input::placeholder{color:rgba(255,255,255,.6)}
+.f input:focus{border-color:#fff}
+.cita .btn{background:var(--ink);justify-self:start;padding:15px 20px;font-size:16px}
+.cita .alt{margin-top:22px;font-size:15px;color:#dff1fa}
+.cita .alt a{color:#fff;font-weight:600}
+.where{padding:90px 0 40px}
+.steps-in{margin-top:26px;display:grid;gap:0;border-top:2px solid var(--ink);max-width:480px;counter-reset:s}
+.steps-in div{padding:14px 0;border-bottom:1px solid #d6dce1;font-size:17px}
+.steps-in div b{font-weight:600}
+.where .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.where figure{margin-top:30px;border-radius:16px;overflow:hidden;aspect-ratio:4/3}
+.where figure img{width:100%;height:100%;object-fit:cover}
+footer{padding:30px 20px calc(110px + env(safe-area-inset-bottom));font:400 12px/1.6 Pub,sans-serif;color:var(--mute);max-width:1140px;margin:0 auto}
+.fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;box-shadow:0 8px 22px rgba(0,0,0,.2);transition:transform .35s var(--e),opacity .25s}
+.fab.hide{transform:translateY(150%);opacity:0;pointer-events:none}
+.up{opacity:0;transform:translateY(24px);transition:opacity .8s var(--e),transform .8s var(--e)}
+.up.on{opacity:1;transform:none}
+@media(min-width:900px){
+  header{padding:14px 32px}
+  .title{left:48px;top:120px;max-width:52%}
+  .title b{font-size:10.5vw;white-space:nowrap}
+  .phase{left:48px;bottom:120px}
+  .scale{right:48px;bottom:120px}
+  .bar{left:48px;right:auto;bottom:32px;width:460px;margin:0}
+  .closing{left:48px;top:46%}
+  .ana .wrap,.say .wrap,.cita .wrap,.where .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  .ana figure,.where figure{margin-top:0}
+  .list{display:grid;grid-template-columns:1fr 1fr;column-gap:60px}
+  form{margin-top:0}
+  .fab{display:none}
+}
+@media(prefers-reduced-motion:reduce){.up{opacity:1;transform:none;transition:none}.phase strong span{transition:none}}
+</style>
+</head>
+<body>
+<div class="note">Propuesta de RenuevaWeb · no es la web oficial</div>
+<header id="hd">
+  <a class="wm" href="#top">Podogines</a>
+  <a class="btn" href="https://wa.me/34620008454?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20en%20Podogines." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Pedir cita</a>
+</header>
+<main id="top">
+<section class="walk" id="walk" data-scene aria-label="Estudio de la pisada">
+  <div class="stage" id="stage">
+    <div class="grid" aria-hidden="true"></div>
+    <canvas id="steps" aria-hidden="true"></canvas>
+    <div class="title"><b>Podo&shy;gines</b><h1>Clínica del pie en Gines. Así se ve tu pisada cuando la estudiamos.</h1></div>
+    <div class="closing" id="closing">¿Te duele al pisar? <em>Lo miramos.</em></div>
+    <div class="phase" aria-live="polite">Pisada<strong id="ph"><span>Talón</span></strong></div>
+    <div class="scale" aria-hidden="true"><span>MÁS PRESIÓN</span><i></i><span>MENOS</span></div>
+    <div class="bar"><p><b>4,9 de 5 en Google</b>Edificio Terrats · Gines</p><a class="btn" href="#cita">Pedir cita</a></div>
+  </div>
+</section>
+
+<section class="ana">
+  <div class="wrap">
+    <div class="up">
+      <h2>Te atiende Ana</h2>
+      <p class="lede">Podóloga en Gines. Te explica qué tienes, lo trata y te dice qué hacer para que no vuelva a pasar. Con adultos y con niños.</p>
+    </div>
+    <figure class="up"><img src="img/sillon.webp" alt="Sillón de podología azul en la consulta de Podogines" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="what">
+  <div class="wrap">
+    <h2 class="up">Para qué venir</h2>
+    <div class="list up">
+      <div><b>Estudio de la pisada</b><span>Para saber por qué te duele al andar o correr y si te hacen falta plantillas.</span></div>
+      <div><b>Plantillas</b><span>Hechas a partir de tu estudio de la pisada.</span></div>
+      <div><b>Uñas</b><span>Uñas encarnadas y otros problemas, también en niños.</span></div>
+      <div><b>Durezas y talones</b><span>Callos, durezas y talones agrietados.</span></div>
+    </div>
+  </div>
+  <div class="story">
+    <div class="wrap up">
+      <p class="k">Una historia real de Google</p>
+      <blockquote>Llevaba días notando que algo le pinchaba en el pie. <em>Era un pelo clavado.</em></blockquote>
+      <cite>«Me atendieron muy bien, lo localizaron enseguida y me solucionaron el problema.» Si algo te molesta y no sabes qué es, también se mira.</cite>
+    </div>
+  </div>
+</section>
+
+<section class="say">
+  <div class="wrap">
+    <div class="up"><h2>Lo que cuentan</h2><p class="score"><b>4,9</b>de 5 · 30 opiniones en Google</p></div>
+    <ul class="up">
+      <li>«Una gran profesional, cercana y amable con mi hija. Nos ha explicado el proceder para que no se repitiera un problema en la uña del pie.»<span>Paciente en Google</span></li>
+      <li>«En mi caso, fui para el estudio de la pisada y me hizo unas plantillas.»<span>Paciente en Google</span></li>
+      <li>«Es súper amable y cercana. Me ha dejado los talones súper bien.»<span>Paciente en Google</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cita" id="cita">
+  <div class="wrap">
+    <div class="up"><h2>Pide cita</h2><p class="lede">Marca lo que necesitas y le llega a Ana por WhatsApp, ya escrito.</p></div>
+    <form data-wa="620008454" data-intro="Hola Ana, quería pedir cita en Podogines (os escribo desde la web).">
+      <fieldset><legend>¿Para qué?</legend><div class="opts">
+        <label><input type="radio" name="m" value="Estudio de la pisada" data-l="Motivo" checked><span>Estudio de la pisada</span></label>
+        <label><input type="radio" name="m" value="Uñas" data-l="Motivo"><span>Uñas</span></label>
+        <label><input type="radio" name="m" value="Durezas o talones" data-l="Motivo"><span>Durezas o talones</span></label>
+        <label><input type="radio" name="m" value="Algo me molesta y no sé qué es" data-l="Motivo"><span>No sé qué es</span></label>
+      </div></fieldset>
+      <fieldset><legend>¿Para quién?</legend><div class="opts">
+        <label><input type="radio" name="w" value="Para mí" data-l="Paciente" checked><span>Para mí</span></label>
+        <label><input type="radio" name="w" value="Para mi hijo o hija" data-l="Paciente"><span>Para mi hijo o hija</span></label>
+      </div></fieldset>
+      <label class="f"><span class="fl">Tu nombre</span><input type="text" data-l="Nombre" autocomplete="given-name"></label>
+      <button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Enviar por WhatsApp</button>
+    </form>
+  </div>
+  <div class="wrap"><p class="alt">¿Prefieres llamar? <a href="tel:+34620008454">620 00 84 54</a></p></div>
+</section>
+
+<section class="where">
+  <div class="wrap">
+    <div class="up">
+      <h2>Cómo encontrarnos</h2>
+      <div class="steps-in">
+        <div><b>Calle Ingeniería, 3</b> · 41960 Gines</div>
+        <div><b>Edificio Terrats</b>, el edificio gris de oficinas</div>
+        <div><b>1.ª planta, puerta 14</b></div>
+      </div>
+      <div class="acts">
+        <a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+del+Pie+Podogines+Gines" target="_blank" rel="noopener">Abrir en el mapa</a>
+        <a class="btn out" href="tel:+34620008454">Llamar</a>
+      </div>
+    </div>
+    <figure class="up"><img src="img/edificio.webp" alt="Edificio Terrats en Gines, donde está la clínica" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+</main>
+<footer>Clínica del Pie Podogines · C. Ingeniería, 3, Edificio Terrats, 1.ª planta, puerta 14 · 41960 Gines (Sevilla) · 620 00 84 54<br>Propuesta de rediseño hecha por RenuevaWeb. No es la web oficial de la clínica.</footer>
+<a class="btn fab hide" id="fab" href="#cita">Pedir cita</a>
 <script>
-document.querySelectorAll('form[data-wa]').forEach(f=>f.addEventListener('submit',ev=>{ev.preventDefault();const p=[f.dataset.intro];f.querySelectorAll('[data-l]').forEach(x=>{const v=(x.type==='radio'||x.type==='checkbox')?(x.checked?x.value:''):x.value.trim();if(v)p.push(x.dataset.l+': '+v)});window.open('https://wa.me/34'+f.dataset.wa+'?text='+encodeURIComponent(p.join('\n')),'_blank')}));
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -12% 0px'});document.querySelectorAll('[data-in]').forEach(el=>io.observe(el));
-</script></body></html>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const walk=$('walk'),cv=$('steps'),ctx=cv.getContext('2d'),ph=$('ph'),hd=$('hd'),fab=$('fab'),cita=$('cita'),closing=$('closing');
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ss=(a,b,x)=>{const t=cl((x-a)/(b-a));return t*t*(3-2*t)};
+// huella: componentes de presión (pie izquierdo), coords 0..1
+const FW=72,FH=180;
+const G=[ // [x,y,sx,sy,peso,componente]
+ [.5,.86,.11,.065,.82,0],[.5,.79,.1,.05,.35,0],
+ [.67,.62,.05,.08,.3,1],[.68,.5,.05,.07,.26,1],
+ [.34,.35,.06,.04,.8,2],[.46,.33,.05,.035,.62,2],[.56,.345,.045,.035,.55,2],[.65,.37,.042,.035,.48,2],[.73,.405,.04,.035,.4,2],
+ [.32,.12,.055,.045,.78,3],[.47,.13,.03,.028,.42,3],[.57,.16,.026,.026,.38,3],[.655,.2,.024,.024,.33,3],[.725,.25,.022,.022,.28,3]];
+// zona de contacto (azul) de cada parte, para que se lea la silueta del pie
+const C=[[[.5,.84,.15,.11]],[[.68,.6,.075,.2]],[[.52,.36,.26,.085]],[[.32,.12,.075,.06],[.47,.13,.04,.036],[.57,.16,.035,.033],[.655,.2,.032,.03],[.725,.25,.029,.028]]];
+const comp=[0,1,2,3].map(c=>{const a=new Float32Array(FW*FH);for(let y=0;y<FH;y++)for(let x=0;x<FW;x++){let v=0;for(const g of G){if(g[5]!==c)continue;const dx=(x/FW-g[0])/g[2],dy=(y/FH-g[1])/g[3];v+=g[4]*Math.exp(-(dx*dx+dy*dy)/2)}let k=0;for(const e of C[c]){const dx=(x/FW-e[0])/e[2],dy=(y/FH-e[1])/e[3],d=dx*dx+dy*dy;k=Math.max(k,Math.exp(-d*d*1.6))}a[y*FW+x]=Math.max(v,k*.16)}return a});
+const stops=[[0,[27,58,138]],[.25,[25,181,216]],[.45,[72,199,116]],[.65,[242,212,61]],[.82,[240,138,36]],[1,[224,50,43]]];
+const LUT=new Uint8ClampedArray(256*3);for(let i=0;i<256;i++){const v=i/255;let k=0;while(k<stops.length-2&&v>stops[k+1][0])k++;const A=stops[k],B=stops[k+1],t=cl((v-A[0])/(B[0]-A[0]));for(let j=0;j<3;j++)LUT[i*3+j]=A[1][j]+(B[1][j]-A[1][j])*t}
+const off=document.createElement('canvas');off.width=FW;off.height=FH;const octx=off.getContext('2d');const img=octx.createImageData(FW,FH);
+function foot(w,load){const d=img.data;for(let i=0;i<FW*FH;i++){let v=Math.max(comp[0][i]*w[0],comp[1][i]*w[1],comp[2][i]*w[2],comp[3][i]*w[3]);v=Math.min(1,v*load);const a=ss(.05,.13,v);const li=(Math.min(1,v)*255)|0;d[i*4]=LUT[li*3];d[i*4+1]=LUT[li*3+1];d[i*4+2]=LUT[li*3+2];d[i*4+3]=a*255}octx.putImageData(img,0,0);return off}
+const N=6,PH=['Talón','Apoyo medio','Metatarsos','Despegue'];let cur=0;
+function setPh(i){if(i===cur)return;cur=i;const o=ph.querySelector('span:not(.o)');o.classList.add('o');setTimeout(()=>o.remove(),450);const n=document.createElement('span');n.className='i';n.textContent=PH[i];ph.append(n);requestAnimationFrame(()=>requestAnimationFrame(()=>n.classList.remove('i')))}
+let W=0,H=0,dpr=1;function size(){dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr}
+function draw(p){
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+  const desk=W>=900,fh=desk?Math.min(H*.44,400):Math.min(H*.33,280),fw=fh*FW/FH;
+  const q=p*N;let active=0;
+  for(let s=0;s<N;s++){
+    const t=cl(q-s);if(t<=0)break;
+    const left=s%2===0;
+    // las huellas suben por la pantalla, alternando pies
+    const cx=desk?W*.7+(left?-fw*.62:fw*.62):W*.5+(left?-fw*.66:fw*.66);
+    const yb=H*(desk?.9:.8)-fh,step=fh*.62;
+    const scroll=Math.max(0,q-2.4)*step; // la "cámara" sigue al caminante
+    const y=yb-s*step+scroll;
+    const w=[ss(0,.22,t),ss(.18,.45,t),ss(.35,.65,t),ss(.55,.85,t)];
+    const live=t<1?1:.5+.5*Math.exp(-(q-s-1)*1.4);
+    const load=1;
+    ctx.save();ctx.globalAlpha=live;ctx.translate(cx,y+fh/2);ctx.rotate((left?-1:1)*0.07);if(!left)ctx.scale(-1,1);
+    ctx.imageSmoothingEnabled=true;ctx.filter='blur('+(fw*.006).toFixed(1)+'px)';
+    ctx.drawImage(foot(w,load),-fw/2,-fh/2,fw,fh);ctx.restore();
+    if(t<1)active=w[3]>.5?3:w[2]>.5?2:w[1]>.5?1:0;else active=3;
+  }
+  setPh(active);
+}
+function frame(){
+  const r=walk.getBoundingClientRect(),p=cl(-r.top/(walk.offsetHeight-innerHeight));
+  draw(.16+cl(p/.84)*.83);
+  const c=ss(.86,.96,p);closing.style.opacity=c.toFixed(3);closing.style.transform=`translateY(${(16-16*c).toFixed(1)}px)`;
+  hd.classList.toggle('solid',r.bottom<70);
+  const cr=cita.getBoundingClientRect();fab.classList.toggle('hide',r.bottom>innerHeight*.3||(cr.top<innerHeight&&cr.bottom>0));
+}
+let tk=0;function onS(){if(!tk){tk=1;requestAnimationFrame(()=>{tk=0;frame()})}}
+size();
+if(RM){walk.style.height='100svh';draw(.5);closing.style.opacity=1;addEventListener('scroll',()=>{const r=walk.getBoundingClientRect();hd.classList.toggle('solid',r.bottom<70);const cr=cita.getBoundingClientRect();fab.classList.toggle('hide',r.bottom>innerHeight*.3||(cr.top<innerHeight&&cr.bottom>0))},{passive:true})}
+else{addEventListener('scroll',onS,{passive:true});addEventListener('resize',()=>{size();onS()});frame()}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+document.querySelectorAll('.up').forEach(el=>io.observe(el));
+document.querySelectorAll('form[data-wa]').forEach(f=>f.addEventListener('submit',ev=>{ev.preventDefault();const p=[f.dataset.intro];f.querySelectorAll('[data-l]').forEach(x=>{const v=(x.type==='radio')?(x.checked?x.value:''):x.value.trim();if(v)p.push(x.dataset.l+': '+v)});window.open('https://wa.me/34'+f.dataset.wa+'?text='+encodeURIComponent(p.join('\n')),'_blank')}));
+</script>
+</body>
+</html>
