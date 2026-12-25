@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#c4623a">
+<title>Motos y Bicicletas GM · Mairena del Aljarafe</title>
+<meta name="description" content="Venta de motocicletas, ciclomotores y bicicletas, y recambios y accesorios en C. Navarra, 17, Mairena del Aljarafe. Pide tu pieza por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Motos y Bicicletas GM · Mairena del Aljarafe">
+<meta property="og:description" content="Motos, ciclomotores, bicis y la pieza que buscas. 4,8 de 5 en 107 opiniones.">
+<meta property="og:image" content="https://renuevaweb.github.io/demos/motos-gm/img/og.jpg">
+<link rel="preload" href="../assets/fonts/anybody-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/interior.webp" as="image">
+<style>
+@font-face{font-family:Any;src:url(../assets/fonts/anybody-latin-wdth-normal.woff2) format('woff2');font-weight:100 900;font-stretch:50% 150%;font-display:block}
+@font-face{font-family:On;src:url(../assets/fonts/onest-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:On;src:url(../assets/fonts/onest-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+:root{--wall:#c4623a;--wall2:#a94f2c;--navy:#17213a;--sun:#f3c233;--white:#f7f7f4;--steel:#b9bec0;--e:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--white);color:var(--navy);font:400 17px/1.55 On,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.disp{font-family:Any,sans-serif;font-weight:850;font-stretch:135%;text-transform:uppercase;letter-spacing:-.01em}
+.note{position:fixed;inset:0 0 auto;z-index:60;background:var(--navy);color:#c7cbd6;font:400 11px/1 On,sans-serif;text-align:center;padding:6px 10px;padding-top:calc(6px + env(safe-area-inset-top));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header{position:fixed;left:0;right:0;top:calc(23px + env(safe-area-inset-top));z-index:50;display:flex;justify-content:space-between;align-items:center;padding:10px 14px;pointer-events:none}
+header>*{pointer-events:auto}
+header::before{content:"";position:absolute;inset:0;background:rgba(247,247,244,.96);box-shadow:0 1px 0 rgba(23,33,58,.12);opacity:0;transition:opacity .25s;z-index:-1}
+header.solid::before{opacity:1}
+.mark{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--sun);color:var(--navy);font:800 17px/1 Any,sans-serif;font-stretch:110%;text-decoration:none;box-shadow:0 0 0 2px var(--navy)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:10px;background:var(--navy);color:#fff;font:600 15px/1 On,sans-serif;padding:13px 16px;text-decoration:none;cursor:pointer;transition:transform .16s var(--e),background .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.sun{background:var(--sun);color:var(--navy)}
+.btn.line{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}
+@media(hover:hover){.btn:hover{background:#0d1426}.btn.sun:hover{background:#ffd24a}.btn.line:hover{background:rgba(23,33,58,.06)}}
+
+/* ESCAPARATE */
+.shop{height:620vh;position:relative}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#1d2230}
+.inside{position:absolute;inset:0}
+.inside img{width:100%;height:100%;object-fit:cover;transform-origin:50% 70%}
+.inside::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,18,30,.55),rgba(14,18,30,.72) 70%,rgba(14,18,30,.9));opacity:var(--dim,0)}
+.wall{position:absolute;left:0;right:0;top:0;height:calc(31svh + env(safe-area-inset-top));background:var(--wall);z-index:3;display:flex;align-items:flex-end;padding:0 12px 14px;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+.sign{width:100%;max-width:880px;margin:0 auto;background:#f4ecd8;color:var(--navy);border-radius:4px;padding:12px 14px 13px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center;box-shadow:0 6px 0 rgba(0,0,0,.16)}
+.sign .logo{grid-row:span 2;width:64px;height:64px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font:800 25px/1 Any,sans-serif;font-stretch:105%;box-shadow:inset 0 0 0 2px var(--navy)}
+.sign .logo small{display:block;font-size:7px;letter-spacing:.12em;margin-top:-6px;font-stretch:120%}
+.sign b{font:800 clamp(25px,7.3vw,58px)/.92 Any,sans-serif;font-stretch:128%;text-transform:uppercase;letter-spacing:-.015em}
+.sign span{font:600 12.5px/1.25 On,sans-serif}
+.door{position:absolute;left:0;right:0;top:calc(31svh + env(safe-area-inset-top));bottom:0;overflow:hidden;z-index:2}
+.shutter{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(255,255,255,.0),rgba(0,0,0,.08)),
+  repeating-linear-gradient(180deg,#d3d7d7 0 3px,#bfc4c5 3px 15px,#a7adaf 15px 21px,#8e9597 21px 23px,#e4e7e7 23px 26px);
+  will-change:transform;display:flex;flex-direction:column;justify-content:flex-end}
+.shutter .lip{height:22px;background:linear-gradient(180deg,#8f9698,#6d7476);display:flex;justify-content:center;align-items:center}
+.shutter .lip i{width:70px;height:8px;border-radius:4px;background:#4d5355}
+.shutter .paint{font:800 clamp(56px,16.5vw,200px)/.86 Any,sans-serif;font-stretch:112%;text-transform:uppercase;letter-spacing:-.02em;color:var(--navy);opacity:.9;mix-blend-mode:multiply;margin-bottom:18px}
+.shutter .msg{position:absolute;left:0;right:0;top:12%;text-align:center;color:var(--navy);padding:0 18px}
+.shutter .msg h1{font:800 clamp(16px,4.6vw,24px)/1.25 On,sans-serif;max-width:22ch;margin:0 auto}
+.shutter .msg p{margin-top:10px;font:600 13px/1 On,sans-serif;opacity:.72}
+.shutter .msg p::before{content:"↑ ";}
+.walk{position:absolute;left:0;right:0;bottom:0;height:62%;z-index:2;pointer-events:none}
+.ground{position:absolute;left:0;right:0;bottom:0;height:28%;background:linear-gradient(180deg,#8d847b,#6f675f);opacity:var(--gnd,0)}
+.ground::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:#b7ada2}
+.row{position:absolute;left:0;bottom:16%;display:flex;align-items:flex-end;gap:12vw;padding-left:100vw;will-change:transform}
+.veh{position:relative;flex:none;display:flex;flex-direction:column;align-items:center}
+.veh img{height:min(40svh,360px);width:auto;filter:drop-shadow(0 14px 10px rgba(0,0,0,.35))}
+.veh.s img{height:min(36svh,320px)}
+.tag{position:absolute;top:-6%;left:50%;transform-origin:50% 0;background:#fffdf3;color:var(--navy);border-radius:4px;padding:9px 11px 10px;width:max-content;max-width:180px;box-shadow:0 4px 10px rgba(0,0,0,.25);font:600 13px/1.25 On,sans-serif}
+.tag::before{content:"";position:absolute;left:50%;top:-34px;width:1.5px;height:34px;background:#fffdf3;opacity:.8}
+.tag b{display:block;font:800 17px/1 Any,sans-serif;font-stretch:120%;text-transform:uppercase;margin-bottom:4px}
+.end{position:absolute;left:0;right:0;top:calc(31svh + 26px + env(safe-area-inset-top));z-index:2;text-align:center;color:#fff;padding:0 22px;opacity:0;transform:translateY(16px)}
+.end p{font:800 clamp(30px,8.6vw,72px)/.95 Any,sans-serif;font-stretch:125%;text-transform:uppercase}
+.end p em{font-style:normal;color:var(--sun)}
+.end a{margin-top:18px}
+
+section{position:relative}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h2{font:800 clamp(40px,11vw,104px)/.9 Any,sans-serif;font-stretch:128%;text-transform:uppercase;letter-spacing:-.015em}
+.lede{font-size:18px;max-width:34ch;margin-top:16px}
+.piece{background:var(--wall);color:#fff;padding:90px 0 96px}
+.piece blockquote{font:400 clamp(24px,6.4vw,44px)/1.22 On,sans-serif;max-width:24ch;margin-top:30px}
+.piece blockquote b{font-weight:600;background:var(--sun);color:var(--navy);padding:0 .18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.piece cite{display:block;font:600 13px/1.4 On,sans-serif;font-style:normal;opacity:.8;margin-top:14px}
+form{margin-top:40px;background:#fff;color:var(--navy);border-radius:14px;padding:22px 18px 22px;display:grid;gap:16px;max-width:560px;box-shadow:0 10px 0 var(--wall2)}
+form .h{font:800 22px/1 Any,sans-serif;font-stretch:120%;text-transform:uppercase}
+label{display:grid;gap:6px;font:600 13px/1 On,sans-serif;color:#566079}
+input,textarea{width:100%;border:1.5px solid #d5d8de;border-radius:8px;background:#fafafa;font:400 17px/1.3 On,sans-serif;color:var(--navy);padding:12px 12px;outline:none;transition:border-color .2s,background .2s}
+input:focus,textarea:focus{border-color:var(--navy);background:#fff}
+textarea{min-height:76px;resize:vertical}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+form .btn{justify-self:stretch;justify-content:center;padding:16px}
+.small{font-size:14px;opacity:.85;margin-top:18px}
+.small a{color:#fff;font-weight:600}
+.more{padding:96px 0 40px}
+.more .lede{color:#3d4763}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
+.pair figure{border-radius:10px;overflow:hidden;background:#e6e6e1}
+.pair figure.tall{grid-row:span 2}
+.pair img{width:100%;height:100%;object-fit:cover}
+.pair figcaption{font:600 13px/1.3 On,sans-serif;padding:10px 12px;background:#fff}
+.says{padding:80px 0 40px}
+.says ul{list-style:none;margin-top:28px;display:grid;gap:0}
+.says li{border-top:2px solid var(--navy);padding:18px 0 22px;font-size:20px;line-height:1.38}
+.says li span{display:block;font:600 12px/1 On,sans-serif;color:#6a7287;margin-top:10px}
+.rate{display:inline-flex;align-items:baseline;gap:10px;margin-top:18px;background:var(--sun);border-radius:10px;padding:10px 14px}
+.rate b{font:800 34px/1 Any,sans-serif;font-stretch:115%}
+.rate span{font:600 13px/1.2 On,sans-serif}
+.where{padding:80px 0 40px}
+.where address{font-style:normal;font-size:22px;line-height:1.35;margin-top:20px}
+.where .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.where figure{margin-top:30px;border-radius:10px;overflow:hidden;aspect-ratio:16/10}
+.where figure img{width:100%;height:100%;object-fit:cover}
+footer{padding:30px 20px calc(110px + env(safe-area-inset-bottom));font:400 12px/1.6 On,sans-serif;color:#6a7287;max-width:1160px;margin:0 auto}
+.fab{position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;justify-content:center;padding:16px;transition:transform .35s var(--e),opacity .25s;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.fab.hide{transform:translateY(150%);opacity:0;pointer-events:none}
+.up{opacity:0;transform:translateY(26px);transition:opacity .8s var(--e),transform .8s var(--e)}
+.up.on{opacity:1;transform:none}
+@media(min-width:900px){
+  header{padding:14px 30px}
+  .wall{height:30svh;padding-bottom:22px}
+  .sign{padding:18px 24px;grid-template-columns:auto 1fr;gap:4px 24px}
+  .sign .logo{width:92px;height:92px;font-size:36px}
+  .sign span{font-size:16px}
+  .door{top:30svh}
+  .veh img{height:min(40svh,400px)}.veh.s img{height:min(36svh,350px)}
+  .row{gap:8vw}
+  .tag{max-width:230px;font-size:14px}
+  .piece .wrap,.more .wrap,.says .wrap,.where .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  form{margin-top:0}
+  .pair{margin-top:0}
+  .says ul{margin-top:0}
+  .where figure{margin-top:0}
+  .fab{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .shop{height:auto}
+  .stage{position:relative;height:auto;min-height:100svh}
+  .shutter{display:none}
+  .row{position:relative;padding:0 20px;flex-wrap:wrap;gap:40px;transform:none!important;bottom:auto}
+  .walk{position:relative;height:auto;padding:60px 0 40px;margin-top:31svh}
+  .end{position:relative;opacity:1;transform:none;top:auto;padding-bottom:40px}
+  .up{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<div class="note">Propuesta de RenuevaWeb · no es la web oficial</div>
+<header>
+  <a class="mark" href="#top" aria-label="Motos GM, inicio">GM</a>
+  <a class="btn" href="https://wa.me/34648138438?text=Hola%2C%20quer%C3%ADa%20preguntar%20por%20una%20pieza." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>WhatsApp</a>
+</header>
+<main id="top">
+<section class="shop" id="shop" aria-label="La tienda">
+  <div class="stage">
+    <div class="inside" id="inside"><img src="img/interior.webp" alt="Interior de Motos GM con motos y ciclomotores expuestos"></div>
+    <div class="wall"><div class="sign"><div class="logo" aria-hidden="true"><span>GM<small>MOTOS</small></span></div><b>Motos GM</b><span>Venta de motocicletas, ciclomotores y bicicletas · Recambios y accesorios</span></div></div>
+    <div class="door">
+      <div class="shutter" id="shutter"><div class="msg"><div class="paint" aria-hidden="true">Abrimos<br>la tienda</div><h1>Motos, ciclomotores, bicis y recambios en Mairena del Aljarafe</h1><p>Baja, que abrimos</p></div><div class="lip"><i></i></div></div>
+    </div>
+    <div class="walk" aria-hidden="false">
+      <div class="ground" id="ground"></div>
+      <div class="row" id="row">
+        <div class="veh"><img src="img/scooter.webp" alt="Scooter blanco y azul de la tienda" class="s"><div class="tag" style="--r:-4"><b>Scooters</b>Ciclomotores y motos para ir a todos lados.</div></div>
+        <div class="veh s"><img src="img/citycoco.webp" alt="Citycoco eléctrico naranja"><div class="tag" style="--r:3"><b>Eléctricos</b>Citycoco y ciclomotores sin gasolina.</div></div>
+        <div class="veh s"><img src="img/moped.webp" alt="Ciclomotor eléctrico azul en la tienda"><div class="tag" style="--r:-2"><b>Para la ciudad</b>Del trabajo a casa sin buscar aparcamiento.</div></div>
+      </div>
+    </div>
+    <div class="end" id="end"><p>¿Y la pieza<br>que <em>no encuentras?</em></p><a class="btn sun" href="#pieza">Pedir una pieza</a></div>
+  </div>
+</section>
+
+<section class="piece" id="pieza">
+  <div class="wrap">
+    <div class="up">
+      <h2>Te la buscamos</h2>
+      <blockquote>«Llamé para preguntar por un <b>filtro de una moto custom antigua</b> y al día siguiente lo tenía en la tienda.»<cite>Cliente de Motos GM en Google</cite></blockquote>
+    </div>
+    <form data-wa="648138438" data-intro="Hola, busco una pieza (os escribo desde la web)." class="up">
+      <div class="h">Pide tu pieza</div>
+      <div class="two"><label>Marca y modelo<input type="text" data-l="Moto" placeholder="Ej. Yamaha Jog"></label><label>Año<input type="text" inputmode="numeric" data-l="Año" placeholder="2008"></label></div>
+      <label>¿Qué pieza buscas?<textarea data-l="Pieza" placeholder="Filtro de aire, pastillas, retrovisor…"></textarea></label>
+      <label>Tu nombre<input type="text" data-l="Nombre" autocomplete="given-name"></label>
+      <button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Enviar por WhatsApp</button>
+    </form>
+  </div>
+  <div class="wrap"><p class="small">También por teléfono: <a href="tel:+34648138438">648 13 84 38</a></p></div>
+</section>
+
+<section class="more">
+  <div class="wrap">
+    <div class="up">
+      <h2>Y también bicis</h2>
+      <p class="lede">Bicicletas de paseo y eléctricas, ciclomotores eléctricos y accesorios. Si no puedes venir, te lo enviamos.</p>
+    </div>
+    <div class="pair up">
+      <figure class="tall"><img src="img/electricas.webp" alt="Ciclomotores eléctricos de colores en la tienda" loading="lazy" decoding="async"><figcaption>Eléctricos en tienda</figcaption></figure>
+      <figure><img src="img/maxi.webp" alt="Maxiscooter negro recién llegado" loading="lazy" decoding="async"><figcaption>Recién llegados</figcaption></figure>
+      <figure><img src="img/coche.webp" alt="Microcoche eléctrico rojo" loading="lazy" decoding="async"><figcaption>Microcoches eléctricos</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="says">
+  <div class="wrap">
+    <div class="up">
+      <h2>Lo que cuentan</h2>
+      <div class="rate"><b>4,8</b><span>de 5 · 107 opiniones<br>en Google</span></div>
+    </div>
+    <ul class="up">
+      <li>«Encuentras todo lo que necesites, muy buenos precios.»<span>Cliente en Google</span></li>
+      <li>«Muy buen servicio online y muy atentos.»<span>Cliente en Google</span></li>
+      <li>«Llamé para preguntar por un filtro de una moto custom antigua y al día siguiente lo tenía en la tienda.»<span>Cliente en Google</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="where">
+  <div class="wrap">
+    <div class="up">
+      <h2>Estamos aquí</h2>
+      <address>C. Navarra, 17<br>41927 Mairena del Aljarafe, Sevilla</address>
+      <div class="acts">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Motos+y+Bicicletas+GM+C.+Navarra+17+Mairena+del+Aljarafe" target="_blank" rel="noopener">Abrir en el mapa</a>
+        <a class="btn line" href="tel:+34648138438">Llamar</a>
+      </div>
+    </div>
+    <figure class="up"><img src="img/fachada.webp" alt="Fachada de Motos GM con su rótulo" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+</main>
+<footer>Motos y Bicicletas GM · C. Navarra, 17 · 41927 Mairena del Aljarafe (Sevilla) · 648 13 84 38<br>Propuesta de rediseño hecha por RenuevaWeb. No es la web oficial del negocio.</footer>
+<a class="btn sun fab hide" id="fab" href="#pieza">Pedir una pieza</a>
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const shop=$('shop'),shutter=$('shutter'),inside=$('inside'),row=$('row'),ground=$('ground'),end=$('end'),fab=$('fab'),pieza=$('pieza');
+const hd=document.querySelector('header');const tags=[...row.querySelectorAll('.tag')];
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),eo=t=>1-Math.pow(1-t,3),eio=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+let rowW=0;function measure(){rowW=row.scrollWidth}
+function frame(){
+  const r=shop.getBoundingClientRect(),p=cl(-r.top/(shop.offsetHeight-innerHeight));
+  const a=cl(p/.24);                                   // persiana
+  shutter.style.transform=`translate3d(0,${(-eio(a)*102).toFixed(2)}%,0)`;
+  const b=cl((p-.2)/.68);                              // escaparate
+  inside.style.setProperty('--dim',cl((a-.6)*2.5).toFixed(3));
+  inside.firstElementChild.style.transform=`scale(${(1.12-.12*eo(a)+.05*b).toFixed(4)})`;
+  ground.style.setProperty('--gnd',cl(b*4).toFixed(3));
+  const travel=rowW-innerWidth*.08;                    // de entrar por la derecha a salir por la izquierda
+  const x=-travel*b;
+  row.style.transform=`translate3d(${x.toFixed(1)}px,0,0)`;
+  const v=Math.sin(b*Math.PI*10)*1.2;
+  tags.forEach((t,i)=>{t.style.transform=`translateX(-50%) rotate(${(+t.style.getPropertyValue('--r')+v*(i%2?1:-1)).toFixed(2)}deg)`});
+  const c=eo(cl((p-.86)/.1));
+  end.style.opacity=c.toFixed(3);end.style.transform=`translateY(${(16-16*c).toFixed(1)}px)`;
+  const pr=pieza.getBoundingClientRect();
+  hd.classList.toggle('solid',r.bottom<70);
+  fab.classList.toggle('hide',p<.95||(pr.top<innerHeight&&pr.bottom>0));
+}
+let tk=0;function onS(){if(!tk){tk=1;requestAnimationFrame(()=>{tk=0;frame()})}}
+tags.forEach(t=>t.style.transform=`translateX(-50%) rotate(${t.style.getPropertyValue('--r')}deg)`);
+if(!RM){measure();addEventListener('scroll',onS,{passive:true});addEventListener('resize',()=>{measure();onS()});addEventListener('load',()=>{measure();frame()});frame()}
+else{addEventListener('scroll',()=>{const pr=pieza.getBoundingClientRect();fab.classList.toggle('hide',scrollY<innerHeight||(pr.top<innerHeight&&pr.bottom>0))},{passive:true})}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+document.querySelectorAll('.up').forEach(el=>io.observe(el));
+document.querySelectorAll('form[data-wa]').forEach(f=>f.addEventListener('submit',ev=>{ev.preventDefault();const p=[f.dataset.intro];f.querySelectorAll('[data-l]').forEach(x=>{const v=x.value.trim();if(v)p.push(x.dataset.l+': '+v)});window.open('https://wa.me/34'+f.dataset.wa+'?text='+encodeURIComponent(p.join('\n')),'_blank')}));
+</script>
+</body>
+</html>
