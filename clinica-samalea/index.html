@@ -146,7 +146,7 @@ footer{padding:30px 20px calc(110px + env(safe-area-inset-bottom));font:400 12px
       <div class="roll" id="roll"><img src="img/equipo.webp" alt="El equipo de Clínica Samalea delante de la clínica" id="stand"></div>
       <img src="img/salto.webp" alt="El equipo de Clínica Samalea saltando delante de la clínica" id="jump">
     </div>
-    <div class="tag" id="tag" aria-live="polite"><div><small>Un equipo para cada etapa</small><b>Fisioterapia pediátrica</b><span>Desde prematuros, displasia de cadera o fisioterapia respiratoria.</span></div></div>
+    <div class="tag" id="tag" aria-live="polite"><div><b>Fisioterapia pediátrica</b><span>Desde prematuros, displasia de cadera o fisioterapia respiratoria.</span></div></div>
     <div class="count" id="count">1 / 7</div>
     <div class="burst" id="burst"><b>5,0</b><span>en 796 opiniones de Google</span></div>
     <div class="dock"><a class="btn" href="#cita">Pedir cita</a><a class="btn out" href="tel:+34621298834">Llamar</a></div>
@@ -231,7 +231,7 @@ const roll=$('roll'),team=$('team'),strip=$('strip'),jump=$('jump'),tag=$('tag')
 const S=[['Fisioterapia pediátrica','Desde prematuros, displasia de cadera o fisioterapia respiratoria.'],['Suelo pélvico','Incontinencia, dolor pélvico y acompañamiento durante el embarazo.'],['Fisioterapia deportiva','Lesiones, sobrecargas y vuelta a entrenar.'],['Osteopatía','Cefaleas, vértigos, mandíbula o problemas digestivos.'],['Psicología','Infantil, perinatal, deportiva y general.'],['Nutrición y lactancia','Dietas a medida, alimentación del bebé y asesoramiento en lactancia.'],['Podología','Estudio de la pisada y consejo de calzado.']];
 const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),eio=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,back=t=>{const c=1.6;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)};
 let si=0;
-function setS(i){if(i===si)return;si=i;const o=tag.querySelector('div:not(.o)');o.classList.add('o');setTimeout(()=>o.remove(),400);const n=document.createElement('div');n.className='i';n.innerHTML='<small>Un equipo para cada etapa</small><b>'+S[i][0]+'</b><span>'+S[i][1]+'</span>';tag.append(n);requestAnimationFrame(()=>requestAnimationFrame(()=>n.classList.remove('i')));count.textContent=(i+1)+' / 7'}
+function setS(i){if(i===si)return;si=i;const o=tag.querySelector('div:not(.o)');o.classList.add('o');setTimeout(()=>o.remove(),400);const n=document.createElement('div');n.className='i';n.innerHTML='<b>'+S[i][0]+'</b><span>'+S[i][1]+'</span>';tag.append(n);requestAnimationFrame(()=>requestAnimationFrame(()=>n.classList.remove('i')));count.textContent=(i+1)+' / 7'}
 function frame(){
   const r=team.getBoundingClientRect(),p=cl(-r.top/(team.offsetHeight-innerHeight));
   const W=strip.clientWidth,H=strip.clientHeight,Z=innerWidth>=900?1.05:1.75,rh=H*Z,rw=rh*1600/1068;
